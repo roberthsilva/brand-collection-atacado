@@ -2,7 +2,7 @@ name: Sincronizar estoque
 
 on:
   schedule:
-    - cron: "17 * * * *"   # de hora em hora (o GitHub pode atrasar alguns minutos)
+    - cron: "17 */2 * * *"   # de 2 em 2 horas (horas pares UTC) (o GitHub pode atrasar alguns minutos)
   workflow_dispatch:
 
 permissions:

@@ -403,12 +403,13 @@
   function tickSync(){
     const now = new Date();
     const next = new Date(now);
-    next.setMinutes(SYNC_MINUTE, 0, 0);
-    if (next <= now) next.setHours(next.getHours() + 1);
+    next.setUTCMinutes(SYNC_MINUTE, 0, 0);
+    // o robô roda nas horas pares do horário UTC (cron */2)
+    while (next <= now || next.getUTCHours() % 2) next.setUTCHours(next.getUTCHours() + 1);
     const left = Math.floor((next - now) / 1000);
-    const since = 3600 - left;
+    const since = 7200 - left;
     const busy = left <= 180 || since <= 600; // 3 min antes e 10 depois (o GitHub costuma atrasar)
-    const mmss = String(Math.floor(left / 60)).padStart(2,'0') + ':' + String(left % 60).padStart(2,'0');
+    const mmss = (left >= 3600 ? Math.floor(left / 3600) + 'h ' : '') + String(Math.floor(left % 3600 / 60)).padStart(2,'0') + ':' + String(left % 60).padStart(2,'0');
     const hhmm = next.toLocaleTimeString('pt-BR', { hour:'2-digit', minute:'2-digit' });
     syncTimer.textContent = busy
       ? `⚠ Sincronização de estoque na janela de execução: evite editar agora. Depois recarregue a página (Ctrl+F5). Próxima em ${mmss}.`
