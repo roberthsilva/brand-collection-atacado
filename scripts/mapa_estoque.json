@@ -1,0 +1,8906 @@
+{
+"produtos": {
+"p00000": {
+"nome": "al wataniah al layl 100 ml",
+"vz": [
+"67041aba96c2991ed1306246"
+],
+"vz_nomes": [
+"al wataniah al layl 100 ml"
+]
+},
+"p00001": {
+"nome": "chants tenderina",
+"vz": [
+"654ae5e066e080120a2c9887"
+],
+"vz_nomes": [
+"chants tenderina"
+]
+},
+"p00002": {
+"nome": "orientica royal blue 80 ml",
+"vz": [
+"653f15c0f77b7c289650be5a"
+],
+"vz_nomes": [
+"orientica royal blue 80 ml"
+]
+},
+"p00003": {
+"nome": "kit orientica com 5 pecas",
+"vz": [
+"65bec1a9307c7a0f8467b130"
+],
+"vz_nomes": [
+"kit orientica com 5 pecas"
+]
+},
+"p00005": {
+"nome": "souvenir floral bouquet",
+"vz": [
+"64d559cbeceaf5225638cc86"
+],
+"vz_nomes": [
+"souvenir floral bouquet"
+]
+},
+"p00006": {
+"nome": "420 bonne etoile pink",
+"vz": [
+"695e60de87c75867d0027fe7"
+],
+"vz_nomes": [
+"420 bonne etoile pink"
+]
+},
+"p00007": {
+"nome": "423 brand victory parfum 25 ml",
+"vz": [
+"68cc11a90bc261655008b89a"
+],
+"vz_nomes": [
+"423 brand victory parfum 25 ml"
+]
+},
+"p00008": {
+"nome": "afana historic sahara",
+"vz": [
+"6867d4afe2adb851266d8175"
+],
+"vz_nomes": [
+"afana historic sahara"
+]
+},
+"p00009": {
+"nome": "amnia eau de parfum al wataniah 100 ml",
+"vz": [
+"66acf626a87c42674b3fef81"
+],
+"vz_nomes": [
+"amnia eau de parfum al wataniah 100 ml"
+]
+},
+"p00010": {
+"nome": "afnan souvenir desert rose eau de parfum feminino cx preto",
+"vz": [
+"654ae578a08ad3358509e9e3"
+],
+"vz_nomes": [
+"afnan souvenir desert rose eau de parfum feminino cx preto"
+]
+},
+"p00013": {
+"nome": "calvin klein euphoria man 100 ml",
+"vz": [
+"69e8fcec660c4b36ba0901fc"
+],
+"vz_nomes": [
+"calvin klein euphoria man 100 ml"
+]
+},
+"p00015": {
+"nome": "chic n glam new brand perfumes",
+"vz": [
+"698e0b72b0d199f8c20056d2"
+],
+"vz_nomes": [
+"chic n glam new brand perfumes"
+]
+},
+"p00016": {
+"nome": "club de nuit maleka",
+"vz": [
+"68715123836f2b76bc303ad4"
+],
+"vz_nomes": [
+"club de nuit maleka"
+]
+},
+"p00017": {
+"nome": "clube de nuit iconic",
+"vz": [
+"665fd61650cc2d5a5c57962b"
+],
+"vz_nomes": [
+"clube de nuit ico nic"
+]
+},
+"p00018": {
+"nome": "clube de nuit feminino intense 105 ml women",
+"vz": [
+"68a72937e6d3a157930d2293"
+],
+"vz_nomes": [
+"clube de nuit feminino intense 105 ml women"
+]
+},
+"p00019": {
+"nome": "contratipo grande fame fortune rose",
+"vz": [
+"674dd9dac06d8e74d0642dea"
+],
+"vz_nomes": [
+"contratipo grande fame fortune rose"
+]
+},
+"p00026": {
+"nome": "miniatura 15 ml angel",
+"vz": [
+"6823b1129ce42d683172a45a"
+],
+"vz_nomes": [
+"miniatura 15 ml angel"
+]
+},
+"p00027": {
+"nome": "miniatura arabe 15 ml como moiselle",
+"vz": [
+"67d2c7fea0e1e346db605f70"
+],
+"vz_nomes": [
+"miniatura arabe 15 ml como moiselle"
+]
+},
+"p00028": {
+"nome": "miniatura arabe 15 ml durrat",
+"vz": [
+"6887894de3d24d64ac6ed462"
+],
+"vz_nomes": [
+"miniatura arabe 15 ml durrat"
+]
+},
+"p00031": {
+"nome": "8144 onlyou 30 ml",
+"vz": [
+"69fb7682332868815e06d5b4"
+],
+"vz_nomes": [
+"8144 onlyou 30 ml"
+]
+},
+"p00033": {
+"nome": "decant acqua kissy",
+"vz": [
+"69da97c786b39493d6042ca3"
+],
+"vz_nomes": [
+"decant acqua kissy"
+]
+},
+"p00034": {
+"nome": "decant amber romance",
+"vz": [
+"69da9762728e1b14ac0e9cb2"
+],
+"vz_nomes": [
+"decant amber romance"
+]
+},
+"p00036": {
+"nome": "decant mango temptation",
+"vz": [
+"69da980c066a42ca5c0c7f71"
+],
+"vz_nomes": [
+"decant mango temptation"
+]
+},
+"p00037": {
+"nome": "decant rushy",
+"vz": [
+"69da97843dd5c8e6c1017377"
+],
+"vz_nomes": [
+"decant rushy"
+]
+},
+"p00038": {
+"nome": "decant secret endless lovely",
+"vz": [
+"69da921e5f3f53ffc90bc043"
+],
+"vz_nomes": [
+"decant secret endless lovely"
+]
+},
+"p00040": {
+"nome": "decante 15 m vulcan feu",
+"vz": [
+"6a08876422daea49710bb01d"
+],
+"vz_nomes": [
+"decante 15 m vulcan feu"
+]
+},
+"p00041": {
+"nome": "decante 15 ml marshmallow",
+"vz": [
+"6a0887364c2664abc80d45d5"
+],
+"vz_nomes": [
+"decante 15 ml marshmallow"
+]
+},
+"p00042": {
+"nome": "decante sabah valentina 15 ml",
+"vz": [
+"6a0886fc30d4c3256f0fac8d"
+],
+"vz_nomes": [
+"decante sabah valentina 15 ml"
+]
+},
+"p00043": {
+"nome": "miniatura 30 ml n 830 120",
+"vz": [
+"69c3da3e9494510aa8008945"
+],
+"vz_nomes": [
+"miniatura 30 ml n 830 120"
+]
+},
+"p00044": {
+"nome": "miniatura 15 ml club maleka",
+"vz": [
+"6a11aa8a67a233b33205569f"
+],
+"vz_nomes": [
+"miniatura 15 ml club maleka"
+]
+},
+"p00045": {
+"nome": "miniatura 15 ml dania",
+"vz": [
+"6a8743ca4bc6bdd2f3037f77"
+],
+"vz_nomes": [
+"miniatura 15 ml dania"
+]
+},
+"p00046": {
+"nome": "miniatura 15 ml durrat love",
+"vz": [
+"6a11aa051436fcdc210797b2"
+],
+"vz_nomes": [
+"miniatura 15 ml durrat love"
+]
+},
+"p00047": {
+"nome": "miniatura 15 ml infinity gold",
+"vz": [
+"6a874408f1fede1328065a02"
+],
+"vz_nomes": [
+"miniatura 15 ml infinity gold"
+]
+},
+"p00048": {
+"nome": "miniatura 15 ml queen of arabia",
+"vz": [
+"69de3d43866aabb76301fb00"
+],
+"vz_nomes": [
+"miniatura 15 ml queen of arabia"
+]
+},
+"p00049": {
+"nome": "miniatura 15 ml sabah delilah",
+"vz": [
+"6a87449752e013d3bc07572c"
+],
+"vz_nomes": [
+"miniatura 15 ml sabah delilah"
+]
+},
+"p00050": {
+"nome": "miniatura 15 ml sabah garden of eden",
+"vz": [
+"6a8744667c2bd12d5a09da03"
+],
+"vz_nomes": [
+"miniatura 15 ml sabah garden of eden"
+]
+},
+"p00051": {
+"nome": "miniatura 15 ml sabah sugar",
+"vz": [
+"68f39349f531fe2a3540df1c"
+],
+"vz_nomes": [
+"miniatura 15 ml sabah sugar"
+]
+},
+"p00052": {
+"nome": "miniatura 15 ml secrets parfum lovely addcit",
+"vz": [
+"694aabf4782ea9043e07eaa1"
+],
+"vz_nomes": [
+"miniatura 15 ml secrets parfum lovely addcit"
+]
+},
+"p00053": {
+"nome": "miniatura 15 ml tharwah",
+"vz": [
+"6a874428d00e0b67fa00cd30"
+],
+"vz_nomes": [
+"miniatura 15 ml tharwah"
+]
+},
+"p00054": {
+"nome": "miniatura 25 ml n 852 scandal",
+"vz": [
+"69b8562b9a894c123402cba9"
+],
+"vz_nomes": [
+"miniatura 25 ml n 852 scandal"
+]
+},
+"p00055": {
+"nome": "miniatura 30 ml n 885 invictus",
+"vz": [
+"69c3df279eb0f484aa02cf9b"
+],
+"vz_nomes": [
+"miniatura 30 ml n 885 invictus"
+]
+},
+"p00056": {
+"nome": "miniatura 30 ml 8159",
+"vz": [
+"69c3e3562653e68e36016624"
+],
+"vz_nomes": [
+"miniatura 30 ml 8159"
+]
+},
+"p00057": {
+"nome": "miniatura 30 ml cx 8129",
+"vz": [
+"69b85b23645070f3700df207"
+],
+"vz_nomes": [
+"miniatura 30 ml cx 8129"
+]
+},
+"p00058": {
+"nome": "miniatura 30 ml n 807 invictus mith",
+"vz": [
+"69c3dfaacb533bfc390c3fb2"
+],
+"vz_nomes": [
+"miniatura 30 ml n 807 invictus mith"
+]
+},
+"p00059": {
+"nome": "miniatura 30 ml n 8122",
+"vz": [
+"69c3dd3fd8f98d45b2030afb"
+],
+"vz_nomes": [
+"miniatura 30 ml n 8122"
+]
+},
+"p00060": {
+"nome": "miniatura arabe 15 ml asad elixir",
+"vz": [
+"694bd98c4656d7847d077c48"
+],
+"vz_nomes": [
+"miniatura arabe 15 ml asad elixir"
+]
+},
+"p00061": {
+"nome": "miniatura arabe 15 ml club de nuit woman",
+"vz": [
+"694bd898cf605c743309062f"
+],
+"vz_nomes": [
+"miniatura arabe 15 ml club de nuit woman"
+]
+},
+"p00062": {
+"nome": "miniatura arabe 15 ml delilah blanc",
+"vz": [
+"6884e3f527bd0030ea3d9236"
+],
+"vz_nomes": [
+"miniatura arabe 15 ml delilah blanc"
+]
+},
+"p00063": {
+"nome": "miniatura arabe 15 ml fakhar silver",
+"vz": [
+"68878937078a0800fe551dd6"
+],
+"vz_nomes": [
+"miniatura arabe 15 ml fakhar silver"
+]
+},
+"p00064": {
+"nome": "miniatura arabe 15 ml ghost",
+"vz": [
+"6887886f97925864092f27ae"
+],
+"vz_nomes": [
+"miniatura arabe 15 ml ghost"
+]
+},
+"p00065": {
+"nome": "miniatura arabe 15 ml glaciar la bella",
+"vz": [
+"6884e3b7a4ee0e0cf8219635"
+],
+"vz_nomes": [
+"miniatura arabe 15 ml glaciar la bella"
+]
+},
+"p00066": {
+"nome": "miniatura arabe 15 ml island bliss",
+"vz": [
+"6884e342a742b5103a15c573"
+],
+"vz_nomes": [
+"miniatura arabe 15 ml island bliss"
+]
+},
+"p00067": {
+"nome": "miniatura arabe 15 ml mayar rosa",
+"vz": [
+"688787c609f1761d5f536be3"
+],
+"vz_nomes": [
+"miniatura arabe 15 ml mayar rosa"
+]
+},
+"p00068": {
+"nome": "miniatura arabe 15 ml musamam white",
+"vz": [
+"6884e39e9f62e12a395cd353"
+],
+"vz_nomes": [
+"miniatura arabe 15 ml musamam white"
+]
+},
+"p00069": {
+"nome": "miniatura arabe 15 ml noble blush",
+"vz": [
+"6887890577e99325943fe36d"
+],
+"vz_nomes": [
+"miniatura arabe 15 ml noble blush"
+]
+},
+"p00070": {
+"nome": "miniatura arabe 15 ml safeer",
+"vz": [
+"6884e40a1300693ff3382834"
+],
+"vz_nomes": [
+"miniatura arabe 15 ml safeer"
+]
+},
+"p00071": {
+"nome": "miniatura arabe 15 ml victoria",
+"vz": [
+"688788ea89629d535e0a629b"
+],
+"vz_nomes": [
+"miniatura arabe 15 ml victoria"
+]
+},
+"p00072": {
+"nome": "miniatura arabe 15 ml watani",
+"vz": [
+"6887891b52f6567a3d43da11"
+],
+"vz_nomes": [
+"miniatura arabe 15 ml watani"
+]
+},
+"p00073": {
+"nome": "miniatura arabe 15 ml yara candy",
+"vz": [
+"6884e36d0213183cf925756b"
+],
+"vz_nomes": [
+"miniatura arabe 15 ml yara candy"
+]
+},
+"p00074": {
+"nome": "miniatura arabe 15 oud for glory",
+"vz": [
+"6887873546780d7266721ae6"
+],
+"vz_nomes": [
+"miniatura arabe 15 oud for glory"
+]
+},
+"p00075": {
+"nome": "miniatura arabe 15 shagaf",
+"vz": [
+"6887874f95019f35cc4738fc"
+],
+"vz_nomes": [
+"miniatura arabe 15 shagaf"
+]
+},
+"p00076": {
+"nome": "miniatura arabe 15 the kingdom feminino",
+"vz": [
+"688787dcb4db30795f33e5d6"
+],
+"vz_nomes": [
+"miniatura arabe 15 the kingdom feminino"
+]
+},
+"p00077": {
+"nome": "miniatura arabe 15 wazeer",
+"vz": [
+"6887888aab39e8252e252a74"
+],
+"vz_nomes": [
+"miniatura arabe 15 wazeer"
+]
+},
+"p00078": {
+"nome": "miniatura arabe 15 yumyum",
+"vz": [
+"68878854c993b8613475785f"
+],
+"vz_nomes": [
+"miniatura arabe 15 yumyum"
+]
+},
+"p00079": {
+"nome": "miniatura arabe afeef 15 ml",
+"vz": [
+"69b306b23eab42f09b070bdd"
+],
+"vz_nomes": [
+"miniatura arabe afeef 15 ml"
+]
+},
+"p00080": {
+"nome": "miniatura arabe yara elixir 15 ml",
+"vz": [
+"69986450bbe552f81e0dabb9"
+],
+"vz_nomes": [
+"miniatura arabe yara elixir 15 ml"
+]
+},
+"p00081": {
+"nome": "n 8192 onlyou 30 ml",
+"vz": [
+"69fa2677bf21df1f9b04f3c3"
+],
+"vz_nomes": [
+"n 8192 onlyou 30 ml"
+]
+},
+"p00082": {
+"nome": "n 830 131 onlyou",
+"vz": [
+"6a4286e99e36c104b000824c"
+],
+"vz_nomes": [
+"n 830 131 onlyou"
+]
+},
+"p00083": {
+"nome": "n 830 139",
+"vz": [
+"6a4284f9fb5337c0a40e2d85"
+],
+"vz_nomes": [
+"n 830 139"
+]
+},
+"p00084": {
+"nome": "n 830 143 onlyou",
+"vz": [
+"6a4287305f1c700d40019b35"
+],
+"vz_nomes": [
+"n 830 143 onlyou"
+]
+},
+"p00085": {
+"nome": "n 830 16 onlyou",
+"vz": [
+"6a42869a7b6676fae4056dce"
+],
+"vz_nomes": [
+"n 830 16 onlyou"
+]
+},
+"p00086": {
+"nome": "n 830 162 contratipo mini onlyou",
+"vz": [
+"6a42854394355c1bef0baaa6"
+],
+"vz_nomes": [
+"n 830 162 contratipo mini onlyou"
+]
+},
+"p00087": {
+"nome": "n 830 164 onlyou",
+"vz": [
+"6a42858b7c9aa2495005005e"
+],
+"vz_nomes": [
+"n 830 164 onlyou"
+]
+},
+"p00088": {
+"nome": "n 830 165 onlyou",
+"vz": [
+"6a4285a98f4927d0f404df31"
+],
+"vz_nomes": [
+"n 830 165 onlyou"
+]
+},
+"p00089": {
+"nome": "n 830 23 onlyou",
+"vz": [
+"6a4286b7a0b74252740c6e81"
+],
+"vz_nomes": [
+"n 830 23 onlyou"
+]
+},
+"p00090": {
+"nome": "n 830 51 onlyou 30 ml",
+"vz": [
+"6a43dc09b7ac30d1bb06d970"
+],
+"vz_nomes": [
+"n 830 51 onlyou 30 ml"
+]
+},
+"p00091": {
+"nome": "n 830 59 onlyou 30 ml",
+"vz": [
+"6a43dbe64645f5b09b0257af"
+],
+"vz_nomes": [
+"n 830 59 onlyou 30 ml"
+]
+},
+"p00092": {
+"nome": "n 830 69 onlyou minitura",
+"vz": [
+"6a4284c376ab7f32ca06df62"
+],
+"vz_nomes": [
+"n 830 69 onlyou minitura"
+]
+},
+"p00093": {
+"nome": "n 830 84 onlyou",
+"vz": [
+"6a4284971fb227d9cc025c75"
+],
+"vz_nomes": [
+"n 830 84 onlyou"
+]
+},
+"p00094": {
+"nome": "onlyou n 803",
+"vz": [
+"6a82f7058e02ea89b60bba94"
+],
+"vz_nomes": [
+"onlyou n 803"
+]
+},
+"p00095": {
+"nome": "onlyou n 8167",
+"vz": [
+"6a82f7f2dcd8ef7fa7090005"
+],
+"vz_nomes": [
+"onlyou n 8167"
+]
+},
+"p00096": {
+"nome": "onlyou n 830 99",
+"vz": [
+"6a4284541b9f17f3d00e5168"
+],
+"vz_nomes": [
+"onlyou n 830 99"
+]
+},
+"p00097": {
+"nome": "perfume 15 ml la bomba",
+"vz": [
+"69793b85f8e966502606bdc4"
+],
+"vz_nomes": [
+"perfume 15 ml la bomba"
+]
+},
+"p00098": {
+"nome": "perfume infantil 50 ml cool girl cx 972 1",
+"vz": [
+"69c3d52e19400ee4fc0cb15a"
+],
+"vz_nomes": [
+"perfume infantil 50 ml cool girl cx 972 1"
+]
+},
+"p00099": {
+"nome": "perfume infantil 50 ml dream girl 9723",
+"vz": [
+"69c3d572c34d19fc1f03f6f3"
+],
+"vz_nomes": [
+"perfume infantil 50 ml dream girl 9723"
+]
+},
+"p00100": {
+"nome": "perfume infantil 50 ml yeah girl 9724",
+"vz": [
+"69c3d5b68bff73d3dc0bfd1b"
+],
+"vz_nomes": [
+"perfume infantil 50 ml yeah girl 9724"
+]
+},
+"p00101": {
+"nome": "miniatura 25 ml cx invictus victory n 085",
+"vz": [
+"69b85a32763930534b0304ea"
+],
+"vz_nomes": [
+"miniatura 25 ml cx invictus victory n 085"
+]
+},
+"p00102": {
+"nome": "miniatura 25 ml n 013",
+"vz": [
+"69b858d57976e6b98907308a"
+],
+"vz_nomes": [
+"miniatura 25 ml n 013"
+]
+},
+"p00106": {
+"nome": "miniatura 30 ml n 830 145",
+"vz": [
+"69c3d7e4b7b540ea090e230d"
+],
+"vz_nomes": [
+"miniatura 30 ml n 830 145"
+]
+},
+"p00107": {
+"nome": "nyc seents 25 ml fantasy 068",
+"vz": [
+"6a14a809ed82cd9ddf0d55c5"
+],
+"vz_nomes": [
+"nyc seents 25 ml fantasy 068"
+]
+},
+"p00108": {
+"nome": "8185 onlyou amber rogue 30 ml",
+"vz": [
+"69fa2611fe726aaf2407705a"
+],
+"vz_nomes": [
+"8185 onlyou amber rogue 30 ml"
+]
+},
+"p00110": {
+"nome": "n 8186 onlyou 30 ml royal amber",
+"vz": [
+"69fa25e39b68d6ea2400d6b3"
+],
+"vz_nomes": [
+"n 8186 onlyou 30 ml royal amber"
+]
+},
+"p00111": {
+"nome": "n 830 187 onlyou 30 ml fakhar silver",
+"vz": [
+"69fb9de812397c9f1a0a4b95"
+],
+"vz_nomes": [
+"n 830 187 onlyou 30 ml fakhar silver"
+]
+},
+"p00120": {
+"nome": "perfume cabelo delina branco 60 ml",
+"vz": [
+"684d68da71afcb58fa15a97c"
+],
+"vz_nomes": [
+"perfume cabelo delina branco 60 ml"
+]
+},
+"p00121": {
+"nome": "perfume de cabelo baccarat 60 ml",
+"vz": [
+"671af1179fa18d538724b7f3"
+],
+"vz_nomes": [
+"perfume de cabelo baccarat 60 ml"
+]
+},
+"p00122": {
+"nome": "perfume de cabelo 60 ml delina",
+"vz": [
+"671af0f1e9314d26115e4522"
+],
+"vz_nomes": [
+"perfume de cabelo 60 ml delina"
+]
+},
+"p00123": {
+"nome": "perfume de cabelo afeef 60 ml",
+"vz": [
+"6a11aadc70d1ea074c06700d"
+],
+"vz_nomes": [
+"perfume de cabelo afeef 60 ml"
+]
+},
+"p00124": {
+"nome": "perfume de cabelo alien",
+"vz": [
+"684d689006d5ba772c538d57"
+],
+"vz_nomes": [
+"perfume de cabelo alien"
+]
+},
+"p00125": {
+"nome": "perfume de cabelo angel",
+"vz": [
+"67923c427a301f327c339713"
+],
+"vz_nomes": [
+"perfume de cabelo angel"
+]
+},
+"p00126": {
+"nome": "perfume de cabelo asad",
+"vz": [
+"67923b5f77773a36f1118146"
+],
+"vz_nomes": [
+"perfume de cabelo asad"
+]
+},
+"p00127": {
+"nome": "perfume de cabelo como moiselle 60 ml",
+"vz": [
+"67923b86d2c0cc29596c1017"
+],
+"vz_nomes": [
+"perfume de cabelo como moiselle 60 ml"
+]
+},
+"p00131": {
+"nome": "perfume de cabelo good woman",
+"vz": [
+"67d33fd1b3617707ba4460cc"
+],
+"vz_nomes": [
+"perfume de cabelo good woman"
+]
+},
+"p00133": {
+"nome": "perfume de cabelo nectar",
+"vz": [
+"6974cb3620946c988203ad3f"
+],
+"vz_nomes": [
+"perfume de cabelo nectar"
+]
+},
+"p00134": {
+"nome": "perfume de cabelo paradoxy 60 ml",
+"vz": [
+"67d3402017d93f0cbd25c41c"
+],
+"vz_nomes": [
+"perfume de cabelo paradoxy 60 ml"
+]
+},
+"p00135": {
+"nome": "perfume de cabelo queen of arabia 60 ml",
+"vz": [
+"6a11ab1479e3f3d26a0294be"
+],
+"vz_nomes": [
+"perfume de cabelo queen of arabia 60 ml"
+]
+},
+"p00136": {
+"nome": "perfume de cabelo sabah 60 ml",
+"vz": [
+"67923cc2bc0b564a1d724103"
+],
+"vz_nomes": [
+"perfume de cabelo sabah 60 ml"
+]
+},
+"p00137": {
+"nome": "perfume de cabelo sabah sugar 60 ml",
+"vz": [
+"68f39387bfdd2c2ba538059b"
+],
+"vz_nomes": [
+"perfume de cabelo sabah sugar 60 ml"
+]
+},
+"p00138": {
+"nome": "perfume de cabelo scandal",
+"vz": [
+"684d687aa7e8ee6455000944"
+],
+"vz_nomes": [
+"perfume de cabelo scandal"
+]
+},
+"p00139": {
+"nome": "perfume de cabelo sol",
+"vz": [
+"6979066604494f804f0ec641"
+],
+"vz_nomes": [
+"perfume de cabelo sol"
+]
+},
+"p00140": {
+"nome": "perfume de cabelo sublime",
+"vz": [
+"69263e40756354f6e302287c"
+],
+"vz_nomes": [
+"perfume de cabelo sublime"
+]
+},
+"p00141": {
+"nome": "perfume de cabelo yara 60 ml",
+"vz": [
+"674f0a6e56f30f65fc57a1e2"
+],
+"vz_nomes": [
+"perfume de cabelo yara 60 ml"
+]
+},
+"p00142": {
+"nome": "perfume de cabelo goddess 60 ml",
+"vz": [
+"674f0a2ce4308c33751502c2"
+],
+"vz_nomes": [
+"perfume de cabelo goddess 60 ml"
+]
+},
+"p00143": {
+"nome": "perfume para cabelo secret s bare vanilla",
+"vz": [
+"66bf827d18000d2418345e99"
+],
+"vz_nomes": [
+"perfume para cabelo secret s bare vanilla"
+]
+},
+"p00144": {
+"nome": "perfume para cabelo secret s velvet petals",
+"vz": [
+"66bf82ea66b6ad70176362c5"
+],
+"vz_nomes": [
+"perfume para cabelo secret s velvet petals"
+]
+},
+"p00145": {
+"nome": "perfume pra cabelo erba pura 60 ml",
+"vz": [
+"66bf817a36239b15d0548fab"
+],
+"vz_nomes": [
+"perfume pra cabelo erba pura 60 ml"
+]
+},
+"p00146": {
+"nome": "n 060 tubete 30 ml",
+"vz": [
+"65efbb39868f5940cd7e2b4f"
+],
+"vz_nomes": [
+"n 060 tubete 30 ml"
+]
+},
+"p00147": {
+"nome": "236 brand l eau par kenzo 25 ml",
+"vz": [
+"66f2ce6c0d139677cc24f9c2"
+],
+"vz_nomes": [
+"236 brand l eau par kenzo 25 ml"
+]
+},
+"p00148": {
+"nome": "408 brand guerlain rose cherie 25 ml",
+"vz": [
+"6853260a695307181202a21c"
+],
+"vz_nomes": [
+"408 brand guerlain rose cherie 25 ml"
+]
+},
+"p00150": {
+"nome": "n 343 brandcollection 25 ml",
+"vz": [
+"682dee70ca11c82c3616152b"
+],
+"vz_nomes": [
+"n 343 brandcollection 25 ml"
+]
+},
+"p00151": {
+"nome": "826 bestbrandcollection 30 ml",
+"vz": [
+"68fcd765fbfa5b31ee6c386b"
+],
+"vz_nomes": [
+"826 bestbrandcollection 30 ml"
+]
+},
+"p00152": {
+"nome": "835 best brandcollection 30 ml",
+"vz": [
+"68cc51a8373ad0685f6986a6"
+],
+"vz_nomes": [
+"835 best brandcollection 30 ml"
+]
+},
+"p00157": {
+"nome": "853 best brandcollection 30 ml",
+"vz": [
+"68cc4e1eb8f0d20b4d40ba3a"
+],
+"vz_nomes": [
+"853 best brandcollection 30 ml"
+]
+},
+"p00159": {
+"nome": "855 bestbrandcollection 30 ml",
+"vz": [
+"68fcd87d8ecbce13515e1a70"
+],
+"vz_nomes": [
+"855 bestbrandcollection 30 ml"
+]
+},
+"p00160": {
+"nome": "856 best brandcollection 30 ml",
+"vz": [
+"68cc52c2b336a00e17293cc3"
+],
+"vz_nomes": [
+"856 best brandcollection 30 ml"
+]
+},
+"p00161": {
+"nome": "858 bestbrandcollection 30 ml",
+"vz": [
+"68fcdb5624f07b140c0ecfc5"
+],
+"vz_nomes": [
+"858 bestbrandcollection 30 ml"
+]
+},
+"p00162": {
+"nome": "859 bestbrandcollection 30 ml",
+"vz": [
+"68fcdb6d089ffe1f0d22203d"
+],
+"vz_nomes": [
+"859 bestbrandcollection 30 ml"
+]
+},
+"p00163": {
+"nome": "860 best brandcollection 30 ml",
+"vz": [
+"68fcd94ed133ba21ba1e5b2b"
+],
+"vz_nomes": [
+"860 best brandcollection 30 ml"
+]
+},
+"p00164": {
+"nome": "862 best brandcollection",
+"vz": [
+"68cc522a47fe3d3f296a4b86"
+],
+"vz_nomes": [
+"862 best brandcollection"
+]
+},
+"p00165": {
+"nome": "miniatura 30 ml n 601 sapatinho",
+"vz": [
+"69c3d6a01be27997f70fa2a5"
+],
+"vz_nomes": [
+"miniatura 30 ml n 601 sapatinho"
+]
+},
+"p00166": {
+"nome": "n 801 best brandcollection 30 ml 212 vip rose",
+"vz": [
+"663a929ba419b50eb95e89f5"
+],
+"vz_nomes": [
+"n 801 best brandcollection 30 ml 212 vip rose"
+]
+},
+"p00167": {
+"nome": "n 802 best brandcollection la vei est belle 30 ml",
+"vz": [
+"663a922d011e11338e7edca5"
+],
+"vz_nomes": [
+"n 802 best brandcollection la vei est belle 30 ml"
+]
+},
+"p00168": {
+"nome": "n 803 beat brandcollection 30 ml",
+"vz": [
+"6753c2002ea6bc21de228dc2"
+],
+"vz_nomes": [
+"n 803 beat brandcollection 30 ml"
+]
+},
+"p00169": {
+"nome": "n 805 best brandcollection 30 ml olypeam",
+"vz": [
+"663a9277731a89349a0ba121"
+],
+"vz_nomes": [
+"n 805 best brandcollection 30 ml olypeam"
+]
+},
+"p00170": {
+"nome": "n 809 best brandcollection 30 ml scandal",
+"vz": [
+"663ada2280ef3c3e1f139f0a"
+],
+"vz_nomes": [
+"n 809 best brandcollection 30 ml scandal"
+]
+},
+"p00171": {
+"nome": "n 810 best brandcollection 30 ml fantasy",
+"vz": [
+"663a8e6105890b20092f21ff"
+],
+"vz_nomes": [
+"n 810 best brandcollection 30 ml fantasy"
+]
+},
+"p00173": {
+"nome": "n 812 best brandcollection 30 ml sauvage",
+"vz": [
+"663ad92e0a1b8229b2164fa3"
+],
+"vz_nomes": [
+"n 812 best brandcollection 30 ml sauvage"
+]
+},
+"p00174": {
+"nome": "n 813 best brandcollection 30 ml 212 sexy feminino",
+"vz": [
+"663ad8bc73689f7bab16dbad"
+],
+"vz_nomes": [
+"n 813 best brandcollection 30 ml 212 sexy feminino"
+]
+},
+"p00175": {
+"nome": "n 816 best brandcollection 30 ml 212 vip men",
+"vz": [
+"6753c1d5b6045f0e66582319"
+],
+"vz_nomes": [
+"n 816 best brandcollection 30 ml 212 vip men"
+]
+},
+"p00176": {
+"nome": "n 817 best brandcollection 30 ml ferrari",
+"vz": [
+"6753c1928436cb59fa01c9d9"
+],
+"vz_nomes": [
+"n 817 best brandcollection 30 ml ferrari"
+]
+},
+"p00177": {
+"nome": "n 818 best brandcollection 30 ml si",
+"vz": [
+"6753c1b49c78f81b7e7c7927"
+],
+"vz_nomes": [
+"n 818 best brandcollection 30 ml si"
+]
+},
+"p00178": {
+"nome": "n 822 best brandcollection 30 ml",
+"vz": [
+"685eecabfa15fb5afe19050c"
+],
+"vz_nomes": [
+"n 822 best brandcollection 30 ml"
+]
+},
+"p00180": {
+"nome": "n 027 tubete 30 ml poison gil",
+"vz": [
+"65efbbe71070af2cb31e270b"
+],
+"vz_nomes": [
+"n 027 tubete 30 ml poison gil"
+]
+},
+"p00182": {
+"nome": "n 034 tubete 30 ml 212 vip rose",
+"vz": [
+"65efbb72893ef6189840036d"
+],
+"vz_nomes": [
+"n 034 tubete 30 ml 212 vip rose"
+]
+},
+"p00183": {
+"nome": "n 039 tubete 30 ml chanel chance",
+"vz": [
+"65efbb4f53066b2d25504393"
+],
+"vz_nomes": [
+"n 039 tubete 30 ml chanel chance"
+]
+},
+"p00184": {
+"nome": "n 043 tubete 30 ml alien",
+"vz": [
+"65efbc84b845084146263989"
+],
+"vz_nomes": [
+"n 043 tubete 30 ml alien"
+]
+},
+"p00185": {
+"nome": "n 066 tubete 30 ml silver scent",
+"vz": [
+"65efbadb0394546b4600edaa"
+],
+"vz_nomes": [
+"n 066 tubete 30 ml silver scent"
+]
+},
+"p00186": {
+"nome": "n 069 tubete la nuit tressor",
+"vz": [
+"6348c060cbf95f4c0431d615"
+],
+"vz_nomes": [
+"n 069 tubete la nuit tressor"
+]
+},
+"p00187": {
+"nome": "n 070 hidratante blue de chanel 200 ml",
+"vz": [
+"6348ae0fb0f3b65a7515b1b7"
+],
+"vz_nomes": [
+"n 070 hidratante blue de chanel 200 ml"
+]
+},
+"p00190": {
+"nome": "n 087 tubete olympea 30 ml",
+"vz": [
+"6348c1148d6fae62b05ec085"
+],
+"vz_nomes": [
+"n 087 tubete olympea 30 ml"
+]
+},
+"p00192": {
+"nome": "n 100 tubete 30 ml sauvage",
+"vz": [
+"65efba81b3a3726cdb0601df"
+],
+"vz_nomes": [
+"n 100 tubete 30 ml sauvage"
+]
+},
+"p00193": {
+"nome": "n 102 tubete 30 ml 212 men",
+"vz": [
+"65efba654a5ec636226788d0"
+],
+"vz_nomes": [
+"n 102 tubete 30 ml 212 men"
+]
+},
+"p00194": {
+"nome": "n 105 tubete lady millon",
+"vz": [
+"6348c179c97bec4e98170bf6"
+],
+"vz_nomes": [
+"n 105 tubete lady millon"
+]
+},
+"p00195": {
+"nome": "n 116 hidratante invctus 200 ml",
+"vz": [
+"6348aeb54a52e336b8691077"
+],
+"vz_nomes": [
+"n 116 hidratante invctus 200 ml"
+]
+},
+"p00197": {
+"nome": "n 126 tubete 30 ml",
+"vz": [
+"6777e3af0bc48e2f673fdfda"
+],
+"vz_nomes": [
+"n 126 tubete 30 ml"
+]
+},
+"p00198": {
+"nome": "n 132 tubete fantasy",
+"vz": [
+"6348c1d5d69c8d437d0cbad5"
+],
+"vz_nomes": [
+"n 132 tubete fantasy"
+]
+},
+"p00199": {
+"nome": "n 134 tubete 30 ml",
+"vz": [
+"65efba30c5a1ae0d7075be53"
+],
+"vz_nomes": [
+"n 134 tubete 30 ml"
+]
+},
+"p00202": {
+"nome": "n 138 tubete 30 ml amor amor",
+"vz": [
+"65efba1ac5d15f4a937c86a9"
+],
+"vz_nomes": [
+"n 138 tubete 30 ml amor amor"
+]
+},
+"p00203": {
+"nome": "n 151 delina hidratante 200 ml",
+"vz": [
+"65efb4c315e1270aab169fe3"
+],
+"vz_nomes": [
+"n 151 delina hidratante 200 ml"
+]
+},
+"p00205": {
+"nome": "n 154 tubete 212 vip black",
+"vz": [
+"6348c22e294cd82817594538"
+],
+"vz_nomes": [
+"n 154 tubete 212 vip black"
+]
+},
+"p00206": {
+"nome": "n 156 tubete 30 ml 212 sexy men",
+"vz": [
+"65efb9d4b84508414626396f"
+],
+"vz_nomes": [
+"n 156 tubete 30 ml 212 sexy men"
+]
+},
+"p00208": {
+"nome": "n 161 tubete bvlgari 30 ml",
+"vz": [
+"65efb9ba182eb618a62bc5cd"
+],
+"vz_nomes": [
+"n 161 tubete bvlgari 30 ml"
+]
+},
+"p00209": {
+"nome": "n 163 tubete 30 ml hipnose",
+"vz": [
+"65efb99c90e7bd1e1d12340f"
+],
+"vz_nomes": [
+"n 163 tubete 30 ml hipnose"
+]
+},
+"p00210": {
+"nome": "n 164 hidratante dream brand collection 200 ml",
+"vz": [
+"65e0d29434f2db290c3098a8"
+],
+"vz_nomes": [
+"n 164 hidratante dream brand collection 200 ml"
+]
+},
+"p00211": {
+"nome": "n 164 tubete 30 ml armani code",
+"vz": [
+"65efb97e95ae32199a4495a3"
+],
+"vz_nomes": [
+"n 164 tubete 30 ml armani code"
+]
+},
+"p00212": {
+"nome": "n 167 tubete 30 ml bvlgari",
+"vz": [
+"65efb9663edd007acc673d28"
+],
+"vz_nomes": [
+"n 167 tubete 30 ml bvlgari"
+]
+},
+"p00213": {
+"nome": "n 168 tubete 30 ml angel",
+"vz": [
+"674636b603fda142c858d714"
+],
+"vz_nomes": [
+"n 168 tubete 30 ml angel"
+]
+},
+"p00214": {
+"nome": "n 169 tubete 30 ml",
+"vz": [
+"6746372ab579ec183114ea6d"
+],
+"vz_nomes": [
+"n 169 tubete 30 ml"
+]
+},
+"p00220": {
+"nome": "n 240 tubete 30 ml 212 nyc femenina",
+"vz": [
+"65efb8d81a33bf02297fc7bc"
+],
+"vz_nomes": [
+"n 240 tubete 30 ml 212 nyc femenina"
+]
+},
+"p00221": {
+"nome": "n 259 tubete ferrari 30 ml",
+"vz": [
+"64bc7576e027a431134e74f2"
+],
+"vz_nomes": [
+"n 259 tubete ferrari 30 ml"
+]
+},
+"p00222": {
+"nome": "n 266 tubete 30 ml",
+"vz": [
+"680f996732a4e932ef51c846"
+],
+"vz_nomes": [
+"n 266 tubete 30 ml"
+]
+},
+"p00223": {
+"nome": "n 285 tubete 30 ml joop",
+"vz": [
+"674636dd7012cf0ec228b22b"
+],
+"vz_nomes": [
+"n 285 tubete 30 ml joop"
+]
+},
+"p00224": {
+"nome": "n 289 hidratante dream brandcollection 200 ml",
+"vz": [
+"65e0d26b2787a9658d2f8e6c"
+],
+"vz_nomes": [
+"n 289 hidratante dream brandcollection 200 ml"
+]
+},
+"p00225": {
+"nome": "n 289 tubete 30 ml marina de bourbon",
+"vz": [
+"65efb8b7119d0b5a6b28d07c"
+],
+"vz_nomes": [
+"n 289 tubete 30 ml marina de bourbon"
+]
+},
+"p00226": {
+"nome": "n 296 tubete phantom",
+"vz": [
+"6348c27e0a0c8e652a403a7d"
+],
+"vz_nomes": [
+"n 296 tubete phantom"
+]
+},
+"p00227": {
+"nome": "n 340 tubete 30 ml",
+"vz": [
+"6746370f3698582f45012de6"
+],
+"vz_nomes": [
+"n 340 tubete 30 ml"
+]
+},
+"p00229": {
+"nome": "n 380 brandcollection 25 ml baccarat",
+"vz": [
+"6501ec2593c1d753a870701b"
+],
+"vz_nomes": [
+"n 380 brandcollection 25 ml baccarat"
+]
+},
+"p00230": {
+"nome": "n 380 tubete 30 ml baccarat",
+"vz": [
+"65efbbafac43e44b011f1956"
+],
+"vz_nomes": [
+"n 380 tubete 30 ml baccarat"
+]
+},
+"p00231": {
+"nome": "n 402 tubete 30 ml erva pura",
+"vz": [
+"65efbaa0e7812710ab11bf4b"
+],
+"vz_nomes": [
+"n 402 tubete 30 ml erva pura"
+]
+},
+"p00232": {
+"nome": "n 440 tubete fakhar rose 30 ml",
+"vz": [
+"68cc008683634f065953c33f"
+],
+"vz_nomes": [
+"n 440 tubete fakhar rose 30 ml"
+]
+},
+"p00242": {
+"nome": "848 best brandcollection 30 ml",
+"vz": [
+"68cc550621bdd326e10d35b1"
+],
+"vz_nomes": [
+"848 best brandcollection 30 ml"
+]
+},
+"p00243": {
+"nome": "849 best brandcollection",
+"vz": [
+"68cc515a7b78f534151a86cf"
+],
+"vz_nomes": [
+"849 best brandcollection"
+]
+},
+"p00246": {
+"nome": "n 806 best brandcollection 30 ml one million",
+"vz": [
+"663ada03bbf8b36666194c6b"
+],
+"vz_nomes": [
+"n 806 best brandcollection 30 ml one million"
+]
+},
+"p00247": {
+"nome": "n 814 best brandcollection 30 ml",
+"vz": [
+"6775bbf0972b211b0726d136"
+],
+"vz_nomes": [
+"n 814 best brandcollection 30 ml"
+]
+},
+"p00248": {
+"nome": "n 815 best brandcollection 30 ml 212 hero s masculino",
+"vz": [
+"666b9d334e02ef519b6ec8cb"
+],
+"vz_nomes": [
+"n 815 best brandcollection 30 ml 212 hero s masculino"
+]
+},
+"p00249": {
+"nome": "n 833 best brandcollection 25 ml",
+"vz": [
+"68adcc8bffd6da56e9068ecc"
+],
+"vz_nomes": [
+"n 833 best brandcollection 25 ml"
+]
+},
+"p00250": {
+"nome": "n 834 best brandcollection 25 ml",
+"vz": [
+"68adcc615bea766be02ebe3e"
+],
+"vz_nomes": [
+"n 834 best brandcollection 25 ml"
+]
+},
+"p00251": {
+"nome": "084 brand 25 ml legend",
+"vz": [
+"676d71c4ee6f5a734b320c7f"
+],
+"vz_nomes": [
+"084 brand 25 ml legend"
+]
+},
+"p00252": {
+"nome": "092 brand ysl my paris 25 ml",
+"vz": [
+"633e33f90a72b77e5e6f33bb"
+],
+"vz_nomes": [
+"092 brand ysl my paris 25 ml"
+]
+},
+"p00253": {
+"nome": "153 brand jean paul men 25 ml",
+"vz": [
+"633f6f0135447a14713c75fd"
+],
+"vz_nomes": [
+"153 brand jean paul men 25 ml"
+]
+},
+"p00254": {
+"nome": "433 brand 25 ml ysl myself",
+"vz": [
+"66f2d029a985ed24d93caca4"
+],
+"vz_nomes": [
+"433 brand 25 ml ysl myself"
+]
+},
+"p00255": {
+"nome": "a 010 miniatura arabe 25 ml oud for golry",
+"vz": [
+"6821f5e21db3a35f08574361"
+],
+"vz_nomes": [
+"a 010 miniatura arabe 25 ml oud for golry"
+]
+},
+"p00256": {
+"nome": "n 335 brand wy way floral 25 ml",
+"vz": [
+"636690c420c071133f46fb4d"
+],
+"vz_nomes": [
+"n 335 brand wy way floral 25 ml"
+]
+},
+"p00257": {
+"nome": "n 351 brand versace dylan turquoise 25 ml",
+"vz": [
+"63668da1867f02680f4c96eb"
+],
+"vz_nomes": [
+"n 351 brand versace dylan turquoise 25 ml"
+]
+},
+"p00258": {
+"nome": "005 brand one millon 25 ml",
+"vz": [
+"633e1febe4c27d2e1957fb02"
+],
+"vz_nomes": [
+"005 brand one millon 25 ml"
+]
+},
+"p00259": {
+"nome": "009 brand 212 vip fem 25 ml",
+"vz": [
+"633e210bf7f63a75c667d3e4"
+],
+"vz_nomes": [
+"009 brand 212 vip fem 25 ml"
+]
+},
+"p00260": {
+"nome": "012 brand la vie est belle 25 ml",
+"vz": [
+"633e217d2da9db6072584e73"
+],
+"vz_nomes": [
+"012 brand la vie est belle 25 ml"
+]
+},
+"p00261": {
+"nome": "014 brand miss dior blooming 25 ml",
+"vz": [
+"66f2cf6eef61e80e79715c41"
+],
+"vz_nomes": [
+"014 brand miss dior blooming 25 ml"
+]
+},
+"p00262": {
+"nome": "015 brand miss dior cherie 25 ml",
+"vz": [
+"633e21b96206fa1c313a27ca"
+],
+"vz_nomes": [
+"015 brand miss dior cherie 25 ml"
+]
+},
+"p00263": {
+"nome": "027 brand hypnotic poison 25 ml",
+"vz": [
+"633e2375ba671b35ae4aa03e"
+],
+"vz_nomes": [
+"027 brand hypnotic poison 25 ml"
+]
+},
+"p00264": {
+"nome": "028 brand hugo boss 25 ml",
+"vz": [
+"633e239efee4a761d13eeb66"
+],
+"vz_nomes": [
+"028 brand hugo boss 25 ml"
+]
+},
+"p00265": {
+"nome": "032 brand 212 vip club men 25 ml",
+"vz": [
+"633e23d26e2cb27a0e04eb22"
+],
+"vz_nomes": [
+"032 brand 212 vip club men 25 ml"
+]
+},
+"p00266": {
+"nome": "046 brand nina ricci 25 ml",
+"vz": [
+"633e2c8acc6a460a600b8918"
+],
+"vz_nomes": [
+"046 brand nina ricci 25 ml"
+]
+},
+"p00267": {
+"nome": "048 brand tresor midnight lancome 25 ml",
+"vz": [
+"633e2cc35acf154abd550e37"
+],
+"vz_nomes": [
+"048 brand tresor midnight lancome 25 ml"
+]
+},
+"p00268": {
+"nome": "054 brand brandcollection 25 ml creed",
+"vz": [
+"67ec4b810364665a6775448d"
+],
+"vz_nomes": [
+"054 brand brandcollection 25 ml creed"
+]
+},
+"p00269": {
+"nome": "060 brand narciso her fem 25 ml",
+"vz": [
+"66a266d39aa84168e15db6b8"
+],
+"vz_nomes": [
+"060 brand narciso her fem 25 ml"
+]
+},
+"p00270": {
+"nome": "073 brand poison girl",
+"vz": [
+"66a2674b288a8b131a30bc3e"
+],
+"vz_nomes": [
+"073 brand poison girl"
+]
+},
+"p00271": {
+"nome": "093 brand d g light blue 25 ml",
+"vz": [
+"64b899068e4f9f41fb18b295"
+],
+"vz_nomes": [
+"093 brand d g light blue 25 ml"
+]
+},
+"p00272": {
+"nome": "094 brand valentina poudre 25 ml",
+"vz": [
+"633e34b8da3d3633f6400623"
+],
+"vz_nomes": [
+"094 brand valentina poudre 25 ml"
+]
+},
+"p00274": {
+"nome": "133 brand eternity 25 ml",
+"vz": [
+"6502560fd2c5d410c66fd002"
+],
+"vz_nomes": [
+"133 brand eternity 25 ml"
+]
+},
+"p00275": {
+"nome": "176 brand issey miyake feminino 25 ml",
+"vz": [
+"6497b51bfadbf245f967279d"
+],
+"vz_nomes": [
+"176 brand issey miyake feminino 25 ml"
+]
+},
+"p00277": {
+"nome": "237 brand leau pra kenzo 25 ml",
+"vz": [
+"68780aa896a47e178f07541d"
+],
+"vz_nomes": [
+"237 brand leau pra kenzo 25 ml"
+]
+},
+"p00278": {
+"nome": "250 brand 250 a wanted masculino 25 ml",
+"vz": [
+"67758607640adb2efd367bd2"
+],
+"vz_nomes": [
+"250 brand 250 a wanted masculino 25 ml"
+]
+},
+"p00279": {
+"nome": "256 brand lady million empire fem 25 ml",
+"vz": [
+"66a269070f0cb17d2d07b2e9"
+],
+"vz_nomes": [
+"256 brand lady million empire fem 25 ml"
+]
+},
+"p00280": {
+"nome": "285 brand 25 ml joop",
+"vz": [
+"66f2d0957db62730df2e172a"
+],
+"vz_nomes": [
+"285 brand 25 ml joop"
+]
+},
+"p00281": {
+"nome": "288 brand 25 ml",
+"vz": [
+"68cc5ae830647423c749ac87"
+],
+"vz_nomes": [
+"288 brand 25 ml"
+]
+},
+"p00282": {
+"nome": "296 brand 25 ml phantom",
+"vz": [
+"66f2cc749292c074af10b8b7"
+],
+"vz_nomes": [
+"296 brand 25 ml phantom"
+]
+},
+"p00283": {
+"nome": "311 versace eros feminino",
+"vz": [
+"686bc44f0ea4013ff430ff51"
+],
+"vz_nomes": [
+"311 versace eros feminino"
+]
+},
+"p00284": {
+"nome": "324 brand la belle brandcollection 25 ml",
+"vz": [
+"68cc5e96e9a9a729e115bd6e"
+],
+"vz_nomes": [
+"324 brand la belle brandcollection 25 ml"
+]
+},
+"p00285": {
+"nome": "371 brand fantasy naked 25 ml",
+"vz": [
+"66a269e66187c64bcf2f06eb"
+],
+"vz_nomes": [
+"371 brand fantasy naked 25 ml"
+]
+},
+"p00287": {
+"nome": "375 brand la belle parfum 25 ml",
+"vz": [
+"6a625d65be6434ae62048c42"
+],
+"vz_nomes": [
+"375 brand la belle parfum 25 ml"
+]
+},
+"p00289": {
+"nome": "387 brand 25 ml wanted the most",
+"vz": [
+"66f2ced01f1ab35b235f548e"
+],
+"vz_nomes": [
+"387 brand 25 ml wanted the most"
+]
+},
+"p00290": {
+"nome": "394 brand toy boy moschino 25 ml",
+"vz": [
+"66a2659a657f2c1eee116e8c"
+],
+"vz_nomes": [
+"394 brand toy boy moschino 25 ml"
+]
+},
+"p00291": {
+"nome": "427 brand phantom intense 25 ml",
+"vz": [
+"68cd45ac7b24a073a022edb2"
+],
+"vz_nomes": [
+"427 brand phantom intense 25 ml"
+]
+},
+"p00294": {
+"nome": "a 009 minitura arabe 25 ml ametisty",
+"vz": [
+"6821f5b5a187dc0dac545866"
+],
+"vz_nomes": [
+"a 009 minitura arabe 25 ml ametisty"
+]
+},
+"p00303": {
+"nome": "brand 366 angel elixir",
+"vz": [
+"6a47f190e79504ac550250c6"
+],
+"vz_nomes": [
+"brand 366 angel elixir"
+]
+},
+"p00305": {
+"nome": "brand collection no 402 inpiracap erba pura xerjoff 25 ml",
+"vz": [
+"66117e1a90ee086a5412739b"
+],
+"vz_nomes": [
+"brand collection no 402 inpiracap erba pura xerjoff 25 ml"
+]
+},
+"p00308": {
+"nome": "n 001 brandcollection 25 ml allure sport",
+"vz": [
+"664a94bbd600a141b57a049d"
+],
+"vz_nomes": [
+"n 001 brandcollection 25 ml allure sport"
+]
+},
+"p00309": {
+"nome": "n 003 brandcollection 25 ml ch",
+"vz": [
+"6753d3ebffdccd2f6b76fadf"
+],
+"vz_nomes": [
+"n 003 brandcollection 25 ml ch"
+]
+},
+"p00310": {
+"nome": "n 004 brandcollection 25 ml ch men masculino",
+"vz": [
+"64b89456f3397d197d2cf173"
+],
+"vz_nomes": [
+"n 004 brandcollection 25 ml ch men masculino"
+]
+},
+"p00311": {
+"nome": "n 007 brandcollection 25 ml jadore",
+"vz": [
+"664a943ff7a50c16344a9ec3"
+],
+"vz_nomes": [
+"n 007 brandcollection 25 ml jadore"
+]
+},
+"p00312": {
+"nome": "n 008 brandcollection perfume vip mem 25 ml",
+"vz": [
+"692cb4976e35d8b54d046784"
+],
+"vz_nomes": [
+"n 008 brandcollection perfume vip mem 25 ml"
+]
+},
+"p00313": {
+"nome": "n 010 brandcollection 25 ml tom ford black orchid",
+"vz": [
+"64b894a27a05be61b123a0bc"
+],
+"vz_nomes": [
+"n 010 brandcollection 25 ml tom ford black orchid"
+]
+},
+"p00314": {
+"nome": "n 017 brand nina ricci 25 ml",
+"vz": [
+"633e21e549ffb226782fe2fb"
+],
+"vz_nomes": [
+"n 017 brand nina ricci 25 ml"
+]
+},
+"p00315": {
+"nome": "n 018 brandcollection 25 ml",
+"vz": [
+"64b8950f8665e132d41a8c37"
+],
+"vz_nomes": [
+"n 018 brandcollection 25 ml"
+]
+},
+"p00316": {
+"nome": "n 019 brandcollection 25 ml",
+"vz": [
+"6753d45007945c17d6510b67"
+],
+"vz_nomes": [
+"n 019 brandcollection 25 ml"
+]
+},
+"p00318": {
+"nome": "n 021 brandcollection 25 ml",
+"vz": [
+"667d810df8c7aa659d7963de"
+],
+"vz_nomes": [
+"n 021 brandcollection 25 ml"
+]
+},
+"p00319": {
+"nome": "n 024 brand 25 ml",
+"vz": [
+"6753d4634bb3c134e20ef19f"
+],
+"vz_nomes": [
+"n 024 brand 25 ml"
+]
+},
+"p00320": {
+"nome": "n 026 brandcollection 25 ml",
+"vz": [
+"664a946b4adc0047303e9c86"
+],
+"vz_nomes": [
+"n 026 brandcollection 25 ml"
+]
+},
+"p00321": {
+"nome": "n 029 brandcollection 25 ml nina rrici maca",
+"vz": [
+"64b89560683ee61ea511ec4e"
+],
+"vz_nomes": [
+"n 029 brandcollection 25 ml nina rrici maca"
+]
+},
+"p00322": {
+"nome": "n 030 brandcollection 25 ml versace",
+"vz": [
+"664a945290b6cd306a51ce92"
+],
+"vz_nomes": [
+"n 030 brandcollection 25 ml versace"
+]
+},
+"p00324": {
+"nome": "n 034 brandcollection 212 vip rose 25 ml",
+"vz": [
+"664a94201c1f752e55626969"
+],
+"vz_nomes": [
+"n 034 brandcollection 212 vip rose 25 ml"
+]
+},
+"p00327": {
+"nome": "n 052 brandcollection dior addict 25 ml",
+"vz": [
+"633e2d6bd92e6968f42cb2eb"
+],
+"vz_nomes": [
+"n 052 brandcollection dior addict 25 ml"
+]
+},
+"p00328": {
+"nome": "n 057 brand valentina white 25 ml",
+"vz": [
+"633e2eb55fdb7d1d08481cb6"
+],
+"vz_nomes": [
+"n 057 brand valentina white 25 ml"
+]
+},
+"p00330": {
+"nome": "n 063 brand si 25 ml",
+"vz": [
+"6732cc47ce3bd53818026801"
+],
+"vz_nomes": [
+"n 063 brand si 25 ml"
+]
+},
+"p00331": {
+"nome": "n 064 brandcollection 25 ml",
+"vz": [
+"67812629b0679a57cd60a784"
+],
+"vz_nomes": [
+"n 064 brandcollection 25 ml"
+]
+},
+"p00332": {
+"nome": "n 065 brandcollection 25 ml ange ou dremon",
+"vz": [
+"6497adc52e476361ed0080a2"
+],
+"vz_nomes": [
+"n 065 brandcollection 25 ml ange ou dremon"
+]
+},
+"p00333": {
+"nome": "n 066 brandcollection 25 ml silva sente intense",
+"vz": [
+"6497adf00acdd02a154acc27"
+],
+"vz_nomes": [
+"n 066 brandcollection 25 ml silva sente intense"
+]
+},
+"p00334": {
+"nome": "n 069 brand la nuit tresor 25 ml",
+"vz": [
+"633e301c01a634207515e75f"
+],
+"vz_nomes": [
+"n 069 brand la nuit tresor 25 ml"
+]
+},
+"p00335": {
+"nome": "n 070 brandcollection 25 ml blue de chanel",
+"vz": [
+"6497ae2c58e33f48bb23d9d3"
+],
+"vz_nomes": [
+"n 070 brandcollection 25 ml blue de chanel"
+]
+},
+"p00336": {
+"nome": "n 074 brandcollection 25 ml si armani si rose",
+"vz": [
+"64b8979da5362f570e354108"
+],
+"vz_nomes": [
+"n 074 brandcollection 25 ml si armani si rose"
+]
+},
+"p00337": {
+"nome": "n 076 brand la vie intense 25 ml",
+"vz": [
+"633e30f821b83a4e0327ea9b"
+],
+"vz_nomes": [
+"n 076 brand la vie intense 25 ml"
+]
+},
+"p00338": {
+"nome": "n 079 brandcollection 25 ml 212 vip wild party",
+"vz": [
+"64b8981984c34a760b665277"
+],
+"vz_nomes": [
+"n 079 brandcollection 25 ml 212 vip wild party"
+]
+},
+"p00339": {
+"nome": "n 080 brandcollection 25 ml angel ou demon",
+"vz": [
+"64ffd3c446de8322bc0441f3"
+],
+"vz_nomes": [
+"n 080 brandcollection 25 ml angel ou demon"
+]
+},
+"p00340": {
+"nome": "n 082 brandcollection 25 ml fahrenheite",
+"vz": [
+"6497aee9ba29ed1ae3132a80"
+],
+"vz_nomes": [
+"n 082 brandcollection 25 ml fahrenheite"
+]
+},
+"p00341": {
+"nome": "n 083 brand montblanc spirit 25 ml",
+"vz": [
+"633e3274c707d7312925934b"
+],
+"vz_nomes": [
+"n 083 brand montblanc spirit 25 ml"
+]
+},
+"p00342": {
+"nome": "n 085 brandcollection 25 ml d g pour femme",
+"vz": [
+"64b8987fc3e8277d8a32b3c6"
+],
+"vz_nomes": [
+"n 085 brandcollection 25 ml d g pour femme"
+]
+},
+"p00343": {
+"nome": "n 087 brand olympea 25 ml",
+"vz": [
+"633e335e9c89ad743f1f0f9f"
+],
+"vz_nomes": [
+"n 087 brand olympea 25 ml"
+]
+},
+"p00347": {
+"nome": "n 100 brand sauvage 25 ml",
+"vz": [
+"633e35808c4f436b256faebd"
+],
+"vz_nomes": [
+"n 100 brand sauvage 25 ml"
+]
+},
+"p00348": {
+"nome": "n 102 brand 212 men masculino 25 ml",
+"vz": [
+"633f66ed3e1a0937fe7118a5"
+],
+"vz_nomes": [
+"n 102 brand 212 men masculino 25 ml"
+]
+},
+"p00349": {
+"nome": "n 105 brandcollection lady million",
+"vz": [
+"67337ba2cb00aa40ac396b42"
+],
+"vz_nomes": [
+"n 105 brandcollection lady million"
+]
+},
+"p00350": {
+"nome": "n 109 brand 25 ml kenzo world",
+"vz": [
+"6497b0c07ca2ab76576bf70d"
+],
+"vz_nomes": [
+"n 109 brand 25 ml kenzo world"
+]
+},
+"p00351": {
+"nome": "n 116 brand invctus 25 ml",
+"vz": [
+"633f6905700e442a7055f18f"
+],
+"vz_nomes": [
+"n 116 brand invctus 25 ml"
+]
+},
+"p00352": {
+"nome": "n 128 brandcollection 25 ml the tragedy",
+"vz": [
+"64b89b59d61e7172e812e4cf"
+],
+"vz_nomes": [
+"n 128 brandcollection 25 ml the tragedy"
+]
+},
+"p00353": {
+"nome": "n 132 brandcollection fantasy 25 ml",
+"vz": [
+"633f6bd6ab00445d484be0e9"
+],
+"vz_nomes": [
+"n 132 brandcollection fantasy 25 ml"
+]
+},
+"p00354": {
+"nome": "n 136 brand scandal 25 ml",
+"vz": [
+"633f6c44bffd1e651f6a1390"
+],
+"vz_nomes": [
+"n 136 brand scandal 25 ml"
+]
+},
+"p00356": {
+"nome": "n 138 brand amor amor 25 ml",
+"vz": [
+"633f6c91f10f2c635201f702"
+],
+"vz_nomes": [
+"n 138 brand amor amor 25 ml"
+]
+},
+"p00359": {
+"nome": "n 152 brand delina meliora 25 ml",
+"vz": [
+"633f6ec6e256c364ff2d89a0"
+],
+"vz_nomes": [
+"n 152 brand delina meliora 25 ml"
+]
+},
+"p00360": {
+"nome": "n 155 brandcollection 25 ml acqua di gio masculino",
+"vz": [
+"6497b296690765602e767441"
+],
+"vz_nomes": [
+"n 155 brandcollection 25 ml acqua di gio masculino"
+]
+},
+"p00361": {
+"nome": "n 156 brandcollection 25 ml 212 sexy men",
+"vz": [
+"6497b2cf0aa7ae1ed05c2765"
+],
+"vz_nomes": [
+"n 156 brandcollection 25 ml 212 sexy men"
+]
+},
+"p00362": {
+"nome": "n 159 brand libre ysl 25 ml",
+"vz": [
+"633f702639e127009d3cd2e2"
+],
+"vz_nomes": [
+"n 159 brand libre ysl 25 ml"
+]
+},
+"p00364": {
+"nome": "n 164 brandcollection 25 ml armani code",
+"vz": [
+"6497b36a0acdd02a154acc39"
+],
+"vz_nomes": [
+"n 164 brandcollection 25 ml armani code"
+]
+},
+"p00366": {
+"nome": "n 170 brand versace blue dylan 25 ml",
+"vz": [
+"633f71107a600324081638df"
+],
+"vz_nomes": [
+"n 170 brand versace blue dylan 25 ml"
+]
+},
+"p00367": {
+"nome": "n 171 brandcollection 25 ml jean paul femenino",
+"vz": [
+"6497b47cfadbf245f967279c"
+],
+"vz_nomes": [
+"n 171 brandcollection 25 ml jean paul femenino"
+]
+},
+"p00368": {
+"nome": "n 175 brandcollection 25 ml azzaro tradicional",
+"vz": [
+"6497b4dfa4c4f6515859657c"
+],
+"vz_nomes": [
+"n 175 brandcollection 25 ml azzaro tradicional"
+]
+},
+"p00369": {
+"nome": "n 178 brand pure xs men 25 ml",
+"vz": [
+"633f726725b4f278387b6e9d"
+],
+"vz_nomes": [
+"n 178 brand pure xs men 25 ml"
+]
+},
+"p00370": {
+"nome": "n 179 brand si passion 25 ml",
+"vz": [
+"633f729d25646a05706e6065"
+],
+"vz_nomes": [
+"n 179 brand si passion 25 ml"
+]
+},
+"p00371": {
+"nome": "n 180 brand gucci bloom acqua di fiori 25 ml",
+"vz": [
+"633f72d12229a269b6471ae3"
+],
+"vz_nomes": [
+"n 180 brand gucci bloom acqua di fiori 25 ml"
+]
+},
+"p00372": {
+"nome": "n 188 brandcollection 25 ml wy way",
+"vz": [
+"64bc83fc1314db23c161513b"
+],
+"vz_nomes": [
+"n 188 brandcollection 25 ml wy way"
+]
+},
+"p00373": {
+"nome": "n 190 brandcollection 25 ml animale",
+"vz": [
+"67282d6103a6c0375a28bd30"
+],
+"vz_nomes": [
+"n 190 brandcollection 25 ml animale"
+]
+},
+"p00374": {
+"nome": "n 191 brandcollection 25 ml lady millon luck feminino",
+"vz": [
+"6497b5acba29ed1ae3132a98"
+],
+"vz_nomes": [
+"n 191 brandcollection 25 ml lady millon luck feminino"
+]
+},
+"p00375": {
+"nome": "n 194 brandcollection 25 ml 212 sexy feminino",
+"vz": [
+"6497b5d489f78a2fed1ecc96"
+],
+"vz_nomes": [
+"n 194 brandcollection 25 ml 212 sexy feminino"
+]
+},
+"p00376": {
+"nome": "n 202 brandcollection 25 ml black xs",
+"vz": [
+"6497bd5613b0d2528b3314ac"
+],
+"vz_nomes": [
+"n 202 brandcollection 25 ml black xs"
+]
+},
+"p00377": {
+"nome": "n 203 brand lanuit tresor la folie 25 ml",
+"vz": [
+"633f75d4700e442a7055f21c"
+],
+"vz_nomes": [
+"n 203 brand lanuit tresor la folie 25 ml"
+]
+},
+"p00378": {
+"nome": "n 205 brand gualtier divine feminino 25 ml",
+"vz": [
+"67282e1956bd15758d6fdcd4"
+],
+"vz_nomes": [
+"n 205 brand gualtier divine feminino 25 ml"
+]
+},
+"p00379": {
+"nome": "n 210 brand black xs fem 25 ml",
+"vz": [
+"633f76d74a424b260c551240"
+],
+"vz_nomes": [
+"n 210 brand black xs fem 25 ml"
+]
+},
+"p00380": {
+"nome": "n 214 brand invctus victory 25 ml",
+"vz": [
+"633f77006e69083e747db4f4"
+],
+"vz_nomes": [
+"n 214 brand invctus victory 25 ml"
+]
+},
+"p00381": {
+"nome": "n 220 brand acqua di gio profumo 25 ml",
+"vz": [
+"633f77672b5a2151291b8e57"
+],
+"vz_nomes": [
+"n 220 brand acqua di gio profumo 25 ml"
+]
+},
+"p00383": {
+"nome": "n 224 brand d g k 25 ml",
+"vz": [
+"633f7790f5644804b8669b33"
+],
+"vz_nomes": [
+"n 224 brand d g k 25 ml"
+]
+},
+"p00385": {
+"nome": "n 229 brand chanel 5 25 ml",
+"vz": [
+"633f788959a6da2d2b0fa77a"
+],
+"vz_nomes": [
+"n 229 brand chanel 5 25 ml"
+]
+},
+"p00386": {
+"nome": "n 230 brand jimmy choo fem 25 ml",
+"vz": [
+"633f78d9bb0b42370c5f7cd0"
+],
+"vz_nomes": [
+"n 230 brand jimmy choo fem 25 ml"
+]
+},
+"p00387": {
+"nome": "n 235 brand bvlgari rose blossm 25 ml",
+"vz": [
+"633f79b5091bec04592cba1d"
+],
+"vz_nomes": [
+"n 235 brand bvlgari rose blossm 25 ml"
+]
+},
+"p00388": {
+"nome": "n 238 brand idole 25 ml",
+"vz": [
+"633f79dea687d347496bc4aa"
+],
+"vz_nomes": [
+"n 238 brand idole 25 ml"
+]
+},
+"p00389": {
+"nome": "n 239 brand dior joy 25 ml",
+"vz": [
+"633f7a1e40982140f65dc01f"
+],
+"vz_nomes": [
+"n 239 brand dior joy 25 ml"
+]
+},
+"p00390": {
+"nome": "n 240 brandcollection 25 ml",
+"vz": [
+"67e42fbb1c66237ad34f1590"
+],
+"vz_nomes": [
+"n 240 brandcollection 25 ml"
+]
+},
+"p00391": {
+"nome": "n 242 brand versace eros 25 ml",
+"vz": [
+"633f7a49494e7b76eb5d9c4a"
+],
+"vz_nomes": [
+"n 242 brand versace eros 25 ml"
+]
+},
+"p00392": {
+"nome": "n 246 brand burberry her 25 ml",
+"vz": [
+"633f7aeb2461bb7e5d6df58a"
+],
+"vz_nomes": [
+"n 246 brand burberry her 25 ml"
+]
+},
+"p00393": {
+"nome": "n 247 brandcollection 25 ml baccarat rouge",
+"vz": [
+"64b98fe25bdf937e0146adb4"
+],
+"vz_nomes": [
+"n 247 brandcollection 25 ml baccarat rouge"
+]
+},
+"p00394": {
+"nome": "n 249 brand azzaro wanted girl 25 ml",
+"vz": [
+"633f7b827c8be8715801020e"
+],
+"vz_nomes": [
+"n 249 brand azzaro wanted girl 25 ml"
+]
+},
+"p00395": {
+"nome": "n 253 brand la vie est belle l eclat 25 ml",
+"vz": [
+"633f7c62778b43050069bda6"
+],
+"vz_nomes": [
+"n 253 brand la vie est belle l eclat 25 ml"
+]
+},
+"p00396": {
+"nome": "n 264 brand lacoste l hommen",
+"vz": [
+"633f7dbf5580ba57c11ee294"
+],
+"vz_nomes": [
+"n 264 brand lacoste l hommen"
+]
+},
+"p00397": {
+"nome": "n 265 brand versace dylan blue fem 25 ml",
+"vz": [
+"633f7dfa298cd44ea2006844"
+],
+"vz_nomes": [
+"n 265 brand versace dylan blue fem 25 ml"
+]
+},
+"p00398": {
+"nome": "n 266 brandcollection 25 ml diesel only",
+"vz": [
+"6497bd162e476361ed0080fe"
+],
+"vz_nomes": [
+"n 266 brandcollection 25 ml diesel only"
+]
+},
+"p00400": {
+"nome": "n 270 brandcollection 25 ml tom ford lost cherry",
+"vz": [
+"6497bd3d3a916a38c036e532"
+],
+"vz_nomes": [
+"n 270 brandcollection 25 ml tom ford lost cherry"
+]
+},
+"p00401": {
+"nome": "n 286 brandcollection 25 ml ferrari black",
+"vz": [
+"6497bca79327bd4c263c2123"
+],
+"vz_nomes": [
+"n 286 brandcollection 25 ml ferrari black"
+]
+},
+"p00402": {
+"nome": "n 292 brandcollection 25 ml la vie est belle la belle novidade",
+"vz": [
+"64fa77a57b8cef0bf96ccf55"
+],
+"vz_nomes": [
+"n 292 brandcollection 25 ml la vie est belle la belle novidade"
+]
+},
+"p00403": {
+"nome": "n 294 brandcollection 25 ml givenchy rouge",
+"vz": [
+"64bc84e76d11ef2528252877"
+],
+"vz_nomes": [
+"n 294 brandcollection 25 ml givenchy rouge"
+]
+},
+"p00404": {
+"nome": "n 303 brandcollection 25 ml d g devoltion",
+"vz": [
+"6925f39b159e35bff106aaa2"
+],
+"vz_nomes": [
+"n 303 brandcollection 25 ml d g devoltion"
+]
+},
+"p00406": {
+"nome": "n 312 brandcollection for women 25 ml",
+"vz": [
+"67ec4c5d9bc5b0718274f08c"
+],
+"vz_nomes": [
+"n 312 brandcollection for women 25 ml"
+]
+},
+"p00407": {
+"nome": "n 314 brandcollection 25 ml louis vetton",
+"vz": [
+"6497b75ffae0ca7da44003fa"
+],
+"vz_nomes": [
+"n 314 brandcollection 25 ml louis vetton"
+]
+},
+"p00408": {
+"nome": "n 321 brandcollection",
+"vz": [
+"679a72d6456ae94e2454feb7"
+],
+"vz_nomes": [
+"n 321 brandcollection"
+]
+},
+"p00409": {
+"nome": "n 323 brand jp 25 ml",
+"vz": [
+"6925aa29e2efc8036605e7bf"
+],
+"vz_nomes": [
+"n 323 brand jp 25 ml"
+]
+},
+"p00410": {
+"nome": "n 325 brand jp le male parfum 25 ml",
+"vz": [
+"6925aa6f2f24bd1ed50c9e80"
+],
+"vz_nomes": [
+"n 325 brand jp le male parfum 25 ml"
+]
+},
+"p00411": {
+"nome": "n 327 brandcollection 25 ml cucci novidade",
+"vz": [
+"64fa771ed2681c4c34425cbf"
+],
+"vz_nomes": [
+"n 327 brandcollection 25 ml cucci novidade"
+]
+},
+"p00414": {
+"nome": "n 336 brandcollection 25 ml my way intense",
+"vz": [
+"664a94a10aacdb0af366dd62"
+],
+"vz_nomes": [
+"n 336 brandcollection 25 ml my way intense"
+]
+},
+"p00415": {
+"nome": "n 338 brandcollection 25 ml lancamento",
+"vz": [
+"66ba5f5179629d11531add05"
+],
+"vz_nomes": [
+"n 338 brandcollection 25 ml lancamento"
+]
+},
+"p00416": {
+"nome": "n 341 brandcollection 25 ml chole",
+"vz": [
+"67812568c0c103455f3d9d33"
+],
+"vz_nomes": [
+"n 341 brandcollection 25 ml chole"
+]
+},
+"p00417": {
+"nome": "n 348 brandcollection 25 ml delina novo",
+"vz": [
+"64f69d8914bdae10fa1c1d94"
+],
+"vz_nomes": [
+"n 348 brandcollection 25 ml delina novo"
+]
+},
+"p00418": {
+"nome": "n 350 brand invctus platinum 25 ml",
+"vz": [
+"636694440c018329bf53c4a9"
+],
+"vz_nomes": [
+"n 350 brand invctus platinum 25 ml"
+]
+},
+"p00419": {
+"nome": "n 356 brandcollection 25 ml jadore novo",
+"vz": [
+"699efc00154ce03204046e5d"
+],
+"vz_nomes": [
+"n 356 brandcollection 25 ml jadore novo"
+]
+},
+"p00420": {
+"nome": "n 361 brandcollection 25 ml libre intense",
+"vz": [
+"6497bcf28f8b8b1d2815b00f"
+],
+"vz_nomes": [
+"n 361 brandcollection 25 ml libre intense"
+]
+},
+"p00421": {
+"nome": "n 365 brandcollection 25 ml fame robo feminina",
+"vz": [
+"6497b852c097f00749527bc9"
+],
+"vz_nomes": [
+"n 365 brandcollection 25 ml fame robo feminina"
+]
+},
+"p00422": {
+"nome": "n 367 varaya feminino 25 ml",
+"vz": [
+"677587c7d4700e4b9e0214a6"
+],
+"vz_nomes": [
+"n 367 varaya feminino 25 ml"
+]
+},
+"p00424": {
+"nome": "n 369 brandcollection 25 ml",
+"vz": [
+"6775881e6ae2cd24397a42a0"
+],
+"vz_nomes": [
+"n 369 brandcollection 25 ml"
+]
+},
+"p00425": {
+"nome": "n 374 brand le black opium 25 ml",
+"vz": [
+"6a888f745bd61667a2013714"
+],
+"vz_nomes": [
+"n 374 brand le black opium 25 ml"
+]
+},
+"p00426": {
+"nome": "n 376 brandcollection jean paul le beau",
+"vz": [
+"69c29d4de4a8eac5c90cae39"
+],
+"vz_nomes": [
+"n 376 brandcollection jean paul le beau"
+]
+},
+"p00427": {
+"nome": "n 378 brandcollection 25 ml robo rosa",
+"vz": [
+"67758723a9b9dc083b0d910b"
+],
+"vz_nomes": [
+"n 378 brandcollection 25 ml robo rosa"
+]
+},
+"p00428": {
+"nome": "n 383 brand la nuit fleur 25 ml",
+"vz": [
+"6a8887ab61e0de5e4d0a9a64"
+],
+"vz_nomes": [
+"n 383 brand la nuit fleur 25 ml"
+]
+},
+"p00429": {
+"nome": "n 384 brandcollection 25 ml miss doir lancamento",
+"vz": [
+"662730c45f5bc41d865c8f5d"
+],
+"vz_nomes": [
+"n 384 brandcollection 25 ml miss doir lancamento"
+]
+},
+"p00430": {
+"nome": "n 386 brand azzaro masculino 25 ml",
+"vz": [
+"67f975e943dea2554a15d20f"
+],
+"vz_nomes": [
+"n 386 brand azzaro masculino 25 ml"
+]
+},
+"p00431": {
+"nome": "n 396 brand collection 396 inspiracao toy 2 moschino 25 ml",
+"vz": [
+"676d6e86f461f074f0334bbb"
+],
+"vz_nomes": [
+"n 396 brand collection 396 inspiracao toy 2 moschino 25 ml"
+]
+},
+"p00433": {
+"nome": "n 410 brand 25 ml d g femenino",
+"vz": [
+"663bb73a9151a92ea2306e8d"
+],
+"vz_nomes": [
+"n 410 brand 25 ml d g femenino"
+]
+},
+"p00434": {
+"nome": "n 415 brandcollection 25 ml robo",
+"vz": [
+"663bb6e8f7136340803d9df1"
+],
+"vz_nomes": [
+"n 415 brandcollection 25 ml robo"
+]
+},
+"p00436": {
+"nome": "n 428 fame intense 25 ml",
+"vz": [
+"6a739524951b3328f301a531"
+],
+"vz_nomes": [
+"n 428 fame intense 25 ml"
+]
+},
+"p00439": {
+"nome": "n 440 brandcollection 25 ml phantom elixir",
+"vz": [
+"69c29d97978182eafb0a44bc"
+],
+"vz_nomes": [
+"n 440 brandcollection 25 ml phantom elixir"
+]
+},
+"p00440": {
+"nome": "n 441 tubete yara rosa 30 ml",
+"vz": [
+"679a1e38291ffa78b30c74b3"
+],
+"vz_nomes": [
+"n 441 tubete yara rosa 30 ml"
+]
+},
+"p00441": {
+"nome": "n 442 tubete royal amber 30 ml",
+"vz": [
+"68cc021386a0b675e5399bad"
+],
+"vz_nomes": [
+"n 442 tubete royal amber 30 ml"
+]
+},
+"p00442": {
+"nome": "n 444 brand fafa 25 ml",
+"vz": [
+"6a888efd763f3e639a002b1a"
+],
+"vz_nomes": [
+"n 444 brand fafa 25 ml"
+]
+},
+"p00443": {
+"nome": "n 461 miniatura chloe nomade",
+"vz": [
+"6a72071abb98afebd50a8445"
+],
+"vz_nomes": [
+"n 461 miniatura chloe nomade"
+]
+},
+"p00444": {
+"nome": "n 478 brand libre l eau nue 25 ml",
+"vz": [
+"6a88880e1dbcda76560acee9"
+],
+"vz_nomes": [
+"n 478 brand libre l eau nue 25 ml"
+]
+},
+"p00445": {
+"nome": "n 479 brand si passione musk 25 ml",
+"vz": [
+"6a888859243400b96c074025"
+],
+"vz_nomes": [
+"n 479 brand si passione musk 25 ml"
+]
+},
+"p00446": {
+"nome": "n 480 brand olympea absolut 25 ml",
+"vz": [
+"6a8c2ee81de2812f3e00a7d8"
+],
+"vz_nomes": [
+"n 480 brand olympea absolut 25 ml"
+]
+},
+"p00447": {
+"nome": "n 483 miniatura chance esplendor 25 ml",
+"vz": [
+"6a74d32680da6b1aab097115"
+],
+"vz_nomes": [
+"n 483 miniatura chance esplendor 25 ml"
+]
+},
+"p00448": {
+"nome": "n 828 best brandcollection 30 ml body boy",
+"vz": [
+"685d9895263ec614b77a74d3"
+],
+"vz_nomes": [
+"n 828 best brandcollection 30 ml body boy"
+]
+},
+"p00449": {
+"nome": "n 395 brand 25 ml",
+"vz": [
+"669276d66ab17a5d311a6906"
+],
+"vz_nomes": [
+"n 395 brand 25 ml"
+]
+},
+"p00450": {
+"nome": "n 062 brand nina ricci intense 25 ml",
+"vz": [
+"633e2f5c50764144244e0119"
+],
+"vz_nomes": [
+"n 062 brand nina ricci intense 25 ml"
+]
+},
+"p00451": {
+"nome": "n 134 brandcollection 25 ml chancel cabrielle",
+"vz": [
+"64e9505c6118293d834d9aad"
+],
+"vz_nomes": [
+"n 134 brandcollection 25 ml chancel cabrielle"
+]
+},
+"p00453": {
+"nome": "n 289 brand rouge royal 25 ml",
+"vz": [
+"633f8149551de65fc76a31a2"
+],
+"vz_nomes": [
+"n 289 brand rouge royal 25 ml"
+]
+},
+"p00454": {
+"nome": "n 293 brand idole intense 25 ml",
+"vz": [
+"633f8180b54aaa6c2e716312"
+],
+"vz_nomes": [
+"n 293 brand idole intense 25 ml"
+]
+},
+"p00455": {
+"nome": "n 295 brand cloud 25 ml",
+"vz": [
+"633f81ad094ac513c00cdc82"
+],
+"vz_nomes": [
+"n 295 brand cloud 25 ml"
+]
+},
+"p00456": {
+"nome": "n 316 brand scandal gold 25 ml",
+"vz": [
+"633f8265fea88f3bbd07b7b8"
+],
+"vz_nomes": [
+"n 316 brand scandal gold 25 ml"
+]
+},
+"p00457": {
+"nome": "n 320 brand chole nathrelle 25 ml",
+"vz": [
+"633f82986b12f37e5f236de8"
+],
+"vz_nomes": [
+"n 320 brand chole nathrelle 25 ml"
+]
+},
+"p00458": {
+"nome": "n 370 brandcollection 25 ml versace novo",
+"vz": [
+"651ed09304c6de2cbd1fad25"
+],
+"vz_nomes": [
+"n 370 brandcollection 25 ml versace novo"
+]
+},
+"p00460": {
+"nome": "novidade brand 347 ch 212 25 ml",
+"vz": [
+"63b8aa3d5561474b7c2015fc"
+],
+"vz_nomes": [
+"novidade brand 347 ch 212 25 ml"
+]
+},
+"p00461": {
+"nome": "novidade brandcollection 25 ml n 315",
+"vz": [
+"63b8ab24dbb3d76aea308433"
+],
+"vz_nomes": [
+"novidade brandcollection 25 ml n 315"
+]
+},
+"p00462": {
+"nome": "novidade brandcollection 25 ml n 340 ch 212",
+"vz": [
+"63b8aa80de288278e437ab87"
+],
+"vz_nomes": [
+"novidade brandcollection 25 ml n 340 ch 212"
+]
+},
+"p00463": {
+"nome": "novidade brandcollection n 349 olympea 25 ml",
+"vz": [
+"682cdc54e10d9745d53545ae"
+],
+"vz_nomes": [
+"novidade brandcollection n 349 olympea 25 ml"
+]
+},
+"p00469": {
+"nome": "dream brandcollection body splash coconut passion",
+"vz": [
+"66acf90000245a3e816e805a"
+],
+"vz_nomes": [
+"dream brandcollection body splash coconut passion"
+]
+},
+"p00470": {
+"nome": "dream brandcollection body splash love spell",
+"vz": [
+"66acf9d02517eb6db4623a07"
+],
+"vz_nomes": [
+"dream brandcollection body splash love spell"
+]
+},
+"p00471": {
+"nome": "dream brandcollection body splash pure seduction",
+"vz": [
+"66acf999f2d91a623f3c66e3"
+],
+"vz_nomes": [
+"dream brandcollection body splash pure seduction"
+]
+},
+"p00473": {
+"nome": "dream brand body splash pera",
+"vz": [
+"6753bad36b22d077643f3820"
+],
+"vz_nomes": [
+"dream brand body splash pera"
+]
+},
+"p00479": {
+"nome": "n 154 brandcollection 25 ml 212 vip black",
+"vz": [
+"6497b24b9327bd4c263c20f8"
+],
+"vz_nomes": [
+"n 154 brandcollection 25 ml 212 vip black"
+]
+},
+"p00480": {
+"nome": "n 174 brandcollection 25 ml polo blue",
+"vz": [
+"6497b4b0a503be07674903c7"
+],
+"vz_nomes": [
+"n 174 brandcollection 25 ml polo blue"
+]
+},
+"p00481": {
+"nome": "n 177 brandcollection 25 ml chole",
+"vz": [
+"64bbf98e3827691678124826"
+],
+"vz_nomes": [
+"n 177 brandcollection 25 ml chole"
+]
+},
+"p00483": {
+"nome": "n 389 brandcollection 25 ml la vie est belle novo",
+"vz": [
+"6627308ed2485a1d29470dfc"
+],
+"vz_nomes": [
+"n 389 brandcollection 25 ml la vie est belle novo"
+]
+},
+"p00484": {
+"nome": "n 435 brandcollection 25 ml",
+"vz": [
+"68ce9abfe635017dae5082ba"
+],
+"vz_nomes": [
+"n 435 brandcollection 25 ml"
+]
+},
+"p00485": {
+"nome": "n 477 brand la bomba 25 ml",
+"vz": [
+"6a8c2e263ddfafa39e05517c"
+],
+"vz_nomes": [
+"n 477 brand la bomba 25 ml"
+]
+},
+"p00487": {
+"nome": "a 017 miniatura arabe 25 ml tharwah gold",
+"vz": [
+"6821f6081925452b5a34de02"
+],
+"vz_nomes": [
+"a 017 miniatura arabe 25 ml tharwah gold"
+]
+},
+"p00488": {
+"nome": "a 020 gosh miniatura arabic 25 ml",
+"vz": [
+"6874f7c87eebf12b4d462640"
+],
+"vz_nomes": [
+"a 020 gosh miniatura arabic 25 ml"
+]
+},
+"p00489": {
+"nome": "a 001 miniatura arabe 25 ml asad",
+"vz": [
+"67f7bca8139e2d29ae636fe9"
+],
+"vz_nomes": [
+"a 001 miniatura arabe 25 ml asad"
+]
+},
+"p00490": {
+"nome": "a 002 miniatura arabe 25 ml yara rosa",
+"vz": [
+"67f7bcc9b5e9d97fab0456e2"
+],
+"vz_nomes": [
+"a 002 miniatura arabe 25 ml yara rosa"
+]
+},
+"p00491": {
+"nome": "a 003 miniatura arabe 30 ml yara laranja",
+"vz": [
+"6821f62c0a57a14c9207e444"
+],
+"vz_nomes": [
+"a 003 miniatura arabe 30 ml yara laranja"
+]
+},
+"p00492": {
+"nome": "a 004 miniatura arabe yara branco",
+"vz": [
+"683dbc3361028d79d616ad9e"
+],
+"vz_nomes": [
+"a 004 miniatura arabe yara branco"
+]
+},
+"p00493": {
+"nome": "a 005 miniatura arabe khamrah 25 ml",
+"vz": [
+"6824d3050c23aa00ce512a7c"
+],
+"vz_nomes": [
+"a 005 miniatura arabe khamrah 25 ml"
+]
+},
+"p00495": {
+"nome": "a 007 miniatura arabe 25 ml fakhar silver",
+"vz": [
+"67f7bc453af24f02db299600"
+],
+"vz_nomes": [
+"a 007 miniatura arabe 25 ml fakhar silver"
+]
+},
+"p00496": {
+"nome": "a 011 miniatura arabe 25 ml sublime",
+"vz": [
+"6824d271ee4adb26330fd7ad"
+],
+"vz_nomes": [
+"a 011 miniatura arabe 25 ml sublime"
+]
+},
+"p00497": {
+"nome": "a 012 miniatura arabe 25 ml badee honor",
+"vz": [
+"6824d2144839b4501368f74b"
+],
+"vz_nomes": [
+"a 012 miniatura arabe 25 ml badee honor"
+]
+},
+"p00498": {
+"nome": "a 016 miniatura arabe 25 ml emaan",
+"vz": [
+"689b940c9521443a3b1940b1"
+],
+"vz_nomes": [
+"a 016 miniatura arabe 25 ml emaan"
+]
+},
+"p00499": {
+"nome": "a 018 miniatura arabic 25 ml mussamum cobra",
+"vz": [
+"6874f752681ee221c44164f8"
+],
+"vz_nomes": [
+"a 018 miniatura arabic 25 ml mussamum cobra"
+]
+},
+"p00500": {
+"nome": "a 021 miniatura arabe 25 ml club de nuit precieux",
+"vz": [
+"6824d1cb656ea062e50b9bb2"
+],
+"vz_nomes": [
+"a 021 miniatura arabe 25 ml club de nuit precieux"
+]
+},
+"p00501": {
+"nome": "a 022 souvenir branco miniatura arabic 25 ml",
+"vz": [
+"68555736407107279149ecf8"
+],
+"vz_nomes": [
+"a 022 souvenir branco miniatura arabic 25 ml"
+]
+},
+"p00502": {
+"nome": "a 025 miniatura arabic 25 ml nobre blush",
+"vz": [
+"689b9462d68bf3271772ba74"
+],
+"vz_nomes": [
+"a 025 miniatura arabic 25 ml nobre blush"
+]
+},
+"p00503": {
+"nome": "a 027 miniatura arabic club de nuit iconico",
+"vz": [
+"6855570841cca60e032b5b23"
+],
+"vz_nomes": [
+"a 027 miniatura arabic club de nuit iconico"
+]
+},
+"p00504": {
+"nome": "a 029 miniatura arabic 25 ml 9 am preto",
+"vz": [
+"6874f7afc0c3592aec0a07f1"
+],
+"vz_nomes": [
+"a 029 miniatura arabic 25 ml 9 am preto"
+]
+},
+"p00505": {
+"nome": "a 030 miniatura arabic 25 ml ajwad",
+"vz": [
+"6874f793c0c3592aec0a07f0"
+],
+"vz_nomes": [
+"a 030 miniatura arabic 25 ml ajwad"
+]
+},
+"p00506": {
+"nome": "a 031 miniatura arabic 25 ml the kingdom masculino",
+"vz": [
+"6874f773420525083d32e6c9"
+],
+"vz_nomes": [
+"a 031 miniatura arabic 25 ml the kingdom masculino"
+]
+},
+"p00507": {
+"nome": "a 008 miniatura arabe fakhar gold 25 ml",
+"vz": [
+"67f7be47c0654824c50ad484"
+],
+"vz_nomes": [
+"a 008 miniatura arabe fakhar gold 25 ml"
+]
+},
+"p00508": {
+"nome": "a 014 sabah arabic",
+"vz": [
+"6874f6fe1006903c742a653c"
+],
+"vz_nomes": [
+"a 014 sabah arabic"
+]
+},
+"p00509": {
+"nome": "a 015 miniatura arabe ameer",
+"vz": [
+"685556b0e1574a72e17d732c"
+],
+"vz_nomes": [
+"a 015 miniatura arabe ameer"
+]
+},
+"p00510": {
+"nome": "a 019 arabic wazeer",
+"vz": [
+"68dec0a663778832d1312afa"
+],
+"vz_nomes": [
+"a 019 arabic wazeer"
+]
+},
+"p00511": {
+"nome": "a 028 arabic club nuit intense 25 ml",
+"vz": [
+"696e19bf534aa943260ab8fd"
+],
+"vz_nomes": [
+"a 028 arabic club nuit intense 25 ml"
+]
+},
+"p00512": {
+"nome": "a 032 miniatura arabic 25 ml nebra",
+"vz": [
+"68c41e8ba60c5a39ba1100e1"
+],
+"vz_nomes": [
+"a 032 miniatura arabic 25 ml nebra"
+]
+},
+"p00513": {
+"nome": "a 033 miniatura arabic yara candy 25 ml",
+"vz": [
+"689b944143d5502d9e2a2649"
+],
+"vz_nomes": [
+"a 033 miniatura arabic yara candy 25 ml"
+]
+},
+"p00514": {
+"nome": "a 037 arabic sakeena 25 ml",
+"vz": [
+"696e18525b2a94179d0f6a36"
+],
+"vz_nomes": [
+"a 037 arabic sakeena 25 ml"
+]
+},
+"p00515": {
+"nome": "n 038 arabic 25 ml nobel ameer",
+"vz": [
+"6928b1c3b57b03d100048f59"
+],
+"vz_nomes": [
+"n 038 arabic 25 ml nobel ameer"
+]
+},
+"p00517": {
+"nome": "819 bestbrandcollection 30 ml",
+"vz": [
+"68fcdd227eb934662f0c4274"
+],
+"vz_nomes": [
+"819 bestbrandcollection 30 ml"
+]
+},
+"p00519": {
+"nome": "a 024 miniatura arabe 25 ml royal amber",
+"vz": [
+"67f7bc2ab1c8b92ff163def6"
+],
+"vz_nomes": [
+"a 024 miniatura arabe 25 ml royal amber"
+]
+},
+"p00520": {
+"nome": "a 026 miniatura arabe 25 ml amber rogue 25 ml",
+"vz": [
+"67f7bc11469e0f25b340561d"
+],
+"vz_nomes": [
+"a 026 miniatura arabe 25 ml amber rogue 25 ml"
+]
+},
+"p00521": {
+"nome": "a 040 arabic 25 ml dania",
+"vz": [
+"696e17fa6b87095a8505f978"
+],
+"vz_nomes": [
+"a 040 arabic 25 ml dania"
+]
+},
+"p00531": {
+"nome": "n 007 body splash jadore",
+"vz": [
+"697e0df84b40bdd91b0d33cd"
+],
+"vz_nomes": [
+"n 007 body splash jadore"
+]
+},
+"p00532": {
+"nome": "n 021 body splash",
+"vz": [
+"697e122576e3dc9e7e0ce924"
+],
+"vz_nomes": [
+"n 021 body splash"
+]
+},
+"p00535": {
+"nome": "n 105 body splash lady millon",
+"vz": [
+"697e0dbff5489edb9f00d1ee"
+],
+"vz_nomes": [
+"n 105 body splash lady millon"
+]
+},
+"p00536": {
+"nome": "n 116 body splash",
+"vz": [
+"697e127f19541b30940bbc95"
+],
+"vz_nomes": [
+"n 116 body splash"
+]
+},
+"p00538": {
+"nome": "n 125 brand good girl vermelho 25 ml",
+"vz": [
+"633f6af81f895b01325ea8b2"
+],
+"vz_nomes": [
+"n 125 brand good girl vermelho 25 ml"
+]
+},
+"p00540": {
+"nome": "n 126 brand good girl tradicional 25 ml",
+"vz": [
+"633f6b53b6a9932e65101e5e"
+],
+"vz_nomes": [
+"n 126 brand good girl tradicional 25 ml"
+]
+},
+"p00542": {
+"nome": "n 173 brand good gil legere 25 ml",
+"vz": [
+"633f71a1094ac513c00cdba5"
+],
+"vz_nomes": [
+"n 173 brand good gil legere 25 ml"
+]
+},
+"p00544": {
+"nome": "n 193 brand good girl velvet",
+"vz": [
+"633f7412b2d63a083916d2af"
+],
+"vz_nomes": [
+"n 193 brand good girl velvet"
+]
+},
+"p00545": {
+"nome": "n 221 miniatura bolsinha 25 ml",
+"vz": [
+"6a6dfbfa64d0c535a20b49ce"
+],
+"vz_nomes": [
+"n 221 miniatura bolsinha 25 ml"
+]
+},
+"p00546": {
+"nome": "n 234 brandcollection novidade bvlgari infantil 25 ml",
+"vz": [
+"6350b21bb9ddd9141d066887"
+],
+"vz_nomes": [
+"n 234 brandcollection novidade bvlgari infantil 25 ml"
+]
+},
+"p00547": {
+"nome": "n 267 brandcollection 25 ml ggod gil supreme",
+"vz": [
+"64bc85d89613722d2d1c2553"
+],
+"vz_nomes": [
+"n 267 brandcollection 25 ml ggod gil supreme"
+]
+},
+"p00548": {
+"nome": "n 297 brandcollection 25 ml good gil very",
+"vz": [
+"64bc86017d284049645f97af"
+],
+"vz_nomes": [
+"n 297 brandcollection 25 ml good gil very"
+]
+},
+"p00549": {
+"nome": "n 357 brandcollection 25 ml good gil gold novo",
+"vz": [
+"652c6dd85aa057398f3308db"
+],
+"vz_nomes": [
+"n 357 brandcollection 25 ml good gil gold novo"
+]
+},
+"p00550": {
+"nome": "n 372 brandcollection 25 ml good gil fantasy",
+"vz": [
+"652c6df7aa213d70554add18"
+],
+"vz_nomes": [
+"n 372 brandcollection 25 ml good gil fantasy"
+]
+},
+"p00551": {
+"nome": "n 391 brandcollection 25 ml valentina borni",
+"vz": [
+"679a5f7cf4af062d53440e7c"
+],
+"vz_nomes": [
+"n 391 brandcollection 25 ml valentina borni"
+]
+},
+"p00552": {
+"nome": "n 402 body splash",
+"vz": [
+"697e139a26470e361f02e8be"
+],
+"vz_nomes": [
+"n 402 body splash"
+]
+},
+"p00554": {
+"nome": "n 443 brandcollection 25 ml bad boy elixir",
+"vz": [
+"69c29dd3fb4e5aff7f0b9363"
+],
+"vz_nomes": [
+"n 443 brandcollection 25 ml badboy elixir"
+]
+},
+"p00555": {
+"nome": "n 445 body splash",
+"vz": [
+"697e13825a5e4867a80df7df"
+],
+"vz_nomes": [
+"n 445 body splash"
+]
+},
+"p00559": {
+"nome": "n 807 best brand sapatinho 30 ml",
+"vz": [
+"666b9d14da50d111b75f0133"
+],
+"vz_nomes": [
+"n 807 best brand sapatinho 30 ml"
+]
+},
+"p00560": {
+"nome": "n 808 best brandcollection 30 ml sapatinho legend",
+"vz": [
+"663a8e3d422b156af85c6175"
+],
+"vz_nomes": [
+"n 808 best brandcollection 30 ml sapatinho legend"
+]
+},
+"p00561": {
+"nome": "n 820 best brandcollection sapatinho 30 ml",
+"vz": [
+"67ed2555c337a77e6b22d5f2"
+],
+"vz_nomes": [
+"n 820 best brandcollection sapatinho 30 ml"
+]
+},
+"p00562": {
+"nome": "n 821 best brandcollection 30 ml sapatinho",
+"vz": [
+"67ed2595600af1473a45390c"
+],
+"vz_nomes": [
+"n 821 best brandcollection 30 ml sapatinho"
+]
+},
+"p00563": {
+"nome": "n 829 best brandcollection body boy 30 ml",
+"vz": [
+"685d9871bb352219055e06d6"
+],
+"vz_nomes": [
+"n 829 best brandcollection body boy 30 ml"
+]
+},
+"p00565": {
+"nome": "shimmer body splash love spell dream brandcollection",
+"vz": [
+"692601d2ad523f5d700f6b8d"
+],
+"vz_nomes": [
+"shimmer body splash love spell dream brandcollection"
+]
+},
+"p00570": {
+"nome": "creme isabelle bad guy",
+"vz": [
+"6707e9851a700a60044a4396"
+],
+"vz_nomes": [
+"creme isabelle bad guy"
+]
+},
+"p00572": {
+"nome": "creme isabelle olympea 200 ml",
+"vz": [
+"68cc5671c3ada10e474961ba"
+],
+"vz_nomes": [
+"creme isabelle olympea 200 ml"
+]
+},
+"p00573": {
+"nome": "creme isabelle the way",
+"vz": [
+"6707e94b18baa445495baf86"
+],
+"vz_nomes": [
+"creme isabelle the way"
+]
+},
+"p00574": {
+"nome": "hidratante isabelle fraganica la vida este elel 200 ml",
+"vz": [
+"66384ae878b3091436690fa3"
+],
+"vz_nomes": [
+"hidratante isabelle fraganica la vida este elel 200 ml"
+]
+},
+"p00575": {
+"nome": "hidratante isabelle fraganica allien 200 ml",
+"vz": [
+"66384907d16ae4114b50906d"
+],
+"vz_nomes": [
+"hidratante isabelle fraganica allien 200 ml"
+]
+},
+"p00576": {
+"nome": "hidratante isabelle fraganica angel 200 ml",
+"vz": [
+"66384aa576f42876f67f1719"
+],
+"vz_nomes": [
+"hidratante isabelle fraganica angel 200 ml"
+]
+},
+"p00577": {
+"nome": "hidratante isabelle fraganica cool girl 200 ml",
+"vz": [
+"66384ad278b3091436690fa2"
+],
+"vz_nomes": [
+"hidratante isabelle fraganica cool girl 200 ml"
+]
+},
+"p00578": {
+"nome": "hidratante isabelle fraganica fantasy 200 ml",
+"vz": [
+"66384a6b71d4eb2de339be60"
+],
+"vz_nomes": [
+"hidratante isabelle fraganica fantasy 200 ml"
+]
+},
+"p00579": {
+"nome": "hidratante isabelle fraganica idole 200 ml",
+"vz": [
+"6638492e9b305c164f0a580c"
+],
+"vz_nomes": [
+"hidratante isabelle fraganica idole 200 ml"
+]
+},
+"p00580": {
+"nome": "hidratante isabelle fraganica interdicted 200 ml",
+"vz": [
+"66384a2ba9788960b23c338d"
+],
+"vz_nomes": [
+"hidratante isabelle fraganica interdicted 200 ml"
+]
+},
+"p00581": {
+"nome": "hidratante isabelle fraganica scandal 200 ml",
+"vz": [
+"66384a8ee8a31d544c5472c6"
+],
+"vz_nomes": [
+"hidratante isabelle fraganica scandal 200 ml"
+]
+},
+"p00586": {
+"nome": "n 983 1 contratipo grande",
+"vz": [
+"6a428352258bbd77020ef1b8"
+],
+"vz_nomes": [
+"n 983 1 contratipo grande"
+]
+},
+"p00587": {
+"nome": "050 17 kit contratipo perfume e creme",
+"vz": [
+"6a622387ff8a58e0930b0de4"
+],
+"vz_nomes": [
+"050 17 kit contratipo perfume e creme"
+]
+},
+"p00588": {
+"nome": "050 25 kit contratipo perfume e creme",
+"vz": [
+"6a6223b6115a8e36b40d09e6"
+],
+"vz_nomes": [
+"050 25 kit contratipo perfume e creme"
+]
+},
+"p00589": {
+"nome": "050 16 kit contratipo perfume e creme",
+"vz": [
+"6a62236049632a7bfc083f70"
+],
+"vz_nomes": [
+"050 16 kit contratipo perfume e creme"
+]
+},
+"p00591": {
+"nome": "050 27 kit contratipo perfume e creme",
+"vz": [
+"6a6223314edc2a543e0935f8"
+],
+"vz_nomes": [
+"050 27 kit contratipo perfume e creme"
+]
+},
+"p00592": {
+"nome": "050 28 kit contratipo perfume e creme",
+"vz": [
+"6a6223fd6b14a44f32075a35"
+],
+"vz_nomes": [
+"050 28 kit contratipo perfume e creme"
+]
+},
+"p00594": {
+"nome": "contratipo kit perfume e creme n 3801 57",
+"vz": [
+"6a455b1726c653d28408a85e"
+],
+"vz_nomes": [
+"contratipo kit perfume e creme n 3801 57"
+]
+},
+"p00595": {
+"nome": "contratipo kit perfume e creme n 3801 58",
+"vz": [
+"6a455b6714a50a601e03f011"
+],
+"vz_nomes": [
+"contratipo kit perfume e creme n 3801 58"
+]
+},
+"p00596": {
+"nome": "creme isabelle azzaro",
+"vz": [
+"683856a46562156fe266c949"
+],
+"vz_nomes": [
+"creme isabelle azzaro"
+]
+},
+"p00597": {
+"nome": "kit contratipo com 2 peca",
+"vz": [
+"6a393c13c812b329e1031abf"
+],
+"vz_nomes": [
+"kit contratipo com 2 peca"
+]
+},
+"p00598": {
+"nome": "kit perfume e creme la vida es bella",
+"vz": [
+"6a579640de53d52f1306e478"
+],
+"vz_nomes": [
+"kit perfume e creme la vida es bella"
+]
+},
+"p00599": {
+"nome": "kit perfume e creme asad marrom",
+"vz": [
+"6a5796a04ffff9651c002398"
+],
+"vz_nomes": [
+"kit perfume e creme asad marrom"
+]
+},
+"p00602": {
+"nome": "n 478 2 contratipo grande",
+"vz": [
+"6a43d979d7400983e3016fb4"
+],
+"vz_nomes": [
+"n 478 2 contratipo grande"
+]
+},
+"p00604": {
+"nome": "shimmer body splash coconut dream brandcollection",
+"vz": [
+"692601a4144dc9d25e071044"
+],
+"vz_nomes": [
+"shimmer body splash coconut dream brandcollection"
+]
+},
+"p00605": {
+"nome": "shimmer body splash dream brand strambeery champagne",
+"vz": [
+"69247dcb39f8ca459e002f4f"
+],
+"vz_nomes": [
+"shimmer body splash dream brand strambeery champagne"
+]
+},
+"p00606": {
+"nome": "shimmer body splash pure seduction dream brand",
+"vz": [
+"69247edd13c98814df051e46"
+],
+"vz_nomes": [
+"shimmer body splash pure seduction dream brand"
+]
+},
+"p00607": {
+"nome": "shimmer body splash vanilla dream brand 250 ml",
+"vz": [
+"69247eaec31073b1c30c8b56"
+],
+"vz_nomes": [
+"shimmer body splash vanilla dream brand 250 ml"
+]
+},
+"p00608": {
+"nome": "shimmer body splash velvet dream brandcollection",
+"vz": [
+"692601f209139404eb052d12"
+],
+"vz_nomes": [
+"shimmer body splash velvet dream brandcollection"
+]
+},
+"p00611": {
+"nome": "body splash isabela sabah valentine",
+"vz": [
+"69ac1c81df1cf66e670645a2"
+],
+"vz_nomes": [
+"body splash isabela sabah valentine"
+]
+},
+"p00612": {
+"nome": "body splash isabelle afeef shimmer",
+"vz": [
+"6a394d5c67df7c95ce0288cf"
+],
+"vz_nomes": [
+"body splash isabelle afeef shimmer"
+]
+},
+"p00613": {
+"nome": "body splash isabelle bomba shimmer",
+"vz": [
+"6a394d2c28e0b010410fbd10"
+],
+"vz_nomes": [
+"body splash isabelle bomba shimmer"
+]
+},
+"p00614": {
+"nome": "body splash isabelle diore feme 300 ml",
+"vz": [
+"69b2d1dd2488da4371045821"
+],
+"vz_nomes": [
+"body splash isabelle diore feme 300 ml"
+]
+},
+"p00615": {
+"nome": "body splash isabelle hawas black 300 ml",
+"vz": [
+"69b2d2588ff0b512ed058642"
+],
+"vz_nomes": [
+"body splash isabelle hawas black 300 ml"
+]
+},
+"p00616": {
+"nome": "body splash isabelle khamrah 300 ml",
+"vz": [
+"68d2c56e87583a2fd954e790"
+],
+"vz_nomes": [
+"body splash isabelle khamrah 300 ml"
+]
+},
+"p00617": {
+"nome": "body splash isabelle la vida es bella 300 ml",
+"vz": [
+"69bc3e3fcb5782e2520f9f0b"
+],
+"vz_nomes": [
+"body splash isabelle la vida es bella 300 ml"
+]
+},
+"p00618": {
+"nome": "body splash isabelle lovis inspiration 300 ml",
+"vz": [
+"69dcedc0712d035ea30a4995"
+],
+"vz_nomes": [
+"body splash isabelle lovis inspiration 300 ml"
+]
+},
+"p00619": {
+"nome": "body splash isabelle royalamber 300 ml",
+"vz": [
+"6887a035c7b399166a3987b2"
+],
+"vz_nomes": [
+"body splash isabelle royalamber 300 ml"
+]
+},
+"p00620": {
+"nome": "body splash isabelle sabah shimmer 300 ml",
+"vz": [
+"69bc3dec43d4c854a80046b2"
+],
+"vz_nomes": [
+"body splash isabelle sabah shimmer 300 ml"
+]
+},
+"p00621": {
+"nome": "body splash isabelle vanilla 300 ml",
+"vz": [
+"692c59ecdca0d81a44086c07"
+],
+"vz_nomes": [
+"body splash isabelle vanilla 300 ml"
+]
+},
+"p00622": {
+"nome": "body splash isabelle yara shimmer 300 ml",
+"vz": [
+"69bbdfe554230c2b5502c9c9"
+],
+"vz_nomes": [
+"body splash isabelle yara shimmer 300 ml"
+]
+},
+"p00624": {
+"nome": "body splash marshmallon isabelle",
+"vz": [
+"69f117a5dcb92dee18048628"
+],
+"vz_nomes": [
+"bodysplash marshmallon isabelle"
+]
+},
+"p00625": {
+"nome": "body splash pure exclusive isabelle",
+"vz": [
+"6936c4c524b4997793039373"
+],
+"vz_nomes": [
+"bodysplash pure exclusive isabelle"
+]
+},
+"p00626": {
+"nome": "body splash sabah roxo novidade",
+"vz": [
+"6a06199b2c365b228902e48e"
+],
+"vz_nomes": [
+"bodysplash sabah roxo novidade"
+]
+},
+"p00627": {
+"nome": "body splash wazeer da isabelle",
+"vz": [
+"69d52b65dda1a30c670e97aa"
+],
+"vz_nomes": [
+"bodysplash wazeer da isabelle"
+]
+},
+"p00635": {
+"nome": "cuba black 100 ml",
+"vz": [
+"6889090d8851607656428ff9"
+],
+"vz_nomes": [
+"cuba black 100 ml"
+]
+},
+"p00636": {
+"nome": "cuba exclusive for woman eau de parfum feminino",
+"vz": [
+"6915dde2c997d68a750d7033"
+],
+"vz_nomes": [
+"cuba exclusive for woman eau de parfum feminino"
+]
+},
+"p00637": {
+"nome": "cuba la vida for women 100 ml",
+"vz": [
+"68c9aa04d00a754003762dab"
+],
+"vz_nomes": [
+"cuba la vida for women 100 ml"
+]
+},
+"p00638": {
+"nome": "cuba oud for men eau de toilette masculino",
+"vz": [
+"6915de62cdd5ce71bf0b0f4a"
+],
+"vz_nomes": [
+"cuba oud for men eau de toilette masculino"
+]
+},
+"p00639": {
+"nome": "cuba perfume la vida eau de parfum 100 ml feminino",
+"vz": [
+"6915dcb8e4eca2fd6a0bfeef"
+],
+"vz_nomes": [
+"cuba perfume la vida eau de parfum 100 ml feminino"
+]
+},
+"p00640": {
+"nome": "cuba royal 100 ml",
+"vz": [
+"688908f8bb4d3544fd5f34db"
+],
+"vz_nomes": [
+"cuba royal 100 ml"
+]
+},
+"p00641": {
+"nome": "cuba tradicional 100 ml",
+"vz": [
+"66ba78107222ac794912b1b8"
+],
+"vz_nomes": [
+"cuba tradicional 100 ml"
+]
+},
+"p00642": {
+"nome": "isabell body splash angel 300 ml",
+"vz": [
+"68a8a620842c833748424b14"
+],
+"vz_nomes": [
+"isabell body splash angel 300 ml"
+]
+},
+"p00643": {
+"nome": "isabell body splash club nuit maleka roxo novo",
+"vz": [
+"68e7d036b7cacb46e20386b9"
+],
+"vz_nomes": [
+"isabell bodysplash club nuit maleka roxo novo"
+]
+},
+"p00644": {
+"nome": "isabella body splash salvo",
+"vz": [
+"6984d6fcb63004d50c021a73"
+],
+"vz_nomes": [
+"isabella body splash salvo"
+]
+},
+"p00645": {
+"nome": "isabella body splash vanilla shimmer",
+"vz": [
+"69a05433aeb7d553290bcb96"
+],
+"vz_nomes": [
+"isabella body splash vanilla shimmer"
+]
+},
+"p00646": {
+"nome": "isabella dalila",
+"vz": [
+"6984d73f521624eb3901a13c"
+],
+"vz_nomes": [
+"isabella dalila"
+]
+},
+"p00647": {
+"nome": "isabelle azhar bourbon body splash 300 ml",
+"vz": [
+"6882872e008cab0f007f487c"
+],
+"vz_nomes": [
+"isabelle azhar bourbon body splash 300 ml"
+]
+},
+"p00648": {
+"nome": "isabelle body splash victoria",
+"vz": [
+"69060aab2a6e8233760187fb"
+],
+"vz_nomes": [
+"isabelle body splash victoria"
+]
+},
+"p00649": {
+"nome": "isabelle body splash afeef",
+"vz": [
+"69aeb4f81a4e283e0804de75"
+],
+"vz_nomes": [
+"isabelle body splash afeef"
+]
+},
+"p00650": {
+"nome": "isabelle body splash amber oud",
+"vz": [
+"692c598b3250f66c9d022b46"
+],
+"vz_nomes": [
+"isabelle body splash amber oud"
+]
+},
+"p00651": {
+"nome": "isabelle body splash asad azul",
+"vz": [
+"690b9fb3ef540bd4910c6ae6"
+],
+"vz_nomes": [
+"isabelle body splash asad azul"
+]
+},
+"p00654": {
+"nome": "isabelle body splash club de nuit 300 ml",
+"vz": [
+"688286f1fb62ba01562ba7bf"
+],
+"vz_nomes": [
+"isabelle body splash club de nuit 300 ml"
+]
+},
+"p00655": {
+"nome": "isabelle body splash club de nuit ico nic 300 ml",
+"vz": [
+"68993b157b5076730c3b9133"
+],
+"vz_nomes": [
+"isabelle body splash club de nuit ico nic 300 ml"
+]
+},
+"p00656": {
+"nome": "isabelle body splash club de nuit woman",
+"vz": [
+"69060a89bbd0cb9c450d7e0a"
+],
+"vz_nomes": [
+"isabelle body splash club de nuit woman"
+]
+},
+"p00659": {
+"nome": "isabelle body splash lara elixir",
+"vz": [
+"69287699a695c6f91c0b9c94"
+],
+"vz_nomes": [
+"isabelle body splash lara elixir"
+]
+},
+"p00661": {
+"nome": "isabelle body splash liquid brun",
+"vz": [
+"68bf3022b15ee712aa7e1c28"
+],
+"vz_nomes": [
+"isabelle body splash liquid brun"
+]
+},
+"p00662": {
+"nome": "isabelle body splash sabah 300 ml",
+"vz": [
+"688286a6bc8c5174e54f2921"
+],
+"vz_nomes": [
+"isabelle body splash sabah 300 ml"
+]
+},
+"p00663": {
+"nome": "isabelle body splash safeer",
+"vz": [
+"690b9f8c5a680779940bf27f"
+],
+"vz_nomes": [
+"isabelle body splash safeer"
+]
+},
+"p00664": {
+"nome": "isabelle body splash veneno branco",
+"vz": [
+"69ac1cba4f9122400a0fc54e"
+],
+"vz_nomes": [
+"isabelle body splash veneno branco"
+]
+},
+"p00665": {
+"nome": "isabelle body splash vulcan",
+"vz": [
+"69b1c0a04e7780805e07c0d2"
+],
+"vz_nomes": [
+"isabelle body splash vulcan"
+]
+},
+"p00666": {
+"nome": "isabelle como moiselle body splash 300 ml",
+"vz": [
+"68dbf4b08a8b6d67b6180eab"
+],
+"vz_nomes": [
+"isabelle como moiselle body splash 300 ml"
+]
+},
+"p00667": {
+"nome": "isabelle sabah sugar body splash 300 ml",
+"vz": [
+"68dbf46918b14c078124786c"
+],
+"vz_nomes": [
+"isabelle sabah sugar body splash 300 ml"
+]
+},
+"p00668": {
+"nome": "isabelle yara moi",
+"vz": [
+"692c5a33755b5086390df15c"
+],
+"vz_nomes": [
+"isabelle yara moi"
+]
+},
+"p00677": {
+"nome": "miniatura one million 5 ml",
+"vz": [
+"69b44ccb8cce7500d80f67e5"
+],
+"vz_nomes": [
+"miniatura one million 5 ml"
+]
+},
+"p00679": {
+"nome": "perfume cuba altus for men edt 100 ml 100 ml",
+"vz": [
+"6915dc042b219675ad015ccc"
+],
+"vz_nomes": [
+"perfume cuba altus for men edt 100 ml 100 ml"
+]
+},
+"p00680": {
+"nome": "perfume cuba heartbreaker eau de parfum 100 ml feminino",
+"vz": [
+"6915df1c1b2fafba0c0a5b7a"
+],
+"vz_nomes": [
+"perfume cuba heartbreaker eau de parfum 100 ml feminino"
+]
+},
+"p00682": {
+"nome": "perfume masculina cuba prestige gold fragluxe 90 ml eau de toilette",
+"vz": [
+"6915dd48320cb9adad071c95"
+],
+"vz_nomes": [
+"perfume masculina cuba prestige gold fragluxe 90 ml eau de toilette"
+]
+},
+"p00686": {
+"nome": "isabelle body splash amber rouge 300 ml",
+"vz": [
+"68b2edd0044ab92bf33d3df2"
+],
+"vz_nomes": [
+"isabelle body splash amber rouge 300 ml"
+]
+},
+"p00687": {
+"nome": "isabelle spectre ghost body splash 300 ml",
+"vz": [
+"68c05c592bf88152b665c05b"
+],
+"vz_nomes": [
+"isabelle spectre ghost body splash 300 ml"
+]
+},
+"p00692": {
+"nome": "bisnag creme club nuit incnic isabelle",
+"vz": [
+"6a061a1a19a9f258d7073f6b"
+],
+"vz_nomes": [
+"bisnag creme club nuit incnic isabelle"
+]
+},
+"p00695": {
+"nome": "contratipo la vie este belle tradicional 80 ml",
+"vz": [
+"69cd3231947f4dd0bf0d10d6"
+],
+"vz_nomes": [
+"contratipo la vie este belle tradicional 80 ml"
+]
+},
+"p00697": {
+"nome": "contratipo badboy 110 ml",
+"vz": [
+"69cd30f411f99163e40f9b86"
+],
+"vz_nomes": [
+"contratipo badboy 110 ml"
+]
+},
+"p00698": {
+"nome": "contratipo delina pink grande",
+"vz": [
+"69cd36e3a69a9d2e270e6c53"
+],
+"vz_nomes": [
+"contratipo delina pink grande"
+]
+},
+"p00699": {
+"nome": "contratipo fame fortune 100 ml",
+"vz": [
+"69cd353cd5fb3d954209f230"
+],
+"vz_nomes": [
+"contratipo fame fortune 100 ml"
+]
+},
+"p00700": {
+"nome": "contratipo fame fortune dourado 100 ml",
+"vz": [
+"69cd35786d33de0b5b082ef9"
+],
+"vz_nomes": [
+"contratipo fame fortune dourado 100 ml"
+]
+},
+"p00701": {
+"nome": "contratipo grande delina 75 ml",
+"vz": [
+"6911f0f9162fd31a0902f9c5"
+],
+"vz_nomes": [
+"contratipo grande delina 75 ml"
+]
+},
+"p00702": {
+"nome": "contratipo perfume grande 100 ml fame pink",
+"vz": [
+"674dda03d721770e8355468b"
+],
+"vz_nomes": [
+"contratipo perfume grande 100 ml fame pink"
+]
+},
+"p00703": {
+"nome": "contratipo rainbow cloud",
+"vz": [
+"69cd3d8566ea5ac939031bdd"
+],
+"vz_nomes": [
+"contratipo rainbow cloud"
+]
+},
+"p00705": {
+"nome": "creme asad elixir isabelle",
+"vz": [
+"69da8d4819dd7ca878057873"
+],
+"vz_nomes": [
+"creme asad elixir isabelle"
+]
+},
+"p00706": {
+"nome": "creme bisnag dalila isabelle",
+"vz": [
+"6a0495009f7d900d230db8cb"
+],
+"vz_nomes": [
+"creme bisnag dalila isabelle"
+]
+},
+"p00707": {
+"nome": "creme fakhar gold isabelle",
+"vz": [
+"6a2af730614bc89751007062"
+],
+"vz_nomes": [
+"creme fakhar gold isabelle"
+]
+},
+"p00708": {
+"nome": "creme isabelle club de nuit woman 200 ml",
+"vz": [
+"68dc012e423e085d842103c7"
+],
+"vz_nomes": [
+"creme isabelle club de nuit woman 200 ml"
+]
+},
+"p00709": {
+"nome": "creme isabelle como moiselle 200 ml",
+"vz": [
+"69f21a2ff9768867c40f65a1"
+],
+"vz_nomes": [
+"creme isabelle como moiselle 200 ml"
+]
+},
+"p00710": {
+"nome": "creme isabelle yara elixir",
+"vz": [
+"6a0356602b7be6d78e058212"
+],
+"vz_nomes": [
+"creme isabelle yara elixir"
+]
+},
+"p00711": {
+"nome": "creme isabelle yara moi 200 ml",
+"vz": [
+"69f21a6d479bae668304e90d"
+],
+"vz_nomes": [
+"creme isabelle yara moi 200 ml"
+]
+},
+"p00712": {
+"nome": "creme khamrah isabelle",
+"vz": [
+"692b7423b3cd02968e047216"
+],
+"vz_nomes": [
+"creme khamrah isabelle"
+]
+},
+"p00713": {
+"nome": "creme la belle bomba isabelle",
+"vz": [
+"69da8f4f69cf96d30e06d59d"
+],
+"vz_nomes": [
+"creme la belle bomba isabelle"
+]
+},
+"p00714": {
+"nome": "isabelle hidratante king",
+"vz": [
+"6837182828780374f5525053"
+],
+"vz_nomes": [
+"isabelle hidratante king"
+]
+},
+"p00715": {
+"nome": "miniatura 212 vip black nyc 8 ml",
+"vz": [
+"698600fcba68da79c7097ea6"
+],
+"vz_nomes": [
+"miniatura 212 vip black nyc 8 ml"
+]
+},
+"p00719": {
+"nome": "n 483 contratipo one million grande",
+"vz": [
+"69cd35a4206e4873e208fb52"
+],
+"vz_nomes": [
+"n 483 contratipo one million grande"
+]
+},
+"p00720": {
+"nome": "perfume 30 ml atheri da afeer",
+"vz": [
+"69ac3cd55d270ffc3f0f0c48"
+],
+"vz_nomes": [
+"perfume 30 ml atheri da afeer"
+]
+},
+"p00721": {
+"nome": "perfume amber oud gold edition isabelle",
+"vz": [
+"6a6de99a27b628a8290e821c"
+],
+"vz_nomes": [
+"perfume amber oud gold edition isabelle"
+]
+},
+"p00722": {
+"nome": "perfume angel fantasm isabelle",
+"vz": [
+"6a6de972b0931038220f2ddd"
+],
+"vz_nomes": [
+"perfume angel fantasm isabelle"
+]
+},
+"p00723": {
+"nome": "perfume club de nuit iconic isabelle",
+"vz": [
+"6a6de9d701b78b43e4008819"
+],
+"vz_nomes": [
+"perfume club de nuit iconic isabelle"
+]
+},
+"p00724": {
+"nome": "perfume khamrah isabelle",
+"vz": [
+"6a6de933fe719d51240dff55"
+],
+"vz_nomes": [
+"perfume khamrah isabelle"
+]
+},
+"p00725": {
+"nome": "perfume king isabelle",
+"vz": [
+"6a6dea251796fd43280387ab"
+],
+"vz_nomes": [
+"perfume king isabelle"
+]
+},
+"p00726": {
+"nome": "pink hibiscus fragrance mist body splash 177 ml",
+"vz": [
+"67e5b3e9cc78707d016902b2"
+],
+"vz_nomes": [
+"pink hibiscus fragrance mist body splash 177 ml"
+]
+},
+"p00727": {
+"nome": "purple 80 ml",
+"vz": [
+"6a187371de9eb1602c0ad864"
+],
+"vz_nomes": [
+"purple 80 ml"
+]
+},
+"p00738": {
+"nome": "b 862 contratipo good girl 85 ml",
+"vz": [
+"69cd30beaa7a3a28d901589e"
+],
+"vz_nomes": [
+"b 862 contratipo good girl 85 ml"
+]
+},
+"p00739": {
+"nome": "bamboo fascination",
+"vz": [
+"6a18724bebc9185b4c0339f3"
+],
+"vz_nomes": [
+"bamboo fascination"
+]
+},
+"p00740": {
+"nome": "bisnaga sabah sugar",
+"vz": [
+"69de8c1d0bca1efa5303db7e"
+],
+"vz_nomes": [
+"bisnaga sabah sugar"
+]
+},
+"p00741": {
+"nome": "blooming escape 100 ml",
+"vz": [
+"6a1870b44ad043f2b0066952"
+],
+"vz_nomes": [
+"blooming escape 100 ml"
+]
+},
+"p00743": {
+"nome": "blooming seduction 100 ml",
+"vz": [
+"6a18720217dd0a760b09ecf6"
+],
+"vz_nomes": [
+"blooming seduction 100 ml"
+]
+},
+"p00747": {
+"nome": "body splash glacier 250 ml",
+"vz": [
+"6a2ffe056b8b4129640d1f73"
+],
+"vz_nomes": [
+"body splash glacier 250 ml"
+]
+},
+"p00748": {
+"nome": "body splash maison alhambra alive now",
+"vz": [
+"6a106b85e5e952f0ba0eb1ff"
+],
+"vz_nomes": [
+"body splash maison alhambra alive now"
+]
+},
+"p00750": {
+"nome": "body splash maison alhambra chants",
+"vz": [
+"6a106cfb394f237c7207b52a"
+],
+"vz_nomes": [
+"body splash maison alhambra chants"
+]
+},
+"p00753": {
+"nome": "body splash maison alhambra la vivacite",
+"vz": [
+"6a106c79dfa05d6b0f065135"
+],
+"vz_nomes": [
+"body splash maison alhambra la vivacite"
+]
+},
+"p00755": {
+"nome": "body splash maison alhambra love spark",
+"vz": [
+"6a106b5ce11a6222d602be1a"
+],
+"vz_nomes": [
+"body splash maison alhambra love spark"
+]
+},
+"p00760": {
+"nome": "contratipo 212 heros feminino grande",
+"vz": [
+"69cd374bf697570b1f0613d0"
+],
+"vz_nomes": [
+"contratipo 212 heros feminino grande"
+]
+},
+"p00761": {
+"nome": "contratipo 212 heros lady young",
+"vz": [
+"69cd383b14310e6f77022e9b"
+],
+"vz_nomes": [
+"contratipo 212 heros lady young"
+]
+},
+"p00765": {
+"nome": "creme isabelle club de nuit maleka 200 ml",
+"vz": [
+"69f368404829984f0f072052"
+],
+"vz_nomes": [
+"creme isabelle club de nuit maleka 200 ml"
+]
+},
+"p00766": {
+"nome": "creme isabelle vanilla 200 ml",
+"vz": [
+"69fb3f4d24b95700410657a1"
+],
+"vz_nomes": [
+"creme isabelle vanilla 200 ml"
+]
+},
+"p00767": {
+"nome": "invictus legend 100 ml eua de parfum",
+"vz": [
+"6a7de1a9e547d0626d0c9c00"
+],
+"vz_nomes": [
+"invictus legend 100 ml eua de parfum"
+]
+},
+"p00768": {
+"nome": "is parfum 100 ml",
+"vz": [
+"6a186deac13cc8bf710db980"
+],
+"vz_nomes": [
+"is parfum 100 ml"
+]
+},
+"p00769": {
+"nome": "isabella hidratante asad bourbon",
+"vz": [
+"6837180ffddd012ff87ec9f9"
+],
+"vz_nomes": [
+"isabella hidratante asad bourbon"
+]
+},
+"p00774": {
+"nome": "miniatura million gold 5 ml",
+"vz": [
+"6966634644b83768e3065579"
+],
+"vz_nomes": [
+"miniatura million gold 5 ml"
+]
+},
+"p00777": {
+"nome": "miniatura scandal jean paul glaultier 7 ml",
+"vz": [
+"68fa7128e2f23909b103d7e1"
+],
+"vz_nomes": [
+"miniatura scandal jean paul glaultier 7 ml"
+]
+},
+"p00779": {
+"nome": "natural lovely for her",
+"vz": [
+"6a172e4ad0e25d838e048fc2"
+],
+"vz_nomes": [
+"natural lovely for her"
+]
+},
+"p00780": {
+"nome": "onlyou grande guerlain 100 ml",
+"vz": [
+"6a15dfa15190250e33095faf"
+],
+"vz_nomes": [
+"onlyou grande guerlain 100 ml"
+]
+},
+"p00785": {
+"nome": "enchanted elixir kunooz 100 ml",
+"vz": [
+"6a7dcd18ad003e718f0e34d9"
+],
+"vz_nomes": [
+"enchanted elixir kunooz 100 ml"
+]
+},
+"p00787": {
+"nome": "isabelle asad borbon perfume 100 ml",
+"vz": [
+"6839cf02ffa8786f5b05340a"
+],
+"vz_nomes": [
+"perfume asad borbon isabelle 100 ml"
+]
+},
+"p00792": {
+"nome": "isabelle perfume silver sentes tradicional",
+"vz": [
+"68bb116ab92bbd18480853b4"
+],
+"vz_nomes": [
+"perfume silver sentes tradicional isabelle"
+]
+},
+"p00793": {
+"nome": "isabelle royal amber 100 ml",
+"vz": [
+"6824f3c2983ee131b3038879"
+],
+"vz_nomes": [
+"isabelle royal amber 100 ml"
+]
+},
+"p00796": {
+"nome": "perfume asad 100 ml isabelle",
+"vz": [
+"6740bc960ab3865a30053676"
+],
+"vz_nomes": [
+"perfume asad 100 ml isabelle"
+]
+},
+"p00797": {
+"nome": "perfume original udv wild",
+"vz": [
+"6872648bc7b34d03743e2c84"
+],
+"vz_nomes": [
+"perfume original udv wild"
+]
+},
+"p00798": {
+"nome": "perfume pure exclusivo isabelle",
+"vz": [
+"697cf31cf066bd2efa062fe6"
+],
+"vz_nomes": [
+"perfume pure exclusivo isabelle"
+]
+},
+"p00799": {
+"nome": "perfume sabah suger 100 ml",
+"vz": [
+"693ac0a4e00c02facc012779"
+],
+"vz_nomes": [
+"perfume sabah suger 100 ml"
+]
+},
+"p00800": {
+"nome": "udv black 100 ml",
+"vz": [
+"67211545c85abf6ccc4c2c42"
+],
+"vz_nomes": [
+"udv black 100 ml"
+]
+},
+"p00801": {
+"nome": "udv blue 100 ml",
+"vz": [
+"672135d983fa1012a66e2ede"
+],
+"vz_nomes": [
+"udv blue 100 ml"
+]
+},
+"p00802": {
+"nome": "zainab kunooz 100 ml",
+"vz": [
+"6a7dccba72ce5abe31049dee"
+],
+"vz_nomes": [
+"zainab kunooz 100 ml"
+]
+},
+"p00803": {
+"nome": "creme de manteiga vitamina c 240 g",
+"vz": [
+"67546149edd9ae189335aad6"
+],
+"vz_nomes": [
+"creme de manteiga vitamina c 240 g"
+]
+},
+"p00805": {
+"nome": "perfume asad elixir da isabelle",
+"vz": [
+"69e90e34dcace4ffdf0f7c9a"
+],
+"vz_nomes": [
+"perfume asad elixir da isabelle"
+]
+},
+"p00806": {
+"nome": "bath body works hidratante champagne toast 226 g",
+"vz": [
+"698b565f559530ab8604e199"
+],
+"vz_nomes": [
+"bath body works hidratante champagne toast 226 g"
+]
+},
+"p00807": {
+"nome": "bath body works hidratante in the stars 226 g",
+"vz": [
+"6600d08d555b892a0b5ce029"
+],
+"vz_nomes": [
+"bath body works hidratante in the stars 226 g"
+]
+},
+"p00808": {
+"nome": "bbw body splash butterfly",
+"vz": [
+"678fd984f9203278cd56f7c5"
+],
+"vz_nomes": [
+"bbw body splash butterfly"
+]
+},
+"p00810": {
+"nome": "gel banho a thousand wishes",
+"vz": [
+"693055782faf1bd5420cdb89"
+],
+"vz_nomes": [
+"gel banho a thousand wishes"
+]
+},
+"p00813": {
+"nome": "hidratante bbw butterfly",
+"vz": [
+"67656deb04549c6109515105"
+],
+"vz_nomes": [
+"hidratante bbw butterfly"
+]
+},
+"p00822": {
+"nome": "24 k burgundy lonkoon 100 ml",
+"vz": [
+"6a845fb9c248d5605f09731d"
+],
+"vz_nomes": [
+"24 k burgundy lonkoon 100 ml"
+]
+},
+"p00823": {
+"nome": "24 k nude rose lonkoon 100 ml",
+"vz": [
+"6a845f569cdd6167930151ab"
+],
+"vz_nomes": [
+"24 k nude rose lonkoon 100 ml"
+]
+},
+"p00824": {
+"nome": "24 k pure black lonkoon 100 ml",
+"vz": [
+"6a845f8b32caa4afde00fc3a"
+],
+"vz_nomes": [
+"24 k pure black lonkoon 100 ml"
+]
+},
+"p00826": {
+"nome": "24 k pure pink lonkoon 100 ml",
+"vz": [
+"6a845f25e4454333dd07f19c"
+],
+"vz_nomes": [
+"24 k pure pink lonkoon 100 ml"
+]
+},
+"p00827": {
+"nome": "nb prestige cool women edp 100 ml new brand sem cor",
+"vz": [
+"698e0a2f0a16868fc3066c86"
+],
+"vz_nomes": [
+"nb prestige cool women edp 100 ml new brand sem cor"
+]
+},
+"p00829": {
+"nome": "body spray arabe perfume lovely cheire",
+"vz": [
+"664fc6c8aa7efb51fa3a9bdf"
+],
+"vz_nomes": [
+"body spray arabe perfume lovely cheire"
+]
+},
+"p00830": {
+"nome": "g 001 dream brandcollection 100 ml allure aporte chanel",
+"vz": [
+"65efbef1920f4c2d930ab842"
+],
+"vz_nomes": [
+"g 001 dream brandcollection 100 ml allure aporte chanel"
+]
+},
+"p00831": {
+"nome": "g 380 dream brandcollection 100 ml baccarat",
+"vz": [
+"65efbe18db036e1de01f20d0"
+],
+"vz_nomes": [
+"g 380 dream brandcollection 100 ml baccarat"
+]
+},
+"p00832": {
+"nome": "kit afnan 9 pm 2 ml cada",
+"vz": [
+"6a70cfeb1dc988d92f066ca1"
+],
+"vz_nomes": [
+"kit afnan 9 pm 2 ml cada"
+]
+},
+"p00833": {
+"nome": "perfume concentrado de oil kayaan 12 ml",
+"vz": [
+"69e675c9629b9c186f0b4d22"
+],
+"vz_nomes": [
+"perfume concentrado de oil kayaan 12 ml"
+]
+},
+"p00837": {
+"nome": "aqua kiss hidratante 236 ml",
+"vz": [
+"634984d544d5e742423ddcba"
+],
+"vz_nomes": [
+"hidratante aqua kiss 236 ml"
+]
+},
+"p00838": {
+"nome": "body cream maison alhambra athena",
+"vz": [
+"6a034b56088bce309301bc96"
+],
+"vz_nomes": [
+"body cream maison alhambra athena"
+]
+},
+"p00839": {
+"nome": "body cream maison alhambra so candid",
+"vz": [
+"6a034ae158c2894f47071fa4"
+],
+"vz_nomes": [
+"body cream maison alhambra so candid"
+]
+},
+"p00840": {
+"nome": "daily 100 ml",
+"vz": [
+"6a74a669743f040b2b06752e"
+],
+"vz_nomes": [
+"daily 100 ml"
+]
+},
+"p00842": {
+"nome": "delilah body cream maison alhambra delilah",
+"vz": [
+"6a034b1f2a9644e72306f37c"
+],
+"vz_nomes": [
+"delilah body cream maison alhambra delilah"
+]
+},
+"p00843": {
+"nome": "esfoliante coconut lime",
+"vz": [
+"6986330db967b8b5bd0c56c3"
+],
+"vz_nomes": [
+"esfoliante coconut lime"
+]
+},
+"p00845": {
+"nome": "esfoliante tree hut aurora nights",
+"vz": [
+"69173362cab18c458a01b833"
+],
+"vz_nomes": [
+"esfoliante tree hut aurora nights"
+]
+},
+"p00847": {
+"nome": "french cancan eau de parfum new brand",
+"vz": [
+"6709408ff0fab84ff74d224f"
+],
+"vz_nomes": [
+"french cancan eau de parfum new brand"
+]
+},
+"p00848": {
+"nome": "gossip pour femme milan 100 ml",
+"vz": [
+"6a88795f24654add7a0d89c9"
+],
+"vz_nomes": [
+"gossip pour femme milan 100 ml"
+]
+},
+"p00853": {
+"nome": "new beand taboo fem 100 ml",
+"vz": [
+"6a77257a4719b09a6403afc0"
+],
+"vz_nomes": [
+"new beand taboo fem 100 ml"
+]
+},
+"p00854": {
+"nome": "new brand candy cancan 100 ml",
+"vz": [
+"66577b7add72576c2c2351cc"
+],
+"vz_nomes": [
+"new brand candy cancan 100 ml"
+]
+},
+"p00857": {
+"nome": "new brand gold ace",
+"vz": [
+"6a771acc2f1c49801d053ad3"
+],
+"vz_nomes": [
+"new brand gold ace"
+]
+},
+"p00859": {
+"nome": "new brand jessy kiss 100 ml",
+"vz": [
+"6a7724c109ce79e4990b4dc8"
+],
+"vz_nomes": [
+"new brand jessy kiss 100 ml"
+]
+},
+"p00860": {
+"nome": "new brand luxury woman 100 ml",
+"vz": [
+"6a77254808e4de43060eba26"
+],
+"vz_nomes": [
+"new brand luxury woman 100 ml"
+]
+},
+"p00862": {
+"nome": "new brand ruby feme 100 ml",
+"vz": [
+"6a7725a8d8a3f1caa90df836"
+],
+"vz_nomes": [
+"new brand ruby feme 100 ml"
+]
+},
+"p00863": {
+"nome": "new brand stranger masc 100 ml",
+"vz": [
+"6a7724978e358bd69a05fab2"
+],
+"vz_nomes": [
+"new brand stranger masc 100 ml"
+]
+},
+"p00864": {
+"nome": "perfume al wataniah oud elixir 100 ml",
+"vz": [
+"67dd86a256d16663ed692cad"
+],
+"vz_nomes": [
+"perfume al wataniah oud elixir 100 ml"
+]
+},
+"p00865": {
+"nome": "perfume arabe hayat",
+"vz": [
+"66bff977e5e103483b0369a6"
+],
+"vz_nomes": [
+"perfume arabe hayat"
+]
+},
+"p00868": {
+"nome": "perfume la nuit sparkle eau de parfum 75 ml",
+"vz": [
+"6600d99e903d5b64263e397a"
+],
+"vz_nomes": [
+"perfume la nuit sparkle eau de parfum 75 ml"
+]
+},
+"p00869": {
+"nome": "perfume qatari asad inspirado em lataffa 100 ml",
+"vz": [
+"6a7c8172afc6b210ef026d8e"
+],
+"vz_nomes": [
+"perfume qatari asad inspirado em lataffa 100 ml"
+]
+},
+"p00870": {
+"nome": "perfume arabe al wataniah asool 100 ml",
+"vz": [
+"6866c8d56c575666ab70d0c5"
+],
+"vz_nomes": [
+"perfume arabe al wataniah asool 100 ml"
+]
+},
+"p00871": {
+"nome": "qatari yara inspirado em lataffa",
+"vz": [
+"6a806b450ebc0bcea10e70c0"
+],
+"vz_nomes": [
+"qatari yara inspirado em lataffa"
+]
+},
+"p00872": {
+"nome": "sabonete com gliterr moonight glow",
+"vz": [
+"692859b6e5720f495f06acdf"
+],
+"vz_nomes": [
+"sabonete com gliterr moonight glow"
+]
+},
+"p00874": {
+"nome": "salvo body cream maison alhambra salvo",
+"vz": [
+"6a034aa81be7955ba4066bcb"
+],
+"vz_nomes": [
+"salvo body cream maison alhambra salvo"
+]
+},
+"p00877": {
+"nome": "tree hut esfoliante 510 g bikini reet",
+"vz": [
+"6567925e43ad835c104f0ae6"
+],
+"vz_nomes": [
+"tree hut esfoliante 510 g bikini reet"
+]
+},
+"p00880": {
+"nome": "tree hut esfoliante eletric beach",
+"vz": [
+"68628a5422fe4e59382c51fc"
+],
+"vz_nomes": [
+"tree hut esfoliante eletric beach"
+]
+},
+"p00886": {
+"nome": "tree hut tangerine shea sugar scrub 510 g",
+"vz": [
+"6a1471da577c3e1349075045"
+],
+"vz_nomes": [
+"tree hut tangerine shea sugar scrub 510 g"
+]
+},
+"p00906": {
+"nome": "lattafa body spray 250 ml haya",
+"vz": [
+"6890cbf77c5dd970e7026822"
+],
+"vz_nomes": [
+"lattafa body spray 250 ml haya"
+]
+},
+"p00908": {
+"nome": "perfume arabe para cabelo baroque",
+"vz": [
+"66b1070a1893c476027b860e"
+],
+"vz_nomes": [
+"perfume arabe para cabelo baroque"
+]
+},
+"p00909": {
+"nome": "perfume arabe original bareeq al dhahab",
+"vz": [
+"654ae514965e056ec27fc556"
+],
+"vz_nomes": [
+"perfume arabe original bareeq al dhahab"
+]
+},
+"p00910": {
+"nome": "pure seduction body splash 250 ml",
+"vz": [
+"634981d19c09226fd7536d54"
+],
+"vz_nomes": [
+"body splash pure seduction 250 ml"
+]
+},
+"p00914": {
+"nome": "body splah 150 ml sumeer",
+"vz": [
+"6a3007575fb4b0911a09a81d"
+],
+"vz_nomes": [
+"body splah 150 ml sumeer"
+]
+},
+"p00915": {
+"nome": "body splash 150 ml coral blush",
+"vz": [
+"6a300826b4da35fd85066780"
+],
+"vz_nomes": [
+"body splash 150 ml coral blush"
+]
+},
+"p00917": {
+"nome": "body splash 150 ml glacier",
+"vz": [
+"6a300781fd4b18517901ac6f"
+],
+"vz_nomes": [
+"body splash 150 ml glacier"
+]
+},
+"p00918": {
+"nome": "body splash 150 ml jean lowe",
+"vz": [
+"6a300891ad744605560c3d30"
+],
+"vz_nomes": [
+"body splash 150 ml jean lowe"
+]
+},
+"p00919": {
+"nome": "body splash amber romance",
+"vz": [
+"6822594a65f57e7047646b86"
+],
+"vz_nomes": [
+"body splash amber romance"
+]
+},
+"p00920": {
+"nome": "body splash midnight bloom",
+"vz": [
+"68e659f37902706d8564e69a"
+],
+"vz_nomes": [
+"body splash midnight bloom"
+]
+},
+"p00921": {
+"nome": "body splash philos rosso 150 ml",
+"vz": [
+"6a3007adb2135b8b8a00af5b"
+],
+"vz_nomes": [
+"body splash philos rosso 150 ml"
+]
+},
+"p00924": {
+"nome": "body splash shimmer love sepell victorias secret 250 ml",
+"vz": [
+"67aa0dce1466d303177694fb"
+],
+"vz_nomes": [
+"body splash shimmer love sepell victorias secret 250 ml"
+]
+},
+"p00925": {
+"nome": "body splash shimmer aqua kiss 250 ml",
+"vz": [
+"68a4bc42131bde03a617c746"
+],
+"vz_nomes": [
+"body splash shimmer aqua kiss 250 ml"
+]
+},
+"p00926": {
+"nome": "body splash shimmer barevanilla 250 ml",
+"vz": [
+"674deafd24780304021bbbce"
+],
+"vz_nomes": [
+"body splash shimmer bare vanilla 250 ml"
+]
+},
+"p00927": {
+"nome": "body splash shimmer coconut passion victorias secret 250 ml",
+"vz": [
+"684b071625f9e048993ea35b"
+],
+"vz_nomes": [
+"body splash shimmer coconut passion victorias secret 250 ml"
+]
+},
+"p00931": {
+"nome": "g 005 dream brand one million 100 ml",
+"vz": [
+"6344b49fe6b26e28ed6546ca"
+],
+"vz_nomes": [
+"g 005 dream brand one million 100 ml"
+]
+},
+"p00932": {
+"nome": "g 007 jador",
+"vz": [
+"68cc3650c9e3214a286c1056"
+],
+"vz_nomes": [
+"g 007 jador"
+]
+},
+"p00933": {
+"nome": "g 008 dream brandcollection 100 ml 212 vip men",
+"vz": [
+"65efbed14cd8b80c156c34a4"
+],
+"vz_nomes": [
+"g 008 dream brandcollection 100 ml 212 vip men"
+]
+},
+"p00936": {
+"nome": "g 069 dream brand lanuit tressor 80 ml",
+"vz": [
+"6344b5f56fdb4e20b8504f64"
+],
+"vz_nomes": [
+"g 069 dream brand lanuit tressor 80 ml"
+]
+},
+"p00937": {
+"nome": "g 070 dream brandcollection 100 ml blue de chanel",
+"vz": [
+"65efbe91893ef61898400386"
+],
+"vz_nomes": [
+"g 070 dream brandcollection 100 ml blue de chanel"
+]
+},
+"p00941": {
+"nome": "g 116 invctus 80 ml",
+"vz": [
+"6344b7fdebacb13369791538"
+],
+"vz_nomes": [
+"g 116 invctus 80 ml"
+]
+},
+"p00943": {
+"nome": "g 136 dream brand scandal 80 ml",
+"vz": [
+"6344b71a81663d16271d9b15"
+],
+"vz_nomes": [
+"g 136 dream brand scandal 80 ml"
+]
+},
+"p00944": {
+"nome": "g 151 dream brand delina 80 ml",
+"vz": [
+"6344b64b5f46fc0eed018c09"
+],
+"vz_nomes": [
+"g 151 dream brand delina 80 ml"
+]
+},
+"p00945": {
+"nome": "g 154 dream brandcollection 100 ml 212 vip black",
+"vz": [
+"65efbe731d1d667d3b5d6d1a"
+],
+"vz_nomes": [
+"g 154 dream brandcollection 100 ml 212 vip black"
+]
+},
+"p00947": {
+"nome": "g 181 dream brandcollection 100 ml bod boy",
+"vz": [
+"65efbe3718b7f927835cc51f"
+],
+"vz_nomes": [
+"g 181 dream brandcollection 100 ml bod boy"
+]
+},
+"p00951": {
+"nome": "hidratante midnight 236 ml",
+"vz": [
+"674de719aefb09157c39a079"
+],
+"vz_nomes": [
+"hidratante midnight 236 ml"
+]
+},
+"p00952": {
+"nome": "hidratante romantic",
+"vz": [
+"67b899016851b53c592dfcf3"
+],
+"vz_nomes": [
+"hidratante romantic"
+]
+},
+"p00955": {
+"nome": "lattafa perfume perfume ser hubbee eau de parfum spray para mulheres 100 ml",
+"vz": [
+"67a2133d8967f81f083ab493"
+],
+"vz_nomes": [
+"lattafa perfume perfume ser hubbee eau de parfum spray para mulheres 100 ml"
+]
+},
+"p00956": {
+"nome": "master of purple 100 ml",
+"vz": [
+"6a74a701e474502b92068f6c"
+],
+"vz_nomes": [
+"master of purple 100 ml"
+]
+},
+"p00958": {
+"nome": "new brand master platinum",
+"vz": [
+"6a7723eef925520fa901fa1f"
+],
+"vz_nomes": [
+"new brand master platinum"
+]
+},
+"p00963": {
+"nome": "pink diamond 100 ml chicn glam",
+"vz": [
+"66577a7f73375109083d0dbc"
+],
+"vz_nomes": [
+"pink diamond 100 ml chicn glam"
+]
+},
+"p00964": {
+"nome": "pure sedution bodysplash shimmer",
+"vz": [
+"68dfe82b85f71f656e051d9d"
+],
+"vz_nomes": [
+"bodysplash pure sedution shimmer"
+]
+},
+"p00965": {
+"nome": "rush hidratante 236 ml",
+"vz": [
+"6349832ef1be38600906daf0"
+],
+"vz_nomes": [
+"hidratante rush 236 ml"
+]
+},
+"p00980": {
+"nome": "body cream safeer al ward",
+"vz": [
+"6a70cd6e8f58b4108b0d3ca5"
+],
+"vz_nomes": [
+"body cream safeer al ward"
+]
+},
+"p00983": {
+"nome": "hidratante fakhar rose isabelle",
+"vz": [
+"68000fc00e7dd4037d4d1647"
+],
+"vz_nomes": [
+"hidratante fakhar rose isabelle"
+]
+},
+"p00986": {
+"nome": "isabele hidratacao alien",
+"vz": [
+"680a5379062bda5cc651b61c"
+],
+"vz_nomes": [
+"isabele hidratacao alien"
+]
+},
+"p00988": {
+"nome": "isabelle hidratante club de nuit",
+"vz": [
+"684d92582f4381783c5b1b81"
+],
+"vz_nomes": [
+"isabelle hidratante club de nuit"
+]
+},
+"p00989": {
+"nome": "isabelle hidratante habibi",
+"vz": [
+"683df3e867331c53a1788dbd"
+],
+"vz_nomes": [
+"isabelle hidratante habibi"
+]
+},
+"p00990": {
+"nome": "isabelle hidratante raki",
+"vz": [
+"684c397f1b4ef30acb3fac23"
+],
+"vz_nomes": [
+"isabelle hidratante raki"
+]
+},
+"p00991": {
+"nome": "isabelle hidratante royal amber",
+"vz": [
+"6839ce4be118833ed56ee8d9"
+],
+"vz_nomes": [
+"isabelle hidratante royal amber"
+]
+},
+"p00992": {
+"nome": "isabelle pasta asad bourbon",
+"vz": [
+"686fddb7bdfa4d7dc165e60d"
+],
+"vz_nomes": [
+"isabelle pasta asad bourbon"
+]
+},
+"p00993": {
+"nome": "isabelle pasta bomba",
+"vz": [
+"69299d986bcb05fe810b1e5f"
+],
+"vz_nomes": [
+"isabelle pasta bomba"
+]
+},
+"p00994": {
+"nome": "isabelle pasta club de nuit ico nic",
+"vz": [
+"689f88165add1e3bb45cec03"
+],
+"vz_nomes": [
+"isabelle pasta club de nuit ico nic"
+]
+},
+"p00995": {
+"nome": "isabelle pasta club de nuit maleka",
+"vz": [
+"6a4cfb68a2e2588e4e0b247f"
+],
+"vz_nomes": [
+"isabelle pasta club de nuit maleka"
+]
+},
+"p00996": {
+"nome": "isabelle pasta dalila",
+"vz": [
+"6893a8522b56c14ee9281100"
+],
+"vz_nomes": [
+"isabelle pasta dalila"
+]
+},
+"p00997": {
+"nome": "isabelle pasta fakhar gold",
+"vz": [
+"68d55b0507b06f138648136e"
+],
+"vz_nomes": [
+"isabelle pasta fakhar gold"
+]
+},
+"p00998": {
+"nome": "isabelle pasta hidratante angel",
+"vz": [
+"6807b9f06a43ce260b22206d"
+],
+"vz_nomes": [
+"isabelle pasta hidratante angel"
+]
+},
+"p00999": {
+"nome": "isabelle pasta liquid brun",
+"vz": [
+"68d55aacccfc2d151252c835"
+],
+"vz_nomes": [
+"isabelle pasta liquid brun"
+]
+},
+"p01000": {
+"nome": "isabelle pasta marshmallow blush",
+"vz": [
+"6a4cfb93497cce47d60812d2"
+],
+"vz_nomes": [
+"isabelle pasta marshmallow blush"
+]
+},
+"p01001": {
+"nome": "isabelle pasta nice girl",
+"vz": [
+"692876e19e6a8ddf8002a0cd"
+],
+"vz_nomes": [
+"isabelle pasta nice girl"
+]
+},
+"p01002": {
+"nome": "isabelle pasta sabah sugar",
+"vz": [
+"68d55d6c422b073422158de9"
+],
+"vz_nomes": [
+"isabelle pasta sabah sugar"
+]
+},
+"p01003": {
+"nome": "isabelle pasta yara elixir 300 ml",
+"vz": [
+"6932e762960119becb0164bf"
+],
+"vz_nomes": [
+"isabelle pasta yara elixir 300 ml"
+]
+},
+"p01005": {
+"nome": "jubilant rose 100 ml",
+"vz": [
+"69dd1a6dccb8987350053934"
+],
+"vz_nomes": [
+"jubilant rose 100 ml"
+]
+},
+"p01010": {
+"nome": "lattafa ana abiyedh rouge eau de parfum 60 ml",
+"vz": [
+"677475d78d275922ba70474d"
+],
+"vz_nomes": [
+"lattafa ana abiyedh rouge eau de parfum 60 ml"
+]
+},
+"p01011": {
+"nome": "pasta dalal isabelle 200 g",
+"vz": [
+"6a19a95640ccea94e2002573"
+],
+"vz_nomes": [
+"pasta dalal isabelle 200 g"
+]
+},
+"p01012": {
+"nome": "pasta diore isabelle",
+"vz": [
+"6a3ec5fb487c36cb9a014a57"
+],
+"vz_nomes": [
+"pasta diore isabelle"
+]
+},
+"p01013": {
+"nome": "pasta isabelle hidratante sabah",
+"vz": [
+"684d9291dc6f1b3d02174cff"
+],
+"vz_nomes": [
+"pasta isabelle hidratante sabah"
+]
+},
+"p01014": {
+"nome": "pasta la belle amber oud isabelle",
+"vz": [
+"6942bc4c8c800001c30a08b0"
+],
+"vz_nomes": [
+"pasta la belle amber oud isabelle"
+]
+},
+"p01015": {
+"nome": "pasta sabah dalilah isabelle 200 g",
+"vz": [
+"6a19a8500667f3a7400f3052"
+],
+"vz_nomes": [
+"pasta sabah dalilah isabelle 200 g"
+]
+},
+"p01016": {
+"nome": "perfume arabe watani noir de al wataniah eau de parfum masculino 100 ml",
+"vz": [
+"6600d9cf4b398206ab2724b0"
+],
+"vz_nomes": [
+"perfume arabe watani noir de al wataniah eau de parfum masculino 100 ml"
+]
+},
+"p01017": {
+"nome": "perfume arabe ajayeb branco",
+"vz": [
+"672d3332e30b1133cd713fd2"
+],
+"vz_nomes": [
+"perfume arabe ajayeb branco"
+]
+},
+"p01026": {
+"nome": "bare vanilla creme 236 ml",
+"vz": [
+"68234f0781e8af7d432ad086"
+],
+"vz_nomes": [
+"bare vanilla creme 236 ml"
+]
+},
+"p01027": {
+"nome": "body creme khamrah 300 grm",
+"vz": [
+"6a10570c68dcf0a2e20c08d9"
+],
+"vz_nomes": [
+"body creme khamrah 300 grm"
+]
+},
+"p01029": {
+"nome": "body splash bare vanilla 250 ml",
+"vz": [
+"674de781695f60008a5f958a"
+],
+"vz_nomes": [
+"bodysplash bare vanilla 250 ml"
+]
+},
+"p01031": {
+"nome": "isabelle pasta atheeri",
+"vz": [
+"69da6a2e442f30d0e70a4fb6"
+],
+"vz_nomes": [
+"isabelle pasta atheeri"
+]
+},
+"p01032": {
+"nome": "pasta como moselle isabelle",
+"vz": [
+"692c6abbb800ba7c110c7b07"
+],
+"vz_nomes": [
+"pasta como moselle isabelle"
+]
+},
+"p01033": {
+"nome": "pasta isabelle candid 200 ml",
+"vz": [
+"69d3e8a1f712401a69004f2b"
+],
+"vz_nomes": [
+"pasta isabelle candid 200 ml"
+]
+},
+"p01034": {
+"nome": "pasta isabelle sabah valentine",
+"vz": [
+"69c13657eb1650ff030514a9"
+],
+"vz_nomes": [
+"pasta isabelle sabah valentine"
+]
+},
+"p01035": {
+"nome": "pasta isabelle supremacia 200 ml",
+"vz": [
+"69d3e8700ebebd3013055189"
+],
+"vz_nomes": [
+"pasta isabelle supremacia 200 ml"
+]
+},
+"p01036": {
+"nome": "pasta isabelle veneno branco 200 ml",
+"vz": [
+"69d7de97f8813b107700eafc"
+],
+"vz_nomes": [
+"pasta isabelle veneno branco 200 ml"
+]
+},
+"p01037": {
+"nome": "pasta isabelle victoria 200 ml",
+"vz": [
+"69d3e8d6cb69885f680808fb"
+],
+"vz_nomes": [
+"pasta isabelle victoria 200 ml"
+]
+},
+"p01038": {
+"nome": "pasta isabelle yara candy 200 ml",
+"vz": [
+"69d3e82299619afcfe0c81bb"
+],
+"vz_nomes": [
+"pasta isabelle yara candy 200 ml"
+]
+},
+"p01040": {
+"nome": "pasta la vida es bella isabelle",
+"vz": [
+"6a4679b1c349ca581305b23f"
+],
+"vz_nomes": [
+"pasta la vida es bella isabelle"
+]
+},
+"p01042": {
+"nome": "pasta vulcan isabelle",
+"vz": [
+"6a2b10b06551eab1be0f4e38"
+],
+"vz_nomes": [
+"pasta vulcan isabelle"
+]
+},
+"p01043": {
+"nome": "pasta wazeer isabelle",
+"vz": [
+"6a467976651d07503901b6b4"
+],
+"vz_nomes": [
+"pasta wazeer isabelle"
+]
+},
+"p01044": {
+"nome": "perfume arabe al wataniah ameeri edp 100 ml unissex",
+"vz": [
+"67213f7c5e61e41c75771e09"
+],
+"vz_nomes": [
+"perfume arabe al wataniah ameeri edp 100 ml unissex"
+]
+},
+"p01045": {
+"nome": "perfume arabe special oud",
+"vz": [
+"67093a7fb1477f3fde487ea5"
+],
+"vz_nomes": [
+"perfume arabe special oud"
+]
+},
+"p01046": {
+"nome": "qasr al watan al wataniah eternal perfume qasr 100 ml",
+"vz": [
+"67dc019a4dd52d4f1b51cc0f"
+],
+"vz_nomes": [
+"qasr al watan al wataniah eternal perfume qasr 100 ml"
+]
+},
+"p01050": {
+"nome": "philos centro 100 ml",
+"vz": [
+"66497bcc4ddf2806e4496026"
+],
+"vz_nomes": [
+"philos centro 100 ml"
+]
+},
+"p01051": {
+"nome": "ana abiyedh lattafa perfume unissex edp",
+"vz": [
+"672d37309181d05e747bbcd4"
+],
+"vz_nomes": [
+"ana abiyedh lattafa perfume unissex edp"
+]
+},
+"p01052": {
+"nome": "kayaan oud eau de parfum by al wataniah 100 ml",
+"vz": [
+"67dd86e5a3038d45e40724ec"
+],
+"vz_nomes": [
+"kayaan oud eau de parfum by al wataniah 100 ml"
+]
+},
+"p01054": {
+"nome": "kit miniatura arabe 5 peca 5 ml lattafa",
+"vz": [
+"68adf2a782d98257e2390e6c"
+],
+"vz_nomes": [
+"kit miniatura arabe 5 peca 5 ml lattafa"
+]
+},
+"p01055": {
+"nome": "kit yara com 4 peca lattafa 5 ml cada",
+"vz": [
+"68b5a164a7377d75ba036d0f"
+],
+"vz_nomes": [
+"kit yara com 4 peca lattafa 5 ml cada"
+]
+},
+"p01056": {
+"nome": "lattafa ajayeb dubai 100 ml",
+"vz": [
+"68498041aa52bd6dfd30c7e7"
+],
+"vz_nomes": [
+"lattafa ajayeb dubai 100 ml"
+]
+},
+"p01057": {
+"nome": "lattafa perfume ameer al oudh intense oud",
+"vz": [
+"67e41146974ba10ebf5537ad"
+],
+"vz_nomes": [
+"lattafa perfume ameer al oudh intense oud"
+]
+},
+"p01059": {
+"nome": "musk sugar plum perfume 100 ml edp by lattafa perfume arabe",
+"vz": [
+"6774aacc26f8916852453c12"
+],
+"vz_nomes": [
+"musk sugar plum perfume 100 ml edp by lattafa perfume arabe"
+]
+},
+"p01060": {
+"nome": "perfume arabe ameerati",
+"vz": [
+"65b9fa8b19f41a1bd63fd587"
+],
+"vz_nomes": [
+"perfume arabe ameerati"
+]
+},
+"p01061": {
+"nome": "perfume lattafa qimmah for men",
+"vz": [
+"677d29545fd5c103ed423276"
+],
+"vz_nomes": [
+"perfume lattafa qimmah for men"
+]
+},
+"p01062": {
+"nome": "perfume arabe avant",
+"vz": [
+"67093d874d06b818a06de519"
+],
+"vz_nomes": [
+"perfume arabe avant"
+]
+},
+"p01063": {
+"nome": "perfume arabe original lattafa opulent oud",
+"vz": [
+"66497bf4b4081059c66219e0"
+],
+"vz_nomes": [
+"perfume arabe original lattafa opulent oud"
+]
+},
+"p01064": {
+"nome": "perfume arabe original grande thahaani",
+"vz": [
+"654ae6106c184676280d748f"
+],
+"vz_nomes": [
+"perfume arabe original grande thahaani"
+]
+},
+"p01065": {
+"nome": "perfume arabe original grande ghala",
+"vz": [
+"654ae55447ea281fca2b755f"
+],
+"vz_nomes": [
+"perfume arabe original grande ghala"
+]
+},
+"p01066": {
+"nome": "perfume arabe original philos rosso",
+"vz": [
+"66497b641737d87fa379cb87"
+],
+"vz_nomes": [
+"perfume arabe original philos rosso"
+]
+},
+"p01067": {
+"nome": "perfume arabe original sultan al lail",
+"vz": [
+"65efc58803f57f31ea6ab21d"
+],
+"vz_nomes": [
+"perfume arabe original sultan al lail"
+]
+},
+"p01069": {
+"nome": "perfume arabe original watani intense",
+"vz": [
+"6600d583d418145d65083bc6"
+],
+"vz_nomes": [
+"perfume arabe original watani intense"
+]
+},
+"p01070": {
+"nome": "rose origami",
+"vz": [
+"6a232dea283af3e11e06d092"
+],
+"vz_nomes": [
+"rose origami"
+]
+},
+"p01071": {
+"nome": "rouat al oud",
+"vz": [
+"68ed3d0a25e15a2a454e8658"
+],
+"vz_nomes": [
+"rouat al oud"
+]
+},
+"p01072": {
+"nome": "zaeem edp perfume by al wataniah eternal lattafa 100 ml",
+"vz": [
+"67dd8977e6cfab5a5d0916e6"
+],
+"vz_nomes": [
+"zaeem edp perfume by al wataniah eternal lattafa 100 ml"
+]
+},
+"p01074": {
+"nome": "ajwad pink to pink lattafa arabe parfum",
+"vz": [
+"66117ea8affa77244f4333e7"
+],
+"vz_nomes": [
+"ajwad pink to pink lattafa arabe parfum"
+]
+},
+"p01076": {
+"nome": "body cream asad lattafa 280 g unissex incolor",
+"vz": [
+"69a2ec6979c04d657203bed3"
+],
+"vz_nomes": [
+"body cream asad lattafa 280 g unissex incolor"
+]
+},
+"p01077": {
+"nome": "durrat al aroos al wataniah eau de parfum perfume feminino 85 ml",
+"vz": [
+"64d559569066eb13190031d1"
+],
+"vz_nomes": [
+"durrat al aroos al wataniah eau de parfum perfume feminino 85 ml"
+]
+},
+"p01078": {
+"nome": "lattafa ajwad",
+"vz": [
+"6552d1924ea6fa7f187a7c0f"
+],
+"vz_nomes": [
+"lattafa ajwad"
+]
+},
+"p01079": {
+"nome": "lattafa asdaaf ameerat al arab",
+"vz": [
+"672d3dc1534ee245e67f1afa"
+],
+"vz_nomes": [
+"lattafa asdaaf ameerat al arab"
+]
+},
+"p01082": {
+"nome": "perfume arabe original baroque rouge",
+"vz": [
+"664981b093e3875e0618b224"
+],
+"vz_nomes": [
+"perfume arabe original baroque rouge"
+]
+},
+"p01083": {
+"nome": "perfume arabe sabah sugar",
+"vz": [
+"68934c2479b99f569173175e"
+],
+"vz_nomes": [
+"perfume arabe sabah sugar"
+]
+},
+"p01085": {
+"nome": "perfume arabe rose mystery intense",
+"vz": [
+"6760eb67ca3ca707d46b1e2b"
+],
+"vz_nomes": [
+"perfume arabe rose mystery intense"
+]
+},
+"p01131": {
+"nome": "mohra lattafa",
+"vz": [
+"68c2ed8888c5111cd577358b"
+],
+"vz_nomes": [
+"mohra lattafa"
+]
+},
+"p01132": {
+"nome": "perfume lail maleki marrom lattafa",
+"vz": [
+"69c6cfac0b4421796e08fd95"
+],
+"vz_nomes": [
+"perfume lail maleki marrom lattafa"
+]
+},
+"p01133": {
+"nome": "perfume original arabe duha",
+"vz": [
+"65e0d84f2c9802584f1b5fbf"
+],
+"vz_nomes": [
+"perfume original arabe duha"
+]
+},
+"p01134": {
+"nome": "perfume arabe victorioso 100 ml",
+"vz": [
+"67868481c18b6419dc65008d"
+],
+"vz_nomes": [
+"perfume arabe victorioso 100 ml"
+]
+},
+"p01135": {
+"nome": "rouat al musk lattafa edp 100 ml volume da unidade 100 ml",
+"vz": [
+"68c1c9fc2f8e390ae5386be1"
+],
+"vz_nomes": [
+"rouat al musk lattafa edp 100 ml volume da unidade 100 ml"
+]
+},
+"p01136": {
+"nome": "velvet musk lataffa",
+"vz": [
+"6a11ba1647690febf60425b2"
+],
+"vz_nomes": [
+"velvet musk lataffa"
+]
+},
+"p01137": {
+"nome": "vs bare sueded vanilla locao 250 ml",
+"vz": [
+"69d3d17a9be2b8ee82008b6d"
+],
+"vz_nomes": [
+"vs bare sueded vanilla locao 250 ml"
+]
+},
+"p01143": {
+"nome": "perfume arabe baroque rouge 540",
+"vz": [
+"6649819d7fce34355b707d23"
+],
+"vz_nomes": [
+"perfume arabe baroque rouge 540"
+]
+},
+"p01144": {
+"nome": "perfume arabe original qaed al fursan cx preto",
+"vz": [
+"65efc10cf9f35f6741177257"
+],
+"vz_nomes": [
+"perfume arabe original qaed al fursan cx preto"
+]
+},
+"p01145": {
+"nome": "reyna maison alhambra perfume feminino eau de parfum 100 ml",
+"vz": [
+"65bec0efbd207d2a122150f0"
+],
+"vz_nomes": [
+"reyna maison alhambra perfume feminino eau de parfum 100 ml"
+]
+},
+"p01147": {
+"nome": "perfume arabe yeah man",
+"vz": [
+"67585dccda6f9b163a7c75b4"
+],
+"vz_nomes": [
+"perfume arabe yeah man"
+]
+},
+"p01149": {
+"nome": "victorioso nero preto",
+"vz": [
+"661c932b856111640d3b8362"
+],
+"vz_nomes": [
+"victorioso nero preto"
+]
+},
+"p01151": {
+"nome": "lattafa ameerat al arab eau de parfum 100 ml asdaaf",
+"vz": [
+"66577c5cfbf1d45b4d494246"
+],
+"vz_nomes": [
+"lattafa ameerat al arab eau de parfum 100 ml asdaaf"
+]
+},
+"p01152": {
+"nome": "perfume maison alhambra pink shimmer secret edp 100 ml",
+"vz": [
+"67aa0fc963c2534abe0759e1"
+],
+"vz_nomes": [
+"perfume maison alhambra pink shimmer secret edp 100 ml"
+]
+},
+"p01153": {
+"nome": "perfume maison alhambra pink shimmer secret intense edp 100 ml feminino",
+"vz": [
+"67bf055bed92bc047457b4f2"
+],
+"vz_nomes": [
+"perfume maison alhambra pink shimmer secret intense edp 100 ml feminino"
+]
+},
+"p01154": {
+"nome": "perfume maison alhambra yeah parfum masculino 100 ml",
+"vz": [
+"67e6c06919bc1e076278787c"
+],
+"vz_nomes": [
+"perfume maison alhambra yeah parfum masculino 100 ml"
+]
+},
+"p01155": {
+"nome": "perfume arabe original eqaab",
+"vz": [
+"65bebeb5c1a2c0744d56402f"
+],
+"vz_nomes": [
+"perfume arabe original eqaab"
+]
+},
+"p01156": {
+"nome": "tester joop homme 125 ml eau de toillete",
+"vz": [
+"6a45548a7779d3f2c104411c"
+],
+"vz_nomes": [
+"tester joop homme 125 ml eau de toillete"
+]
+},
+"p01158": {
+"nome": "valerio uomo intense eau de parfum",
+"vz": [
+"6a70d0fe70090d8d220cfe0a"
+],
+"vz_nomes": [
+"valerio uomo intense eau de parfum"
+]
+},
+"p01160": {
+"nome": "emper melina arina eau de parfum 80 ml",
+"vz": [
+"664fcab7d7ddef17980e6034"
+],
+"vz_nomes": [
+"emper melina arina eau de parfum 80 ml"
+]
+},
+"p01163": {
+"nome": "n g 477 brand la bomba 90 ml",
+"vz": [
+"6a8c30721bbdc579f5012245"
+],
+"vz_nomes": [
+"n g 477 brand la bomba 90 ml"
+]
+},
+"p01164": {
+"nome": "perfume arabe original bayaan",
+"vz": [
+"65e0d8e15061e3702d1dc034"
+],
+"vz_nomes": [
+"perfume arabe original bayaan"
+]
+},
+"p01166": {
+"nome": "so candid rouge 85 ml",
+"vz": [
+"68c966f3d8e38c6ef65e0518"
+],
+"vz_nomes": [
+"so candid rouge 85 ml"
+]
+},
+"p01168": {
+"nome": "ard al zaafaran shams al emarat khususi glaze glow edp 100 ml",
+"vz": [
+"6a7c827444069f0292031af4"
+],
+"vz_nomes": [
+"ard al zaafaran shams al emarat khususi glaze glow edp 100 ml"
+]
+},
+"p01169": {
+"nome": "arabia silver vetiver",
+"vz": [
+"67a74f2db723b7530120c587"
+],
+"vz_nomes": [
+"arabia silver vetiver"
+]
+},
+"p01170": {
+"nome": "tester fantasy 100 ml",
+"vz": [
+"675c5df34532753dbc6692a7"
+],
+"vz_nomes": [
+"tester fantasy 100 ml"
+]
+},
+"p01172": {
+"nome": "kismet perfume arabe 100 ml kismet for woman",
+"vz": [
+"6750a8a837fd2b68026f01f3"
+],
+"vz_nomes": [
+"kismet perfume arabe 100 ml kismet for woman"
+]
+},
+"p01173": {
+"nome": "perfume arabe original grande bad homme bodboy",
+"vz": [
+"654ae8966056ee3b8f3585e6"
+],
+"vz_nomes": [
+"perfume arabe original grande bad homme bodboy"
+]
+},
+"p01174": {
+"nome": "perfume arabe original no 2 men",
+"vz": [
+"6600dc4205ad4806d409ccfb"
+],
+"vz_nomes": [
+"perfume arabe original no 2 men"
+]
+},
+"p01175": {
+"nome": "yara candy",
+"vz": [
+"66bf7ec0ad662156cb479f25"
+],
+"vz_nomes": [
+"yara candy"
+]
+},
+"p01176": {
+"nome": "perfume al wataniah attar al wesal masculino eau de parfum 100 ml",
+"vz": [
+"654ae6218d99a7582d5a7e1b"
+],
+"vz_nomes": [
+"perfume al wataniah attar al wesal masculino eau de parfum 100 ml"
+]
+},
+"p01177": {
+"nome": "perfume arabe cherry zimaya",
+"vz": [
+"679b8c426c87410b804448c2"
+],
+"vz_nomes": [
+"perfume arabe cherry zimaya"
+]
+},
+"p01178": {
+"nome": "philos pura",
+"vz": [
+"66497bab993926624c7086fc"
+],
+"vz_nomes": [
+"philos pura"
+]
+},
+"p01190": {
+"nome": "perfume arabe ameerat al arab prive rose",
+"vz": [
+"66577c8e4146407e54234b07"
+],
+"vz_nomes": [
+"perfume arabe ameerat al arab prive rose"
+]
+},
+"p01192": {
+"nome": "perfume arabe khamrah qahwa lattafa 100 ml masculino",
+"vz": [
+"6649823bc259293c9d508546"
+],
+"vz_nomes": [
+"perfume arabe khamrah qahwa lattafa 100 ml masculino"
+]
+},
+"p01193": {
+"nome": "perfume arabe original lattafa sublime",
+"vz": [
+"654aea413295810c215f0384"
+],
+"vz_nomes": [
+"perfume arabe original lattafa sublime"
+]
+},
+"p01202": {
+"nome": "lattafa opulent dubai 100 ml",
+"vz": [
+"6859a976354997024450e215"
+],
+"vz_nomes": [
+"lattafa opulent dubai 100 ml"
+]
+},
+"p01203": {
+"nome": "maitre de blue maison alhambra eau de parfum perfume arabe masculino 100 ml ref olfativa bleu de chanel",
+"vz": [
+"654ae8b74fb2ad3be614a653"
+],
+"vz_nomes": [
+"maitre de blue maison alhambra eau de parfum perfume arabe masculino 100 ml ref olfativa bleu de chanel"
+]
+},
+"p01204": {
+"nome": "perfume arabe bade e al oud amethyst",
+"vz": [
+"65b9f5f77236853e6d28e952"
+],
+"vz_nomes": [
+"perfume arabe bade e al oud amethyst"
+]
+},
+"p01205": {
+"nome": "perfume arabe feminino emaan lattafa eau de parfum 100 ml",
+"vz": [
+"67269a7920952b6830506262"
+],
+"vz_nomes": [
+"perfume arabe feminino emaan lattafa eau de parfum 100 ml"
+]
+},
+"p01207": {
+"nome": "perfume arabe lattafa sakeena",
+"vz": [
+"65e0e2a47fca9764f047d737"
+],
+"vz_nomes": [
+"perfume arabe lattafa sakeena"
+]
+},
+"p01209": {
+"nome": "perfume arabe original al noble safeer",
+"vz": [
+"65efc4d3c3d156634f1ab484"
+],
+"vz_nomes": [
+"perfume arabe original al noble safeer"
+]
+},
+"p01210": {
+"nome": "perfume arabe original al noble wazeer",
+"vz": [
+"65efc4fe4cd8b80c156c34b3"
+],
+"vz_nomes": [
+"perfume arabe original al noble wazeer"
+]
+},
+"p01212": {
+"nome": "stallion 53",
+"vz": [
+"6762e79eab321613cb024526"
+],
+"vz_nomes": [
+"stallion 53"
+]
+},
+"p01213": {
+"nome": "alpine homme sport maison alhambra eau de parfum perfume masculino 1",
+"vz": [
+"65c0183cf4f5ab63de6ca463"
+],
+"vz_nomes": [
+"alpine homme sport maison alhambra eau de parfum perfume masculino 1"
+]
+},
+"p01214": {
+"nome": "khamrah dukhan de lattafa edp 100 ml perfume arabe",
+"vz": [
+"681e0d289872cc190d119bc2"
+],
+"vz_nomes": [
+"khamrah dukhan de lattafa edp 100 ml perfume arabe"
+]
+},
+"p01217": {
+"nome": "elixir chic n glam eau de parfum",
+"vz": [
+"6697d5d319782611a74976a7"
+],
+"vz_nomes": [
+"elixir chic n glam eau de parfum"
+]
+},
+"p01218": {
+"nome": "genius candylicious",
+"vz": [
+"6995c3dbcb482b1c2a054518"
+],
+"vz_nomes": [
+"genius candylicious"
+]
+},
+"p01220": {
+"nome": "khair fusion by paris corner eau de parfum eau de parfum masculino e feminino 100 ml",
+"vz": [
+"67c9c355bc9b066e20409ed3"
+],
+"vz_nomes": [
+"khair fusion by paris corner eau de parfum eau de parfum masculino e feminino 100 ml"
+]
+},
+"p01221": {
+"nome": "khair paris corner",
+"vz": [
+"6995d6d5098b87717007975c"
+],
+"vz_nomes": [
+"khair paris corner"
+]
+},
+"p01222": {
+"nome": "lattafa petra 100 ml",
+"vz": [
+"68593f060de8c625fe351ac4"
+],
+"vz_nomes": [
+"lattafa petra 100 ml"
+]
+},
+"p01223": {
+"nome": "lattafa fakhar platin 100 ml",
+"vz": [
+"6863d7cb0f17ed640c68c143"
+],
+"vz_nomes": [
+"lattafa fakhar platin 100 ml"
+]
+},
+"p01224": {
+"nome": "lattafa sherif eau de parfum 100 ml",
+"vz": [
+"6a7723a1e7f2659bbd00f4cc"
+],
+"vz_nomes": [
+"lattafa sherif eau de parfum 100 ml"
+]
+},
+"p01227": {
+"nome": "paris corner khair pistachio 100 ml eau de parfum",
+"vz": [
+"67c9c31875aaf65e43056f6c"
+],
+"vz_nomes": [
+"paris corner khair pistachio 100 ml eau de parfum"
+]
+},
+"p01228": {
+"nome": "perfume feminino lattafa yara tous edp 100 ml",
+"vz": [
+"65bec05f975e41178866c663"
+],
+"vz_nomes": [
+"perfume feminino lattafa yara tous edp 100 ml"
+]
+},
+"p01229": {
+"nome": "perfume arabe arabia emotion 100 ml",
+"vz": [
+"688783ee444e9934d716148d"
+],
+"vz_nomes": [
+"perfume arabe arabia emotion 100 ml"
+]
+},
+"p01230": {
+"nome": "perfume arabe summer 100 ml",
+"vz": [
+"66625b4e7d5c540d754dfdd4"
+],
+"vz_nomes": [
+"perfume arabe summer 100 ml"
+]
+},
+"p01231": {
+"nome": "arabia bon voyage lancamento",
+"vz": [
+"6970ffe33433b13b8008a7f7"
+],
+"vz_nomes": [
+"arabia bon voyage lancamento"
+]
+},
+"p01232": {
+"nome": "odyssey limoni perfume arabe",
+"vz": [
+"6891041933a829345453e14e"
+],
+"vz_nomes": [
+"odyssey limoni perfume arabe"
+]
+},
+"p01235": {
+"nome": "perfume arabe caprice al nashama 100 ml lattafa eau de parfum",
+"vz": [
+"67093a1bec337b1cd80e2077"
+],
+"vz_nomes": [
+"perfume arabe caprice al nashama 100 ml lattafa eau de parfum"
+]
+},
+"p01237": {
+"nome": "salvo tradicional 100 ml",
+"vz": [
+"661c926508c7cc3a0b3f675b"
+],
+"vz_nomes": [
+"salvo tradicional 100 ml"
+]
+},
+"p01238": {
+"nome": "lancamento sabah valentine",
+"vz": [
+"69498e616b7ea604930f3366"
+],
+"vz_nomes": [
+"lancamento sabah valentine"
+]
+},
+"p01239": {
+"nome": "lattafa dynasty 100 ml edp",
+"vz": [
+"6a77211bc378d4334208368d"
+],
+"vz_nomes": [
+"lattafa dynasty 100 ml edp"
+]
+},
+"p01252": {
+"nome": "sabah al ward delilah perfume feminino al wataniah eau de parfum",
+"vz": [
+"69aef022b06859c3140beaf0"
+],
+"vz_nomes": [
+"sabah al ward delilah perfume feminino al wataniah eau de parfum"
+]
+},
+"p01253": {
+"nome": "ameerat sugar crown",
+"vz": [
+"6a54dfd57fe231196900976e"
+],
+"vz_nomes": [
+"ameerat sugar crown"
+]
+},
+"p01254": {
+"nome": "perfume original arabe maahir cavalo dourado",
+"vz": [
+"65bebcf8fa47c76c8723e771"
+],
+"vz_nomes": [
+"perfume original arabe maahir cavalo dourado"
+]
+},
+"p01255": {
+"nome": "perfume arabe asdaaf reem",
+"vz": [
+"6831c3b676d84d3b280cfaf4"
+],
+"vz_nomes": [
+"perfume arabe asdaaf reem"
+]
+},
+"p01256": {
+"nome": "perfume arabe original lattafa khamrah masculino",
+"vz": [
+"66498205c259293c9d508543"
+],
+"vz_nomes": [
+"perfume arabe original lattafa khamrah masculino"
+]
+},
+"p01257": {
+"nome": "perfume arabe original maahir black cavaro preto",
+"vz": [
+"65bec09b0c9a2770b82fa613"
+],
+"vz_nomes": [
+"perfume arabe original maahir black cavaro preto"
+]
+},
+"p01259": {
+"nome": "lattafa the kingdom fem rosa 100 ml",
+"vz": [
+"6723a604bd2436254523ca4e"
+],
+"vz_nomes": [
+"lattafa the kingdom fem rosa 100 ml"
+]
+},
+"p01260": {
+"nome": "perfume arabe lattafa ansaam gold edp 100 ml feminino",
+"vz": [
+"65c398a71152570118638167"
+],
+"vz_nomes": [
+"perfume arabe lattafa ansaam gold edp 100 ml feminino"
+]
+},
+"p01263": {
+"nome": "perfume original animale animale 100 ml",
+"vz": [
+"64ef781fe9842a2fe75b2848"
+],
+"vz_nomes": [
+"perfume original animale animale 100 ml"
+]
+},
+"p01264": {
+"nome": "perfume original ferrari black 125 ml",
+"vz": [
+"64ed54c232898447de07bb31"
+],
+"vz_nomes": [
+"perfume original ferrari black 125 ml"
+]
+},
+"p01265": {
+"nome": "perfume arabe original teriaq",
+"vz": [
+"666a5a4f3e799975c73bacb9"
+],
+"vz_nomes": [
+"perfume arabe original teriaq"
+]
+},
+"p01266": {
+"nome": "riiffs imperial blue 100 ml",
+"vz": [
+"6a8350d206c146b8ac048956"
+],
+"vz_nomes": [
+"riiffs imperial blue 100 ml"
+]
+},
+"p01267": {
+"nome": "sabah al ward garden of eden 100 ml",
+"vz": [
+"69f9ea915f057beeef0164e8"
+],
+"vz_nomes": [
+"sabah al ward garden of eden 100 ml"
+]
+},
+"p01268": {
+"nome": "salvo intense 100 ml",
+"vz": [
+"661c927fb0767e776f17fcf3"
+],
+"vz_nomes": [
+"salvo intense 100 ml"
+]
+},
+"p01269": {
+"nome": "lattafa angham perfume arabe 100 ml",
+"vz": [
+"672b93e07f9a811c18798578"
+],
+"vz_nomes": [
+"lattafa angham perfume arabe 100 ml"
+]
+},
+"p01270": {
+"nome": "perfume arabe jasoor",
+"vz": [
+"67473ff34928d07b93004ebd"
+],
+"vz_nomes": [
+"perfume arabe jasoor"
+]
+},
+"p01271": {
+"nome": "rayhaan pharaoh 100 ml",
+"vz": [
+"6a80547829819952910e79d1"
+],
+"vz_nomes": [
+"rayhaan pharaoh 100 ml"
+]
+},
+"p01273": {
+"nome": "hareem al sultan gold perfumes concentrated perfume oil 35 ml",
+"vz": [
+"67093c166a08ae599927b0a6"
+],
+"vz_nomes": [
+"hareem al sultan gold perfumes concentrated perfume oil 35 ml"
+]
+},
+"p01274": {
+"nome": "hareem al sultan silver perfume oil 35 ml",
+"vz": [
+"67269566bf73170f9c584bb4"
+],
+"vz_nomes": [
+"hareem al sultan silver perfume oil 35 ml"
+]
+},
+"p01275": {
+"nome": "la collection d antiquites 1505 de lattafa pride 100 ml perfume arabe",
+"vz": [
+"674497e76d0db800bf5f586b"
+],
+"vz_nomes": [
+"la collection d antiquites 1505 de lattafa pride 100 ml perfume arabe"
+]
+},
+"p01276": {
+"nome": "lattafa eclaire banoffi",
+"vz": [
+"68b59560345f2672140c8f26"
+],
+"vz_nomes": [
+"lattafa eclaire banoffi"
+]
+},
+"p01277": {
+"nome": "lattafa ishq al shuyush gold",
+"vz": [
+"65c0120b04d9a71d7a2da253"
+],
+"vz_nomes": [
+"lattafa ishq al shuyush gold"
+]
+},
+"p01278": {
+"nome": "rayhaan pretty in pink for her 100 ml",
+"vz": [
+"69721f59c54cf1db2d092c2e"
+],
+"vz_nomes": [
+"rayhaan pretty in pink for her 100 ml"
+]
+},
+"p01279": {
+"nome": "kings queens pure aruba",
+"vz": [
+"68d2dfcc18ce5b512b761d25"
+],
+"vz_nomes": [
+"kings queens pure aruba"
+]
+},
+"p01280": {
+"nome": "lattafa angham second song eau de parfum perfume feminino",
+"vz": [
+"699d92774b34d43b32007c02"
+],
+"vz_nomes": [
+"lattafa angham second song eau de parfum perfume feminino"
+]
+},
+"p01281": {
+"nome": "lattafa eclaire pistache",
+"vz": [
+"68b5958f6c3ff67b684d94a4"
+],
+"vz_nomes": [
+"lattafa eclaire pistache"
+]
+},
+"p01282": {
+"nome": "lattafa fakhar gold",
+"vz": [
+"65beb8c0ebf8f21f10013222"
+],
+"vz_nomes": [
+"lattafa fakhar gold"
+]
+},
+"p01283": {
+"nome": "lattafa fakhar rose rose 100 ml",
+"vz": [
+"66497e186d045e50b85ba3c3"
+],
+"vz_nomes": [
+"lattafa fakhar rose rose 100 ml"
+]
+},
+"p01285": {
+"nome": "perfume arabe lattafa the kingdom masculino",
+"vz": [
+"6723aa43902c443eda2b3229"
+],
+"vz_nomes": [
+"perfume arabe lattafa the kingdom masculino"
+]
+},
+"p01286": {
+"nome": "perfume arabe original lattafa asad 100 ml lattafa",
+"vz": [
+"654ae9e9e21e501e02508535"
+],
+"vz_nomes": [
+"perfume arabe original lattafa asad 100 ml lattafa"
+]
+},
+"p01289": {
+"nome": "sehr perfume do dragao lattafa 100 ml ref olfativa tom ford vanilla sex",
+"vz": [
+"66875c6128e5447c8b5bab7d"
+],
+"vz_nomes": [
+"sehr perfume do dragao lattafa 100 ml ref olfativa tom ford vanilla sex"
+]
+},
+"p01290": {
+"nome": "watani pink al wataniah eau de parfum feminino 100 ml",
+"vz": [
+"699dae782cbca234b20df263"
+],
+"vz_nomes": [
+"watani pink al wataniah eau de parfum feminino 100 ml"
+]
+},
+"p01291": {
+"nome": "bouquet of euphoria",
+"vz": [
+"6a63811fa208926f2908aad5"
+],
+"vz_nomes": [
+"bouquet of euphoria"
+]
+},
+"p01293": {
+"nome": "faraya azul rasasi",
+"vz": [
+"6a74a57f8ce618ce0e04b0de"
+],
+"vz_nomes": [
+"faraya azul rasasi"
+]
+},
+"p01294": {
+"nome": "layali celeste rasasi 100 ml",
+"vz": [
+"6a74a78a10adecd4e30136b5"
+],
+"vz_nomes": [
+"layali celeste rasasi 100 ml"
+]
+},
+"p01295": {
+"nome": "perfume arabe sultana huam",
+"vz": [
+"6a771ca971772712b403c805"
+],
+"vz_nomes": [
+"perfume arabe sultana huam"
+]
+},
+"p01298": {
+"nome": "nebras lattafa pride eau de parfum unissex",
+"vz": [
+"661c963672d0b647181b6206"
+],
+"vz_nomes": [
+"nebras lattafa pride eau de parfum unissex"
+]
+},
+"p01299": {
+"nome": "zimaya tiramisu coco",
+"vz": [
+"6810c7b420a5741ade650ae2"
+],
+"vz_nomes": [
+"zimaya tiramisu coco"
+]
+},
+"p01301": {
+"nome": "lattafa yara elixir novo",
+"vz": [
+"690231f9c00b9b074d21121a"
+],
+"vz_nomes": [
+"lattafa yara elixir novo"
+]
+},
+"p01303": {
+"nome": "perfume arabe club de nuit intense men 105 ml",
+"vz": [
+"65b9fa601998003b275bdde6"
+],
+"vz_nomes": [
+"perfume arabe club de nuit intense men 105 ml"
+]
+},
+"p01305": {
+"nome": "attar al wesal gold",
+"vz": [
+"6a232c3e093e44c7e609ced1"
+],
+"vz_nomes": [
+"attar al wesal gold"
+]
+},
+"p01307": {
+"nome": "club de nuit urban man",
+"vz": [
+"68caa58bd73a014f406fc85a"
+],
+"vz_nomes": [
+"club de nuit urban man"
+]
+},
+"p01308": {
+"nome": "lataffa jouri 100 ml",
+"vz": [
+"6a83515baec75b131e006868"
+],
+"vz_nomes": [
+"lataffa jouri 100 ml"
+]
+},
+"p01309": {
+"nome": "leonie intense perfume eau de parfum 100 ml feminino maison alhambra ref olfativa libre intense perfume arabe",
+"vz": [
+"67269b004aa16f199221f67e"
+],
+"vz_nomes": [
+"leonie intense perfume eau de parfum 100 ml feminino maison alhambra ref olfativa libre intense perfume arabe"
+]
+},
+"p01310": {
+"nome": "l aventure blanche al haramain eau de parfum masculino",
+"vz": [
+"67644ab69960361b360c2e77"
+],
+"vz_nomes": [
+"l aventure blanche al haramain eau de parfum masculino"
+]
+},
+"p01311": {
+"nome": "nexa immortal rue broca eau de parfum 100 ml perfume arabe masculino",
+"vz": [
+"67eaaeb05b2c5057982ea16e"
+],
+"vz_nomes": [
+"nexa immortal rue broca eau de parfum 100 ml perfume arabe masculino"
+]
+},
+"p01312": {
+"nome": "perfume arabe maison alhambra leonie feminino edp 100 ml",
+"vz": [
+"67d965906907d92cc3476a15"
+],
+"vz_nomes": [
+"perfume arabe maison alhambra leonie feminino edp 100 ml"
+]
+},
+"p01313": {
+"nome": "afnan turathi eletric lancamento",
+"vz": [
+"6867d566b77b4665fe14ee19"
+],
+"vz_nomes": [
+"afnan turathi eletric lancamento"
+]
+},
+"p01314": {
+"nome": "club de nuit milestone",
+"vz": [
+"68caa5c9624bf413437f7ec9"
+],
+"vz_nomes": [
+"club de nuit milestone"
+]
+},
+"p01316": {
+"nome": "haramain oud nomad eau de parfum 100 ml",
+"vz": [
+"698482884477e30faa09503e"
+],
+"vz_nomes": [
+"haramain oud nomad eau de parfum 100 ml"
+]
+},
+"p01317": {
+"nome": "jean lowe vibe eau de parfum 100 ml",
+"vz": [
+"696a326596e49f40c00a11cb"
+],
+"vz_nomes": [
+"jean lowe vibe eau de parfum 100 ml"
+]
+},
+"p01319": {
+"nome": "kit badee al oud 4 x 25 ml",
+"vz": [
+"6995d7c277c3ebdb8c0fb0db"
+],
+"vz_nomes": [
+"kit badee al oud 4 x 25 ml"
+]
+},
+"p01322": {
+"nome": "perfume arabe asrar gold 100 ml",
+"vz": [
+"69c14211dac4ff45930d775d"
+],
+"vz_nomes": [
+"perfume arabe asrar gold 100 ml"
+]
+},
+"p01324": {
+"nome": "perfume sabrina carpenter sweet tooth cherry baby eau de parfum 75 ml",
+"vz": [
+"6838aa4c3e53630fb568a7ce"
+],
+"vz_nomes": [
+"perfume sabrina carpenter sweet tooth cherry baby eau de parfum 75 ml"
+]
+},
+"p01326": {
+"nome": "sabrina carpenter sweet tooth caramel dream eau de parfum 75 ml",
+"vz": [
+"6838a9f655774a715c681f85"
+],
+"vz_nomes": [
+"sabrina carpenter sweet tooth caramel dream eau de parfum 75 ml"
+]
+},
+"p01330": {
+"nome": "perfume arabe stella dustin espada guarani 100 ml original",
+"vz": [
+"6a3013424e06d557b1052ed8"
+],
+"vz_nomes": [
+"perfume arabe stella dustin espada guarani 100 ml original"
+]
+},
+"p01333": {
+"nome": "haramain harmony eau de parfum 100 ml",
+"vz": [
+"698482fcce1ed3ccac04d388"
+],
+"vz_nomes": [
+"haramain harmony eau de parfum 100 ml"
+]
+},
+"p01334": {
+"nome": "lattafa habik rosa",
+"vz": [
+"688b633e7ea0aa0c60644cc0"
+],
+"vz_nomes": [
+"lattafa habik rosa"
+]
+},
+"p01335": {
+"nome": "perfume arabe club de nuit woman 105 ml",
+"vz": [
+"65beb89942325639180c9742"
+],
+"vz_nomes": [
+"perfume arabe club de nuit woman 105 ml"
+]
+},
+"p01339": {
+"nome": "chaos extrait french avenue",
+"vz": [
+"688cad9b30d2cc2a835a03bc"
+],
+"vz_nomes": [
+"chaos extrait french avenue"
+]
+},
+"p01340": {
+"nome": "club de nuit sillage",
+"vz": [
+"66bfb9331393bf10851db458"
+],
+"vz_nomes": [
+"club de nuit sillage"
+]
+},
+"p01341": {
+"nome": "eternal vanille lataffa 100 ml",
+"vz": [
+"6a0f4f746fde3bf4c2024493"
+],
+"vz_nomes": [
+"eternal vanille lataffa 100 ml"
+]
+},
+"p01342": {
+"nome": "kit the kingdom",
+"vz": [
+"69cd6c2fbe80cefbe40a2b06"
+],
+"vz_nomes": [
+"kit the kingdom"
+]
+},
+"p01344": {
+"nome": "lattafa asad elixir novo",
+"vz": [
+"6902320ecdd8bb296f50cf85"
+],
+"vz_nomes": [
+"lattafa asad elixir novo"
+]
+},
+"p01345": {
+"nome": "lattafa pride art of universe 100 ml",
+"vz": [
+"67ed7118a5a8a5679705d555"
+],
+"vz_nomes": [
+"lattafa pride art of universe 100 ml"
+]
+},
+"p01346": {
+"nome": "lattafa tawreau de combat 100 ml edp",
+"vz": [
+"68c477beb17b8e07fe207b4d"
+],
+"vz_nomes": [
+"lattafa tawreau de combat 100 ml edp"
+]
+},
+"p01348": {
+"nome": "le bonheur marigold 100 ml",
+"vz": [
+"6a74a52beb85d3186f097901"
+],
+"vz_nomes": [
+"le bonheur marigold 100 ml"
+]
+},
+"p01350": {
+"nome": "malek mawwal",
+"vz": [
+"68ee64f2bc38a21d3d41266f"
+],
+"vz_nomes": [
+"malek mawwal"
+]
+},
+"p01351": {
+"nome": "marshmallow blush 100 ml",
+"vz": [
+"6838ac4ab85c6f2406473a62"
+],
+"vz_nomes": [
+"marshmallow blush 100 ml"
+]
+},
+"p01352": {
+"nome": "papillon d or maison alhambra",
+"vz": [
+"6a54dd40ef0d1686130e4890"
+],
+"vz_nomes": [
+"papillon d or maison alhambra"
+]
+},
+"p01355": {
+"nome": "perfume original arabe historic olmeda afana",
+"vz": [
+"65beba2c4b0c7f79957637c8"
+],
+"vz_nomes": [
+"perfume original arabe historic olmeda afana"
+]
+},
+"p01356": {
+"nome": "pharaoh aurora scents masculino",
+"vz": [
+"67eaae7f49213322ea14e3e1"
+],
+"vz_nomes": [
+"pharaoh aurora scents masculino"
+]
+},
+"p01357": {
+"nome": "rayhaan elixir edp 100 ml unissex",
+"vz": [
+"6978adb6be80c8d8a70c6511"
+],
+"vz_nomes": [
+"rayhaan elixir edp 100 ml unissex"
+]
+},
+"p01359": {
+"nome": "riiffs taif 100 ml",
+"vz": [
+"6a886d34a975439dbb0f52f1"
+],
+"vz_nomes": [
+"riiffs taif 100 ml"
+]
+},
+"p01360": {
+"nome": "tester orientica cuir",
+"vz": [
+"68a87fd23feb6e56695b5e57"
+],
+"vz_nomes": [
+"tester orientica cuir"
+]
+},
+"p01362": {
+"nome": "club de nuit imperiale 100 ml",
+"vz": [
+"66bfb957e20914257e0e60e7"
+],
+"vz_nomes": [
+"club de nuit imperiale 100 ml"
+]
+},
+"p01363": {
+"nome": "club de nuit lionheart women",
+"vz": [
+"6839dbe74f2d6f39871976fd"
+],
+"vz_nomes": [
+"club de nuit lionheart women"
+]
+},
+"p01365": {
+"nome": "kit lattafa khamrah",
+"vz": [
+"69c15027d695ddc45b0e7c20"
+],
+"vz_nomes": [
+"kit lattafa khamrah"
+]
+},
+"p01366": {
+"nome": "layaan lataffa 75 ml",
+"vz": [
+"69722277cba3d5b4090c0be8"
+],
+"vz_nomes": [
+"layaan lataffa 75 ml"
+]
+},
+"p01369": {
+"nome": "perfume arabe original historic doria",
+"vz": [
+"65beba1108c8e761456d20f6"
+],
+"vz_nomes": [
+"perfume arabe original historic doria"
+]
+},
+"p01370": {
+"nome": "riiffs samah pearl 100 ml",
+"vz": [
+"6a8350feb213e68f8c09cc73"
+],
+"vz_nomes": [
+"riiffs samah pearl 100 ml"
+]
+},
+"p01371": {
+"nome": "riiffs tahira 100 ml",
+"vz": [
+"6a8350867f22259a710836f6"
+],
+"vz_nomes": [
+"riiffs tahira 100 ml"
+]
+},
+"p01373": {
+"nome": "kit 9 pm divine",
+"vz": [
+"6a242f9f95ecc981a00b43b2"
+],
+"vz_nomes": [
+"kit 9 pm divine"
+]
+},
+"p01375": {
+"nome": "lattafa asad novo bourbon 100 ml",
+"vz": [
+"677e768cb658d04ad36bd2ac"
+],
+"vz_nomes": [
+"lattafa asad novo bourbon 100 ml"
+]
+},
+"p01377": {
+"nome": "maison asrar asala 100 ml",
+"vz": [
+"6a63ac9c2bbd25fac30b2881"
+],
+"vz_nomes": [
+"maison asrar asala 100 ml"
+]
+},
+"p01379": {
+"nome": "perfume arabe lattafa emeer",
+"vz": [
+"661c8b66856111640d3b834e"
+],
+"vz_nomes": [
+"perfume arabe lattafa emeer"
+]
+},
+"p01380": {
+"nome": "perfume arabe souvenir blooming bliss",
+"vz": [
+"67093ebd4290bf62a378522d"
+],
+"vz_nomes": [
+"perfume arabe souvenir blooming bliss"
+]
+},
+"p01381": {
+"nome": "vulcan baie",
+"vz": [
+"68bb35d3959c7327336a04a2"
+],
+"vz_nomes": [
+"vulcan baie"
+]
+},
+"p01382": {
+"nome": "world spectre ghost edp 80 ml",
+"vz": [
+"68346f6f889e4e335e0d2f5d"
+],
+"vz_nomes": [
+"world spectre ghost edp 80 ml"
+]
+},
+"p01385": {
+"nome": "afana 9 pm cinza rebel",
+"vz": [
+"678fb8522e85275c665c6ad7"
+],
+"vz_nomes": [
+"afana 9 pm cinza rebel"
+]
+},
+"p01386": {
+"nome": "amarf island bliss 100 ml",
+"vz": [
+"67b5f268e989b370512c3cba"
+],
+"vz_nomes": [
+"amarf island bliss 100 ml"
+]
+},
+"p01387": {
+"nome": "anais anais cacharel 100 ml",
+"vz": [
+"675b4318b3a25e1e51741899"
+],
+"vz_nomes": [
+"anais anais cacharel 100 ml"
+]
+},
+"p01388": {
+"nome": "armaf yum yum",
+"vz": [
+"67b5f23d327ffc62812432d4"
+],
+"vz_nomes": [
+"armaf yum yum"
+]
+},
+"p01389": {
+"nome": "aurora cleopatra",
+"vz": [
+"68c5655d762da657ff70f3a4"
+],
+"vz_nomes": [
+"aurora cleopatra"
+]
+},
+"p01390": {
+"nome": "lattafa musamam white intense eau de parfum 100 ml",
+"vz": [
+"666a5a9f980aea008c269ee1"
+],
+"vz_nomes": [
+"lattafa musamam white intense eau de parfum 100 ml"
+]
+},
+"p01391": {
+"nome": "nebras elixir",
+"vz": [
+"68ed2571bf8c182961585211"
+],
+"vz_nomes": [
+"nebras elixir"
+]
+},
+"p01392": {
+"nome": "perfume arabe club de nuit urban man elixir",
+"vz": [
+"66a3b3b931a0bb5b73458a63"
+],
+"vz_nomes": [
+"perfume arabe club de nuit urban man elixir"
+]
+},
+"p01394": {
+"nome": "perfume arabe d antiques moto 1910",
+"vz": [
+"674494252ab726694152eaf6"
+],
+"vz_nomes": [
+"perfume arabe d antiques moto 1910"
+]
+},
+"p01395": {
+"nome": "60 ml al haramain amber oud gold edition 60 ml perfume arabe para mulheres e homens",
+"vz": [
+"6774b5818de9466772315383"
+],
+"vz_nomes": [
+"60 ml al haramain amber oud gold edition 60 ml perfume arabe para mulheres e homens"
+]
+},
+"p01396": {
+"nome": "clube de nuit untold 100 ml",
+"vz": [
+"665fd5dfb4da5c2bc05eebaf"
+],
+"vz_nomes": [
+"clube de nuit untold 100 ml"
+]
+},
+"p01397": {
+"nome": "kit afnan turathi blue",
+"vz": [
+"6a2430208be3cff4490f1b3f"
+],
+"vz_nomes": [
+"kit afnan turathi blue"
+]
+},
+"p01398": {
+"nome": "kit teriaq lancamento",
+"vz": [
+"69cd6c4e6d57b8012405af68"
+],
+"vz_nomes": [
+"kit teriaq lancamento"
+]
+},
+"p01399": {
+"nome": "lattafa kit yara 25 ml x 4",
+"vz": [
+"685aacf95d007a40e70bc9f3"
+],
+"vz_nomes": [
+"lattafa kit yara 25 ml x 4"
+]
+},
+"p01400": {
+"nome": "liquid brun french avenue eau de parfum arabe",
+"vz": [
+"6810c6a3951051558f7c2ce7"
+],
+"vz_nomes": [
+"liquid brun french avenue eau de parfum arabe"
+]
+},
+"p01402": {
+"nome": "perfume arabe lattafa tharwah silver",
+"vz": [
+"653f168725784242ec120324"
+],
+"vz_nomes": [
+"perfume arabe lattafa tharwah silver"
+]
+},
+"p01403": {
+"nome": "veneno scarlet",
+"vz": [
+"68ce99b9c99cc60b522c0bd2"
+],
+"vz_nomes": [
+"veneno scarlet"
+]
+},
+"p01404": {
+"nome": "hawas tropical eau de parfum 100 ml",
+"vz": [
+"68c995bad9333f30231fbc72"
+],
+"vz_nomes": [
+"hawas tropical eau de parfum 100 ml"
+]
+},
+"p01405": {
+"nome": "arabe vulcan feu lancamento",
+"vz": [
+"68597753cb4f5d2b0e2446f0"
+],
+"vz_nomes": [
+"arabe vulcan feu lancamento"
+]
+},
+"p01407": {
+"nome": "kit souvenir desertic rose",
+"vz": [
+"6a2715d8e7cd83a4f90799ee"
+],
+"vz_nomes": [
+"kit souvenir desertic rose"
+]
+},
+"p01408": {
+"nome": "perfume arabe black hawas",
+"vz": [
+"68a8b10a54c54b2a931840ab"
+],
+"vz_nomes": [
+"perfume arabe black hawas"
+]
+},
+"p01409": {
+"nome": "ar fa aether extrait de parfum fem 100 ml",
+"vz": [
+"684066c98ccd973cb4278b3c"
+],
+"vz_nomes": [
+"ar fa aether extrait de parfum fem 100 ml"
+]
+},
+"p01410": {
+"nome": "armaf infinity gold 3 6 oz eau de parfum",
+"vz": [
+"67dda14db2a0fb60f86f2dec"
+],
+"vz_nomes": [
+"armaf infinity gold 3 6 oz eau de parfum"
+]
+},
+"p01411": {
+"nome": "french avenue atlantis extrait de parfum 100 ml",
+"vz": [
+"698b844a3f4cda905f0801d6"
+],
+"vz_nomes": [
+"french avenue atlantis extrait de parfum 100 ml"
+]
+},
+"p01412": {
+"nome": "kit armaf club de nuit intense parfum 30 ml x 3",
+"vz": [
+"6a58e1af911f8689510f198c"
+],
+"vz_nomes": [
+"kit armaf club de nuit intense parfum 30 ml x 3"
+]
+},
+"p01413": {
+"nome": "kit yara rosa e yara candy original 100 ml",
+"vz": [
+"678a5bb4f7e58d4a9b232968"
+],
+"vz_nomes": [
+"kit yara rosa e yara candy original 100 ml"
+]
+},
+"p01414": {
+"nome": "nusuk falak 100 ml",
+"vz": [
+"6a886d9f97a88664d80ded7b"
+],
+"vz_nomes": [
+"nusuk falak 100 ml"
+]
+},
+"p01415": {
+"nome": "perfume lattafa pisa",
+"vz": [
+"67a61c93b988c01f106e82b6"
+],
+"vz_nomes": [
+"perfume lattafa pisa"
+]
+},
+"p01416": {
+"nome": "perfume rasasi hawas london eau de parfum unissex 100 ml",
+"vz": [
+"69aacb23fba0db1dad0f1fdc"
+],
+"vz_nomes": [
+"perfume rasasi hawas london eau de parfum unissex 100 ml"
+]
+},
+"p01417": {
+"nome": "rasasi hawas pink eau de parfum 100 ml",
+"vz": [
+"69aacae2f7f2f4c341017168"
+],
+"vz_nomes": [
+"rasasi hawas pink eau de parfum 100 ml"
+]
+},
+"p01419": {
+"nome": "tester hugo boss bottled night 100 ml",
+"vz": [
+"69bc46f3cfd4be747a0b1bc7"
+],
+"vz_nomes": [
+"tester hugo boss bottled night 100 ml"
+]
+},
+"p01420": {
+"nome": "lattafa king of arabia",
+"vz": [
+"68c473a90dcd2a7b5d3e0649"
+],
+"vz_nomes": [
+"lattafa king of arabia"
+]
+},
+"p01423": {
+"nome": "la vie est belle 30 ml",
+"vz": [
+"68091e158990bd78872e8b53"
+],
+"vz_nomes": [
+"la vie est belle 30 ml"
+]
+},
+"p01424": {
+"nome": "tester dg k 100 ml",
+"vz": [
+"6a7347e8cca199f93a02471d"
+],
+"vz_nomes": [
+"tester dg k 100 ml"
+]
+},
+"p01425": {
+"nome": "hidratante corporal carolina herrera good girl body cream 200 ml",
+"vz": [
+"6932ee61da316f4d3202211c"
+],
+"vz_nomes": [
+"hidratante corporal carolina herrera good girl body cream 200 ml"
+]
+},
+"p01428": {
+"nome": "maison asrar oh honey",
+"vz": [
+"6a01eb025323e5770d04ca88"
+],
+"vz_nomes": [
+"maison asrar oh honey"
+]
+},
+"p01432": {
+"nome": "zakat world cup perfume da copa do mundo 80 ml",
+"vz": [
+"69f2373b917eb8fb4001e340"
+],
+"vz_nomes": [
+"zakat world cup perfume da copa do mundo 80 ml"
+]
+},
+"p01433": {
+"nome": "zakat world cup vip 80 ml eau de parfum",
+"vz": [
+"69dd039458a2839b2e0972f9"
+],
+"vz_nomes": [
+"zakat world cup vip 80 ml eau de parfum"
+]
+},
+"p01434": {
+"nome": "afnan 9 pm night out eau de parfum spray unissex 3 4 oz 100 ml",
+"vz": [
+"699daf1ba66823df530fcdee"
+],
+"vz_nomes": [
+"afnan 9 pm night out eau de parfum spray unissex 3 4 oz 100 ml"
+]
+},
+"p01435": {
+"nome": "club de nuit precieux",
+"vz": [
+"670941cbd2cae47c9838ce24"
+],
+"vz_nomes": [
+"club de nuit precieux"
+]
+},
+"p01436": {
+"nome": "d g light blue pour homme eau de toilette 100 ml",
+"vz": [
+"698356362b720d3bd2092ae7"
+],
+"vz_nomes": [
+"d g light blue pour homme eau de toilette 100 ml"
+]
+},
+"p01437": {
+"nome": "d g light blue summer vibes edt masc 125 ml",
+"vz": [
+"6983574f1419ed9e950c9935"
+],
+"vz_nomes": [
+"d g light blue summer vibes edt masc 125 ml"
+]
+},
+"p01438": {
+"nome": "haramain amber oud dubai aqua",
+"vz": [
+"692dc5c1f3aeebb06a048cc9"
+],
+"vz_nomes": [
+"haramain amber oud dubai aqua"
+]
+},
+"p01439": {
+"nome": "haramain amber oud dubai",
+"vz": [
+"69e0045a35415884f10570c8"
+],
+"vz_nomes": [
+"haramain amber oud dubai"
+]
+},
+"p01441": {
+"nome": "kit club de nuit intense com gel e creme",
+"vz": [
+"699dbb658122eb67670d2121"
+],
+"vz_nomes": [
+"kit club de nuit intense com gel e creme"
+]
+},
+"p01442": {
+"nome": "kit club nuit com spray e creme",
+"vz": [
+"6a871cacc17a0a36fa0ee2cc"
+],
+"vz_nomes": [
+"kit club nuit com spray e creme"
+]
+},
+"p01443": {
+"nome": "lattafa atheeri 100 ml",
+"vz": [
+"680fd21de5254f52bc6afc57"
+],
+"vz_nomes": [
+"lattafa atheeri 100 ml"
+]
+},
+"p01446": {
+"nome": "nadia ferreira dama 100 ml",
+"vz": [
+"6914a6b0f020b800910475e2"
+],
+"vz_nomes": [
+"nadia ferreira dama 100 ml"
+]
+},
+"p01447": {
+"nome": "perfume arabe kit amber royal 30 ml 7 5 ml",
+"vz": [
+"6649838a98e01c3cb71fee66"
+],
+"vz_nomes": [
+"perfume arabe kit amber royal 30 ml 7 5 ml"
+]
+},
+"p01451": {
+"nome": "vulcan negro",
+"vz": [
+"69650e1509be87db630b366b"
+],
+"vz_nomes": [
+"vulcan negro"
+]
+},
+"p01452": {
+"nome": "haramain amber oud gold edition 120 ml",
+"vz": [
+"679b89f1b6bd75765d6d468b"
+],
+"vz_nomes": [
+"haramain amber oud gold edition 120 ml"
+]
+},
+"p01455": {
+"nome": "club de nuit precieux iv armaf",
+"vz": [
+"68e3b588b569b12068217725"
+],
+"vz_nomes": [
+"club de nuit precieux iv armaf"
+]
+},
+"p01456": {
+"nome": "perfume arabe queen of roses 100 ml",
+"vz": [
+"69c5403e9cc16a53c407b886"
+],
+"vz_nomes": [
+"perfume arabe queen of roses 100 ml"
+]
+},
+"p01459": {
+"nome": "tester original royal amber 80 ml",
+"vz": [
+"671af82ae9d8bf6e2d77c7a5"
+],
+"vz_nomes": [
+"tester original royal amber 80 ml"
+]
+},
+"p01460": {
+"nome": "tester arabe billie elish",
+"vz": [
+"6867d5f89d3e8f0ab1576e46"
+],
+"vz_nomes": [
+"tester arabe billie elish"
+]
+},
+"p01462": {
+"nome": "tester sem plastico azzaro wanted 100 ml",
+"vz": [
+"69b02efb1a0565b5490c6203"
+],
+"vz_nomes": [
+"tester sem plastico azzaro wanted 100 ml"
+]
+},
+"p01465": {
+"nome": "khamrah waha",
+"vz": [
+"6a54e0b4684080bea7038692"
+],
+"vz_nomes": [
+"khamrah waha"
+]
+},
+"p01466": {
+"nome": "perfume arabe original orientica velvet gold 80 ml",
+"vz": [
+"65c0181ff4f5ab63de6ca460"
+],
+"vz_nomes": [
+"perfume arabe original orientica velvet gold 80 ml"
+]
+},
+"p01467": {
+"nome": "perfume arabe veneno",
+"vz": [
+"685977af6413561c5c73bad4"
+],
+"vz_nomes": [
+"perfume arabe veneno"
+]
+},
+"p01472": {
+"nome": "maison asrar vanilla voyage 100 ml",
+"vz": [
+"69f3674ba72e3bbdb2081ab6"
+],
+"vz_nomes": [
+"maison asrar vanilla voyage 100 ml"
+]
+},
+"p01473": {
+"nome": "orentica oud saffron 80 ml",
+"vz": [
+"661c91d272d0b647181b6204"
+],
+"vz_nomes": [
+"orentica oud saffron 80 ml"
+]
+},
+"p01474": {
+"nome": "orientica amber noir 80 ml",
+"vz": [
+"661c92007110b42c5e00db7f"
+],
+"vz_nomes": [
+"orientica amber noir 80 ml"
+]
+},
+"p01476": {
+"nome": "tester 212 men nyc 100 ml",
+"vz": [
+"66a2aa4acc22130e983c635e"
+],
+"vz_nomes": [
+"tester 212 men nyc 100 ml"
+]
+},
+"p01477": {
+"nome": "locao corporal thierry mugler angel new 200 ml",
+"vz": [
+"66bff9ccb6360c65c3613ffe"
+],
+"vz_nomes": [
+"locao corporal thierry mugler angel new 200 ml"
+]
+},
+"p01480": {
+"nome": "d g devotion masculino",
+"vz": [
+"68adbcb68842ff4409430256"
+],
+"vz_nomes": [
+"d g devotion masculino"
+]
+},
+"p01482": {
+"nome": "kit d g k 3 pecas",
+"vz": [
+"69f34cafd0ac069d2b00e6b9"
+],
+"vz_nomes": [
+"kit d g k 3 pecas"
+]
+},
+"p01483": {
+"nome": "kit miniatura 6 ml jean paul galtier feminino",
+"vz": [
+"6a7b5cd6667e1d425d057f14"
+],
+"vz_nomes": [
+"kit miniatura 6 ml jean paul galtier feminino"
+]
+},
+"p01485": {
+"nome": "perfume arabe royal amber 80 ml orentica",
+"vz": [
+"664982d6f4a2ef787b58ec26"
+],
+"vz_nomes": [
+"perfume arabe royal amber 80 ml orentica"
+]
+},
+"p01488": {
+"nome": "tester jean paul le male le parfum",
+"vz": [
+"697a5b8cb9d16ebd14003fd2"
+],
+"vz_nomes": [
+"tester jean paul le male le parfum"
+]
+},
+"p01489": {
+"nome": "tester original 212 vip black nyc limited",
+"vz": [
+"69149d7ac1da63eaa805ca14"
+],
+"vz_nomes": [
+"tester original 212 vip black nyc limited"
+]
+},
+"p01490": {
+"nome": "tester original lady millon royal 80 ml",
+"vz": [
+"690906802c6e5bae26084a94"
+],
+"vz_nomes": [
+"tester original lady millon royal 80 ml"
+]
+},
+"p01491": {
+"nome": "tester original scandal masculino 100 ml",
+"vz": [
+"68700a86555dba32293ff777"
+],
+"vz_nomes": [
+"tester original scandal masculino 100 ml"
+]
+},
+"p01492": {
+"nome": "tester tresor lancome 100 ml",
+"vz": [
+"6a568907f90d333b4c0c6f8d"
+],
+"vz_nomes": [
+"tester tresor lancome 100 ml"
+]
+},
+"p01493": {
+"nome": "armaf bon bon",
+"vz": [
+"69b95c0fd5d0d1c6c8044203"
+],
+"vz_nomes": [
+"armaf bon bon"
+]
+},
+"p01494": {
+"nome": "bad boy 100 ml",
+"vz": [
+"66b416c7d6fe895ee4387303"
+],
+"vz_nomes": [
+"bad boy 100 ml"
+]
+},
+"p01496": {
+"nome": "tester original bad boy iced 100 ml edt",
+"vz": [
+"6a074a7848f80b2ad30acfd8"
+],
+"vz_nomes": [
+"tester original bad boy iced 100 ml edt"
+]
+},
+"p01497": {
+"nome": "versace eros perfume masculino eau de toilette 100 ml",
+"vz": [
+"67eda0d3271c366f5f47f58a"
+],
+"vz_nomes": [
+"versace eros perfume masculino eau de toilette 100 ml"
+]
+},
+"p01498": {
+"nome": "perfume arabe afeef lattafa original eau de parfum 100 ml",
+"vz": [
+"67449496f808423ed3709002"
+],
+"vz_nomes": [
+"perfume arabe afeef lattafa original eau de parfum 100 ml"
+]
+},
+"p01501": {
+"nome": "kit moschino toy 2 pearl",
+"vz": [
+"6a16fee4c3c7dc13fd02d005"
+],
+"vz_nomes": [
+"kit moschino toy 2 pearl"
+]
+},
+"p01503": {
+"nome": "olympea rabanne eua de parfum 80 ml",
+"vz": [
+"6a3beebefe5c1dce2508507a"
+],
+"vz_nomes": [
+"olympea rabanne eua de parfum 80 ml"
+]
+},
+"p01507": {
+"nome": "acqua de gio eau de toilette 100 ml",
+"vz": [
+"6a19c5ec21f2b848e802ad1e"
+],
+"vz_nomes": [
+"acqua de gio eau de toilette 100 ml"
+]
+},
+"p01514": {
+"nome": "elixir jean paul le male elixir 125 ml",
+"vz": [
+"69b02b68340b5ed08800c723"
+],
+"vz_nomes": [
+"elixir jean paul le male elixir 125 ml"
+]
+},
+"p01516": {
+"nome": "invictus victory perfume masculino eau de parfum 100 ml",
+"vz": [
+"69ea6c446b53e1f17906839b"
+],
+"vz_nomes": [
+"invictus victory perfume masculino eau de parfum 100 ml"
+]
+},
+"p01517": {
+"nome": "kit d g k",
+"vz": [
+"6a19c980fad5bc19cd012c93"
+],
+"vz_nomes": [
+"kit d g k"
+]
+},
+"p01520": {
+"nome": "orientica luxury collection exclusive imperiale jade",
+"vz": [
+"69dd42dcb5518a468f049fb0"
+],
+"vz_nomes": [
+"orientica luxury collection exclusive imperiale jade"
+]
+},
+"p01521": {
+"nome": "orientica rose eclat",
+"vz": [
+"68e3b4a5e7220e194b305cfb"
+],
+"vz_nomes": [
+"orientica rose eclat"
+]
+},
+"p01522": {
+"nome": "tester original acqua di gio profondo 100 ml",
+"vz": [
+"68d16a4fac9e9816911b08e9"
+],
+"vz_nomes": [
+"tester original acqua di gio profondo 100 ml"
+]
+},
+"p01526": {
+"nome": "intense azzaro the most wanted eau de toilette intense",
+"vz": [
+"69b448b5550d71d1ff0933c7"
+],
+"vz_nomes": [
+"intense azzaro the most wanted eau de toilette intense"
+]
+},
+"p01527": {
+"nome": "parfum phanton parfum 100 ml",
+"vz": [
+"68091dd4d9f3cd6e177d17e6"
+],
+"vz_nomes": [
+"parfum phanton parfum 100 ml"
+]
+},
+"p01528": {
+"nome": "acqua di gio giorgio armani perfume eau de toilette shower gel",
+"vz": [
+"6a73458f194c85ee910d0d9e"
+],
+"vz_nomes": [
+"acqua di gio giorgio armani perfume eau de toilette shower gel"
+]
+},
+"p01529": {
+"nome": "jean paul le beauty le parfum 125 ml",
+"vz": [
+"684acc0360af0b6fa616765c"
+],
+"vz_nomes": [
+"jean paul le beauty le parfum 125 ml"
+]
+},
+"p01532": {
+"nome": "orientica luxury collection cafe arabica",
+"vz": [
+"69c7cde66b2e7461f30a6b73"
+],
+"vz_nomes": [
+"orientica luxury collection cafe arabica"
+]
+},
+"p01533": {
+"nome": "orientica pistache absolu",
+"vz": [
+"69c7cecde9a6a4a12c060da4"
+],
+"vz_nomes": [
+"orientica pistache absolu"
+]
+},
+"p01535": {
+"nome": "tester fahrenheit 100 ml",
+"vz": [
+"69cc1f2ac1625c245e0d13d2"
+],
+"vz_nomes": [
+"tester fahrenheit 100 ml"
+]
+},
+"p01537": {
+"nome": "parfum azzaro the most wanted parfum 100 ml",
+"vz": [
+"69090702a498590f680d7b06"
+],
+"vz_nomes": [
+"parfum azzaro the most wanted parfum 100 ml"
+]
+},
+"p01538": {
+"nome": "perfume original 212 sexy 100 ml",
+"vz": [
+"66bf89be6239b44b7e30707a"
+],
+"vz_nomes": [
+"perfume original 212 sexy 100 ml"
+]
+},
+"p01539": {
+"nome": "perfume versace eros flame masculino eau de parfum",
+"vz": [
+"67eda1135449057dc75b8ae7"
+],
+"vz_nomes": [
+"perfume versace eros flame masculino eau de parfum"
+]
+},
+"p01540": {
+"nome": "200 ml 212 vip men",
+"vz": [
+"6a70d491f5ee82acac093b3e"
+],
+"vz_nomes": [
+"200 ml 212 vip men"
+]
+},
+"p01542": {
+"nome": "one million parfum 100 ml",
+"vz": [
+"68f10e0df0f375027e0af1e3"
+],
+"vz_nomes": [
+"one million parfum 100 ml"
+]
+},
+"p01543": {
+"nome": "perfume 100 original ch hc carolina herreira",
+"vz": [
+"66db131531ed741c210cef8a"
+],
+"vz_nomes": [
+"perfume 100 original ch hc carolina herreira"
+]
+},
+"p01544": {
+"nome": "perfume original lady million 80 ml",
+"vz": [
+"66bf97b996cc1856b56a9727"
+],
+"vz_nomes": [
+"perfume original lady million 80 ml"
+]
+},
+"p01545": {
+"nome": "perfume original scandal 80 ml",
+"vz": [
+"66b416eb16222e593d17d721"
+],
+"vz_nomes": [
+"perfume original scandal 80 ml"
+]
+},
+"p01546": {
+"nome": "elixir intene perfume phantom elixir rabanne parfum intense masculino 100 ml",
+"vz": [
+"6a2434c02539afe34b0b751d"
+],
+"vz_nomes": [
+"elixir intene perfume phantom elixir rabanne parfum intense masculino 100 ml"
+]
+},
+"p01547": {
+"nome": "elixir paco rabanne invictus victory elixir parfum intense 100 ml",
+"vz": [
+"69fa17fef6e2d32a170c7fc7"
+],
+"vz_nomes": [
+"elixir paco rabanne invictus victory elixir parfum intense 100 ml"
+]
+},
+"p01548": {
+"nome": "powerfully emporio stronger with you powerfully eau de parfum masculino 100 ml",
+"vz": [
+"6a734619adebeee5c90d1189"
+],
+"vz_nomes": [
+"powerfully emporio stronger with you powerfully eau de parfum masculino 100 ml"
+]
+},
+"p01549": {
+"nome": "luxury collection azure fantasy orientica eau de parfum perfume arabe unissex 80 ml codigo 158432",
+"vz": [
+"666a55279e90110cae418f04"
+],
+"vz_nomes": [
+"luxury collection azure fantasy orientica eau de parfum perfume arabe unissex 80 ml codigo 158432"
+]
+},
+"p01550": {
+"nome": "perfume bvlgari aqva pour homme eau de toilette 100 ml",
+"vz": [
+"6a31959f520d77aa5904028b"
+],
+"vz_nomes": [
+"perfume bvlgari aqva pour homme eau de toilette 100 ml"
+]
+},
+"p01553": {
+"nome": "parfum armani stronger with you parfum 100 ml",
+"vz": [
+"6a2c0da34a1e87cf680b77cb"
+],
+"vz_nomes": [
+"parfum armani stronger with you parfum 100 ml"
+]
+},
+"p01562": {
+"nome": "elixir absolu jean paul le male elixir absolu 125 ml",
+"vz": [
+"6a19c821b61f7f0a64095f52"
+],
+"vz_nomes": [
+"elixir absolu jean paul le male elixir absolu 125 ml"
+]
+},
+"p01564": {
+"nome": "perfume arabe royal amber exclusive",
+"vz": [
+"6737fe19e71e2622350ea225"
+],
+"vz_nomes": [
+"perfume arabe royal amber exclusive"
+]
+},
+"p01565": {
+"nome": "elixir forever wanted elixir masculino azzaro",
+"vz": [
+"6a24343153267936580b17e0"
+],
+"vz_nomes": [
+"elixir forever wanted elixir masculino azzaro"
+]
+},
+"p01567": {
+"nome": "kit dolce gabbana devotion",
+"vz": [
+"6a7b5de7518a99d31b01a5b6"
+],
+"vz_nomes": [
+"kit dolce gabbana devotion"
+]
+},
+"p01568": {
+"nome": "my way giorgio armani 90 ml",
+"vz": [
+"66bf96dcc0005c3d6853d8f8"
+],
+"vz_nomes": [
+"my way giorgio armani 90 ml"
+]
+},
+"p01572": {
+"nome": "libre ysl eau de parfum 90 ml feminino",
+"vz": [
+"67758704694a22085b20b486"
+],
+"vz_nomes": [
+"libre ysl eau de parfum 90 ml feminino"
+]
+},
+"p01573": {
+"nome": "paradoxe prada 90 ml",
+"vz": [
+"67041a18cfd06f46d175c9b2"
+],
+"vz_nomes": [
+"paradoxe prada 90 ml"
+]
+},
+"p01575": {
+"nome": "yves saint laurent y for men eau de parfum multi 100 ml",
+"vz": [
+"6a04b332bd131427c505dd15"
+],
+"vz_nomes": [
+"yves saint laurent y for men eau de parfum multi 100 ml"
+]
+},
+"pmta7x154": {
+"nome": "n 181 brand bad boy 25 ml",
+"vz": [
+"633f72fbaf25bf3975624983"
+],
+"vz_nomes": [
+"n 181 brand bad boy 25 ml"
+]
+},
+"pmtj487h3": {
+"nome": "n 012 body splash",
+"vz": [
+"697e13dfd03f4d6cd201589f"
+],
+"vz_nomes": [
+"n 012 body splash"
+]
+},
+"pmtj49vbt": {
+"nome": "n 136 body splash",
+"vz": [
+"697e133e444b2190e1029684"
+],
+"vz_nomes": [
+"n 136 body splash"
+]
+},
+"pmtj4b5ky": {
+"nome": "n 303 body splash",
+"vz": [
+"697e1320444b2190e1029681"
+],
+"vz_nomes": [
+"n 303 body splash"
+]
+},
+"pmtj4c8ya": {
+"nome": "n 435 body splash",
+"vz": [
+"697e0ddb7064048fed0a6238"
+],
+"vz_nomes": [
+"n 435 body splash"
+]
+},
+"pmvfolewb": {
+"nome": "n 332 brandcollection 25 ml good gil glam",
+"vz": [
+"64f35ea4ee63de6a0542bd25"
+],
+"vz_nomes": [
+"n 332 brandcollection 25 ml good gil glam"
+]
+},
+"pmvfs3ef7": {
+"nome": "watani purple tradicional 100 ml",
+"vz": [
+"66148f6ec9f5737ec51f5cf0"
+],
+"vz_nomes": [
+"watani purple tradicional 100 ml"
+]
+},
+"pmvfs7y8w": {
+"nome": "perfume arabe original philos opus noir",
+"vz": [
+"66497b8c6a0cef5b5d299dae"
+],
+"vz_nomes": [
+"perfume arabe original philos opus noir"
+]
+}
+},
+"total_vendizap": 2281
+}

@@ -267,6 +267,7 @@
           <button class="btn btn-ghost btn-sm" id="btn-logout">Sair</button>
         </div>
       </div>
+      <div id="sync-timer" role="status" style="text-align:center;font-size:.8rem;padding:.45rem 1rem;border-top:1px solid #ddd"></div>
     </header>
 
     <div class="loading-msg" id="loading-msg">Carregando catálogo do site...</div>
@@ -395,6 +396,28 @@
   const statusPill = $('#status-pill');
   const statusText = $('#status-text');
   const btnSave = $('#btn-save');
+
+  // contador da sincronização de estoque (mesmo minuto do cron em .github/workflows/sync-estoque.yml)
+  const SYNC_MINUTE = 17;
+  const syncTimer = $('#sync-timer');
+  function tickSync(){
+    const now = new Date();
+    const next = new Date(now);
+    next.setMinutes(SYNC_MINUTE, 0, 0);
+    if (next <= now) next.setHours(next.getHours() + 1);
+    const left = Math.floor((next - now) / 1000);
+    const since = 3600 - left;
+    const busy = left <= 180 || since <= 600; // 3 min antes e 10 depois (o GitHub costuma atrasar)
+    const mmss = String(Math.floor(left / 60)).padStart(2,'0') + ':' + String(left % 60).padStart(2,'0');
+    const hhmm = next.toLocaleTimeString('pt-BR', { hour:'2-digit', minute:'2-digit' });
+    syncTimer.textContent = busy
+      ? `⚠ Sincronização de estoque na janela de execução: evite editar agora. Depois recarregue a página (Ctrl+F5). Próxima em ${mmss}.`
+      : `Próxima sincronização de estoque em ${mmss} (às ${hhmm}). Salve suas alterações antes disso.`;
+    syncTimer.style.background = busy ? '#b3261e' : 'transparent';
+    syncTimer.style.color = busy ? '#fff' : 'inherit';
+  }
+  tickSync();
+  setInterval(tickSync, 1000);
   const catList = $('#cat-list');
   const tbody = $('#tbody');
   const searchEl = $('#search');

@@ -1,0 +1,48 @@
+name: Sincronizar estoque
+
+on:
+  schedule:
+    - cron: "17 * * * *"   # de hora em hora (o GitHub pode atrasar alguns minutos)
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pages: write
+
+concurrency:
+  group: sync-estoque
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Sincronizar e publicar
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          for tentativa in 1 2 3; do
+            git fetch origin "$GITHUB_REF_NAME"
+            git reset --hard "origin/$GITHUB_REF_NAME"
+            python3 scripts/sync_estoque.py --apply
+            if git diff --quiet -- data.js; then
+              echo "Sem mudanças no data.js."
+              exit 0
+            fi
+            git add data.js scripts/mapa_estoque.json
+            git commit -m "Sincronização automática de estoque"
+            # Se o admin salvou no meio, o push falha e tudo é refeito sobre a versão nova.
+            if git push origin "HEAD:$GITHUB_REF_NAME"; then
+              # Commits feitos com o token do Actions não disparam o GitHub Pages sozinhos.
+              gh api -X POST "repos/$GITHUB_REPOSITORY/pages/builds" || echo "::warning::não consegui pedir a publicação do Pages"
+              exit 0
+            fi
+            sleep 20
+          done
+          echo "::error::não consegui enviar após 3 tentativas"
+          exit 1
