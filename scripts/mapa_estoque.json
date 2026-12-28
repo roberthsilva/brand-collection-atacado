@@ -5472,6 +5472,15 @@
 "tree hut tangerine shea sugar scrub 510 g"
 ]
 },
+"p00888": {
+"nome": "treehut esfoliante watermelon melancia",
+"vz": [
+"653f12a08ab7271183043682"
+],
+"vz_nomes": [
+"treehut esfoliante watermelon melancia"
+]
+},
 "p00906": {
 "nome": "lattafa body spray 250 ml haya",
 "vz": [
@@ -8262,6 +8271,15 @@
 "haramain amber oud gold edition 120 ml"
 ]
 },
+"p01454": {
+"nome": "club de nuit bling",
+"vz": [
+"6926eb6471ca9a9959048c70"
+],
+"vz_nomes": [
+"club de nuit bling"
+]
+},
 "p01455": {
 "nome": "club de nuit precieux iv armaf",
 "vz": [
@@ -8920,5 +8938,5 @@
 ]
 }
 },
-"total_vendizap": 2315
+"total_vendizap": 2324
 }
